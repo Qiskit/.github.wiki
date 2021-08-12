@@ -1,6 +1,15 @@
-# Demoday
+The **Qiskit DemoDay** is recorded, biweekly, open (by invitation), and public meeting with fellow developers.
 
-| Date | Agenda | Recording |
+The goal is to be a meeting point for Qiskit developers, where we share coming features and bugfixes, get feedback about them, and sync about release dates.
+
+The general agenda consist of two parts:
+
+ * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is QA/feedback after each demo. Including QA the amount of time allocated for each demos is 15 mins.
+ * Release news (15 mins or less): We collectively evaluate the current state of the roadmap and we share coming release dates.
+
+The link with the recording is posted here the next day.
+
+| Date | Demos | Recording |
 | --- | --- | --- |
 | Sep 2nd, 2021 | [Julien](https://github.com/Cryoris): Evolution gates | |
 | Aug 19th, 2021 | <li>[Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/ <li>[Anton](https://github.com/adekusar-drl): Approximate Quantum Compiler https://github.com/Qiskit/qiskit-terra/pull/6727 <li>[Edwin](https://github.com/enavarro51): Replace DAGNode class with OpNode, InNode, and OutNode classes https://github.com/Qiskit/qiskit-terra/pull/6567 |
