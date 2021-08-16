@@ -12,6 +12,7 @@ The link with the recording is posted here the next day.
 ***
 ### Sep 16th, 2021
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning
+ * [Takashi](https://github.com/ikkoham): `ExpectationValue` object (example with EF?)
 
 ### Sep 2nd, 2021
 * [Julien](https://github.com/Cryoris): Evolution gates
