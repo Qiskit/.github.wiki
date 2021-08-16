@@ -10,6 +10,8 @@ The general agenda consist of two parts:
 The link with the recording is posted here the next day.
 
 ***
+### Sep 16th, 2021
+ * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning
 
 ### Sep 2nd, 2021
 * [Julien](https://github.com/Cryoris): Evolution gates
