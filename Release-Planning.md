@@ -123,21 +123,5 @@ Current release: 0.6
 ## [qiskit-aqua](https://github.com/Qiskit/qiskit-aqua) 
 Current release: 0.9
   
-To be archived no sooner than July 2nd, 2021.  
+Repo to be archived around September.  
 The code included in qiskit-aqua was split out to separate application repositories, with core algorithm and operator function moving to qiskit-terra.
-
-
-***
-
-
-## Template:
-```
-## [repo name](repo link)
-Key contact: [github user keeping this list updated](link github user keeping this list updated)
-
-###  [next version number](link to the milestone if exists) 
-**(approx. date: date or approximated date of release)**
- * Epic description (optional: a link to the epic issue in the repo)
- * Epic description...
-
-```
