@@ -6,13 +6,10 @@ https://qiskit.org/documentation/release_notes.html
 
  * Remove qiskit-aqua (at the end of deprecation cycle, after final release at the end of June)
  * Remove qiskit-ignis (once deprecated, 3 months after the deprecation release)
- * Remove qiskit-ibmq-provider (once deprecated 3 months after the deprecation release)
 
-### September release
+### With the next qiskit-terra release
   * qiskit-aqua: to be removed
   * qiskit-ignis: to be marked as deprecated. It is replaced by qiskit-experiments.
-  * qiskit-ibmq-provider: to be marked as deprecated. It is replaced by qiskit-ibm.
-
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
@@ -82,10 +79,13 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@jyu00](https://github.com/jyu00)  
 
-*To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)*
+*To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)*  
 
 Current release: 0.16
  * Updated ResultsDB interface for qiskit-experiments
+
+### 0.17 (after qiskit-ibm 0.1 released)
+ * The deprecation-warning release
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
