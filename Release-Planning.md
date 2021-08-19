@@ -50,13 +50,13 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
-Current release: 0.1  
-
-### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=60761983e04f602731f47292&repos=137125898,331032371,342885422,333498711,329700534)
-**(approx. date: around mid-August)**
+Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=60761983e04f602731f47292&repos=137125898,331032371,342885422,333498711,329700534)
  * [Updated Drivers](https://github.com/Qiskit/qiskit-nature/issues/147)
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
+
+### 0.3 (approx. date: ??)
+ * ??
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
