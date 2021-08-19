@@ -95,7 +95,7 @@ Current release: 0.1
 
 ### 0.2 (approx. date: late September)
  * Serialized experiment class
- * Composite experiments working with cloud service
+ * Composite experiments working with ResultsDB and frontend
  * Discriminator and level 1 data handling
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
