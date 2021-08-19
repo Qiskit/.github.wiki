@@ -27,6 +27,6 @@ The link with the recording is posted here the next day.
 ***
 
 ### Aug 19, 2021
+* [Edwin](https://github.com/enavarro51): Replace DAGNode class with OpNode, InNode, and OutNode classes https://github.com/Qiskit/qiskit-terra/pull/6567
 * [Naoki](https://github.com/nkanazawa1989): seamless integration of calibration and applications (more specifically this is Richardson extrapolation using qiskit experiment and nature) https://github.com/Qiskit/qiskit-terra/pull/6759 https://github.com/Qiskit/qiskit-experiments/pull/185
 * [Anton](https://github.com/adekusar-drl): Approximate Quantum Compiler https://github.com/Qiskit/qiskit-terra/pull/6727 
-* [Edwin](https://github.com/enavarro51): Replace DAGNode class with OpNode, InNode, and OutNode classes https://github.com/Qiskit/qiskit-terra/pull/6567
