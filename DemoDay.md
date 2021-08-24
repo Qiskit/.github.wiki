@@ -12,6 +12,9 @@ The link with the recording is posted here the next day.
 <!--- [Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/ --->
 ***
 
+### Sep 30, 2021
+ *
+
 ### Sep 16, 2021
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning
  * [Takashi](https://github.com/ikkoham): `ExpectationValue` object (example with EF?)
