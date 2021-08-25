@@ -19,6 +19,7 @@ The link with the recording is posted here the next day.
 ### Sep 16, 2021
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning
  * [Takashi](https://github.com/ikkoham): `ExpectationValue` object (example with EF?)
+ * [catornow](https://github.com/catornow): EchoRZXWeylDecomposition Transpiler Pass https://github.com/Qiskit/qiskit-terra/pull/6784
 
 ***
 
