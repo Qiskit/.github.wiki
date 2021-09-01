@@ -28,6 +28,7 @@ The link with the recording is posted here the next day.
 * [Julien](https://github.com/Cryoris): Evolution gates https://github.com/Qiskit/qiskit-terra/issues/6863
 * [Isha](https://github.com/irajput): Making 1Q sequences produced by the synthesis routine with optimization 3 more efficient using nested FlowControllers for nested conditionals. https://github.com/Qiskit/qiskit-terra/pull/6962 https://github.com/Qiskit/qiskit-terra/pull/6940
 * [Avery](https://github.com/averyparr): Support for multiple evaluation modes for model classes in dynamics https://github.com/Qiskit/qiskit-dynamics/pull/20
+* [Iskandar](https://github.com/IceKhan13): Bonus track. Quantum coding with OpenAI.
 
 ***
 
