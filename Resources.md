@@ -1,5 +1,7 @@
 # Jupyter Notebooks
 
+See below a collection of places to source jupyter notebook content, perfect for learning Qiskit implementations
+
 ## Qiskit Official Tutorials
 
 [https://github.com/Qiskit/qiskit-tutorials/tree/master/tutorials](https://github.com/Qiskit/qiskit-tutorials/tree/master/tutorials)
