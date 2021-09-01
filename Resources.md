@@ -20,4 +20,4 @@ IBM Quantum Challlenge 2020 (translations available in Japanese & Korean): [http
 
 [https://github.com/qiskit-community/qiskit-advocate-test](https://github.com/qiskit-community/qiskit-advocate-test)
 
-## Demo Day Demos:
+## Demo Day Demos
