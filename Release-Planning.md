@@ -87,6 +87,12 @@ Current release: 0.16
 ### 0.17 (after qiskit-ibm 0.1 released)
  * The deprecation-warning release
 
+## [qiskit-ibm](https://github.com/Qiskit-Partners/qiskit-ibm) 
+Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
+
+### 0.1 (approx. date: early October)
+ * Initial release
+
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: 0.1
