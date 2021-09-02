@@ -1,6 +1,6 @@
 # Jupyter Notebooks
 
-See below a collection of places to source jupyter notebook content, perfect for learning Qiskit implementations
+See below a collection of places to source jupyter notebook content, perfect for demos, implementation examples and generally learning Qiskit
 
 ## Qiskit Official Tutorials
 
@@ -12,7 +12,7 @@ See below a collection of places to source jupyter notebook content, perfect for
 
 ## Quantum Challenges
 
-IBM Quantum Challenge 2021 (translations available in Spanish, French, Hindi, Bahasa, Japanese, Korean, Vietnames): [https://github.com/qiskit-community/ibm-quantum-challenge-2021](https://github.com/qiskit-community/ibm-quantum-challenge-2021)
+IBM Quantum Challenge 2021 (translations available in Spanish, French, Hindi, Bahasa, Japanese, Korean, Vietnamese): [https://github.com/qiskit-community/ibm-quantum-challenge-2021](https://github.com/qiskit-community/ibm-quantum-challenge-2021)
 
 ICPC Quantum Challenge 2021: [https://github.com/qiskit-community/ICPC-Quantum-Challenge-2021](https://github.com/qiskit-community/ICPC-Quantum-Challenge-2021)
 
