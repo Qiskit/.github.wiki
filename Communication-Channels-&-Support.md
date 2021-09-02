@@ -1,10 +1,22 @@
-If you need support on anything relating to using and developing Qiskit you can use the following forums to direct your issue/queries to the appropriate audience
+If you need support on anything relating to using and developing Qiskit you can use the following forums to direct your issue/queries to the appropriate audience.
+
+**_Always remember to check first if your question/issue has been addressed already in one of these forums_**
 
 # Qiskit Github
+If you have found a bug or would like to request a feature you can open an issue in the appropriate repository.
 
+* [Qiskit SDK repositories](https://github.com/qiskit-community)
+* [Qiskit Community repositories](https://github.com/Qiskit/)
+* [Providers repositories](https://github.com/Qiskit-Partners)
 
 # Qiskit Slack
 Channels for general questions on implementation:
+* [#general](https://qiskit.slack.com/archives/C7SJ0PJ5A)
+* [#terra](https://qiskit.slack.com/archives/C7SS31917)
+* [#applications](https://qiskit.slack.com/archives/CB6C24TPB)
+* [#aer](https://qiskit.slack.com/archives/C88B13092)
+* [#ignis](https://qiskit.slack.com/archives/CGZDF48EN)
+* [#qiskitters](https://qiskit.slack.com/archives/C9YTUV077)
 
 Channels for contributing to Qiskit development:
 * [#qiskit-dev](https://qiskit.slack.com/archives/C025DF09HUJ) - for discussions on the development of Qiskit (architecture, roadmap etc.)
@@ -14,3 +26,9 @@ Channels for contributing to Qiskit development:
 * [Qiskit Twitter](https://twitter.com/qiskit?lang=en)
 * [Qiskit YouTube](https://www.youtube.com/qiskit)
 * [Qiskit Medium](https://medium.com/qiskit)
+
+# Other Forums
+
+* [Quantum Computing Stack Exchange](https://quantumcomputing.stackexchange.com/) - for questions on specific Qiskit implementation or general quantum computing
+
+
