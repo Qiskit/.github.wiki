@@ -1,13 +1,7 @@
-TBD
+If you need support on anything relating to using and developing Qiskit you can use the following forums to direct your issue/queries to the appropriate audience
 
-information on how slack is organised, where to get help etc.
+# Qiskit Github
 
-#qiskit-dev
-#qiskit-pr-help
-
-links to twitter, stack exchange etc.?
-
-# Qiskit Github Organisation
 
 # Qiskit Slack
 Channels for general questions on implementation:
