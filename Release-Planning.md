@@ -104,6 +104,14 @@ Current release: 0.1
  * Composite experiments working with ResultsDB and frontend
  * Discriminator and level 1 data handling
 
+
+## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
+Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
+
+### 0.1 (approx. date: Sept 30th)
+ * Initial release
+
+
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Key contact: [@jyu00](https://github.com/jyu00)  
 Current release: n/a 
