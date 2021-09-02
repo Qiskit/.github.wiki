@@ -110,7 +110,12 @@ Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)
 
 ### 0.1 (approx. date: Sept 30th)
  * Initial release
-
+ * Build models in terms of arbitrary operators
+ * Model transformations: rotating frames, rotating wave approximation
+ * Signals with carrier frequencies
+ * Solver interface
+ * JAX integration: automatic differentiation, just-in-time compilation
+ * User choice of numerical methods for evaluating models
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Key contact: [@jyu00](https://github.com/jyu00)  
