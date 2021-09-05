@@ -11,6 +11,11 @@ The link with the recording is posted here the next day.
 
 ***
 
+### Oct 14, 2021
+ * tbd
+
+***
+
 ### Sep 30, 2021
  * [Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm 
