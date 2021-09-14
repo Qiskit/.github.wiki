@@ -32,7 +32,7 @@ Current release: 0.8
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
 
 ### 0.9
-**(approx. date: August 31st)**
+**(approx. date: mid-September)**
  * [Cluster backend](https://github.com/Qiskit/qiskit-aer/pull/1281) ([for shots](https://github.com/Qiskit/qiskit-aer/pull/1298)) with Dask
 
 
