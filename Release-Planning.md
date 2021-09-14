@@ -33,8 +33,11 @@ Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
 ### 0.9
 **(approx. date: mid-September)**
- * [Cluster backend](https://github.com/Qiskit/qiskit-aer/pull/1281) ([for shots](https://github.com/Qiskit/qiskit-aer/pull/1298)) with Dask
+ * [Cluster backend for circuits](https://github.com/Qiskit/qiskit-aer/pull/1281) with Dask
 
+### 0.10
+**(approx. ??)**
+ * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
