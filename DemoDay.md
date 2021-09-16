@@ -13,6 +13,7 @@ The link with the recording is posted here the next day.
 
 ### Oct 14, 2021
  * Iskandar: EF
+ * [Tamura](https://github.com/k-tamuraphys) Lattice model in qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/365
 
 ***
 
@@ -25,7 +26,7 @@ The link with the recording is posted here the next day.
 
 ### Sep 16, 2021
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning https://github.com/Qiskit/qiskit-terra/pull/6761
- * [Takashi](https://github.com/ikkoham): New expectation value design PoC https://github.com/ikkoham/qiskit-terra/tree/expval-discussion/qiskit/evaluators
+ * [Imamichi](https://github.com/t-imamichi): New expectation value design PoC https://github.com/ikkoham/qiskit-terra/tree/expval-discussion/qiskit/evaluators
  * [catornow](https://github.com/catornow): EchoRZXWeylDecomposition Transpiler Pass https://github.com/Qiskit/qiskit-terra/pull/6784
 
 ***
