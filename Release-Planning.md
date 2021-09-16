@@ -48,7 +48,7 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-### 0.3 (approx. date: ??)
+### 0.3 (approx. date: mid-Oct?)
  * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
@@ -58,8 +58,8 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-### 0.3 (approx. date: ??)
- * ??
+### 0.3 (approx. date: mid-Oct?)
+ * [Lattice Model](https://github.com/Qiskit/qiskit-nature/pull/365)
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
@@ -76,7 +76,7 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
 
-### 0.3 (approx. date: ??)
+### 0.3 (approx. date: mid-Oct?)
  * ??
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
