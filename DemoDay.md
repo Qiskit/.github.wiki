@@ -28,7 +28,8 @@ The link with the recording is posted here the next day. The password for each v
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6f3b3dc73263a0067d5c5d45caa2f88e
 Password: `Demoday20210916`
-Demo notebooks: 
+
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/16-sept-21
 
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning https://github.com/Qiskit/qiskit-terra/pull/6761
  * [Imamichi](https://github.com/t-imamichi): New expectation value design PoC https://github.com/ikkoham/qiskit-terra/tree/expval-discussion/qiskit/evaluators
@@ -39,6 +40,7 @@ Demo notebooks:
 ### Sep 2, 2021
 
 Recording: 
+
 Demo notebooks: 
 
 * [Julien](https://github.com/Cryoris): Evolution gates https://github.com/Qiskit/qiskit-terra/issues/6863
@@ -50,7 +52,8 @@ Demo notebooks:
 ### Aug 19, 2021
 
 Recording: 
-Demo notebooks: 
+
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/19-aug-21
 
 * [Edwin](https://github.com/enavarro51): Replace DAGNode class with OpNode, InNode, and OutNode classes https://github.com/Qiskit/qiskit-terra/pull/6567
 * [Naoki](https://github.com/nkanazawa1989): seamless integration of calibration and applications (more specifically this is Richardson extrapolation using qiskit experiment and nature) https://github.com/Qiskit/qiskit-terra/pull/6759 https://github.com/Qiskit/qiskit-experiments/pull/185
