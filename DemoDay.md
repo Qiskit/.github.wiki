@@ -26,9 +26,8 @@ The link with the recording is posted here the next day. The password for each v
 
 ### Sep 16, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6f3b3dc73263a0067d5c5d45caa2f88e
-Password: `Demoday20210916`
-
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6f3b3dc73263a0067d5c5d45caa2f88e  
+Password: `Demoday20210916`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/16-sept-21
 
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning https://github.com/Qiskit/qiskit-terra/pull/6761
