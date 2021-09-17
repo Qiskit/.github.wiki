@@ -7,7 +7,7 @@ The general agenda consist of two parts:
  * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is QA/feedback after each demo. Including QA the amount of time allocated for each demos is 15 mins.
  * Release news (15 mins or less): We collectively evaluate the current state of the roadmap and we share coming release dates.
 
-The link with the recording is posted here the next day.
+The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the demoday.
 
 ***
 
@@ -25,6 +25,11 @@ The link with the recording is posted here the next day.
 ***
 
 ### Sep 16, 2021
+
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6f3b3dc73263a0067d5c5d45caa2f88e
+Password: `Demoday20210916`
+Demo notebooks: 
+
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning https://github.com/Qiskit/qiskit-terra/pull/6761
  * [Imamichi](https://github.com/t-imamichi): New expectation value design PoC https://github.com/ikkoham/qiskit-terra/tree/expval-discussion/qiskit/evaluators
  * [catornow](https://github.com/catornow): EchoRZXWeylDecomposition Transpiler Pass https://github.com/Qiskit/qiskit-terra/pull/6784
