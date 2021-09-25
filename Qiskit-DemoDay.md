@@ -1,4 +1,4 @@
-The **Qiskit DemoDay** is recorded, biweekly, open (by invitation), and public meeting with fellow developers.
+The **Qiskit DemoDay** is a recorded, biweekly, open (by invitation), and public (the recording) meeting with fellow developers.
 
 The goal is to be a meeting point for Qiskit developers, where we share coming features and bugfixes, get feedback about them, and sync about release dates.
 
@@ -10,6 +10,8 @@ The general agenda consist of two parts:
 The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the demoday.
 
 ***
+### Oct 28, 2021
+ * TBD: qiskit-finance, a high level intro and tour
 
 ### Oct 14, 2021
  * Iskandar: EF
