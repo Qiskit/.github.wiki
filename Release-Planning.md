@@ -28,11 +28,9 @@ Current release: [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17)
  * ISA definition (ali and matt)
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
-Current release: 0.8  
+Current release: 0.9
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
 
-### 0.9
-**(approx. date: mid-September)**
  * [Cluster backend for circuits](https://github.com/Qiskit/qiskit-aer/pull/1281) with Dask
 
 ### 0.10
