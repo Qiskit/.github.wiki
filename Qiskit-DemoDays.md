@@ -16,7 +16,7 @@ The link with the recording is posted here the next day. The password for each v
 ### Oct 14, 2021
  * Iskandar: EF
  * [Tamura](https://github.com/k-tamuraphys) Lattice model in qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/365
- * TBD[Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm 
+ * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm 
  
 ***
 
