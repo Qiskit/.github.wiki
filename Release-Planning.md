@@ -100,11 +100,10 @@ Current release: 0.1
  * First release: RB, tomography, QV, T1, T2*, spectroscopy, simple calibrations
  * Support for ResultsDB for every released experiment
 
-### 0.2 (approx. date: late September)
- * Serialized experiment class
- * Composite experiments working with ResultsDB and frontend
+### 0.2 (approx. date: early October)
+ * Saving and loading composite experiments working with ResultsDB and frontend
  * Discriminator and level 1 data handling
-
+ * Simplified and improved calibrations workflow
 
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
