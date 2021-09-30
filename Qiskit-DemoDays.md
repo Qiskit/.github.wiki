@@ -26,6 +26,8 @@ The link with the recording is posted here the next day. The password for each v
 
 ### Sep 30, 2021
 
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=00af74aa23b7258b71f93236fa6368a9  
+Password: Demoday20210930  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/30-sept-21  
 
  * [Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/
