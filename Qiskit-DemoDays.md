@@ -9,10 +9,12 @@ The general agenda consist of two parts:
 
 The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the demoday.
 
+
+<!--  * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 -->
 ***
 ### Oct 28, 2021
  * TBD: qiskit-finance, a high level intro and tour
- * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230
+
 ***
 
 ### Oct 14, 2021
