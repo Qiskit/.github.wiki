@@ -108,7 +108,7 @@ Current release: 0.1
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
 
-### 0.1 (approx. date: Sept 30th)
+### 0.1 (approx. date: mid-Oct)
  * Initial release
  * Build models in terms of arbitrary operators
  * Model transformations: rotating frames, rotating wave approximation
