@@ -25,6 +25,9 @@ The link with the recording is posted here the next day. The password for each v
 ***
 
 ### Sep 30, 2021
+
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/30-sept-21  
+
  * [Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/
  * [Avery](https://github.com/averyparr): Support for multiple evaluation modes for model classes in dynamics https://github.com/Qiskit/qiskit-dynamics/pull/20
  * [Jake](https://github.com/jakelishman) Performance improvement in the `CommutationAnalysis` pass
@@ -36,7 +39,7 @@ The link with the recording is posted here the next day. The password for each v
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6f3b3dc73263a0067d5c5d45caa2f88e  
 Password: `Demoday20210916`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/16-sept-21
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/16-sept-21  
 
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning https://github.com/Qiskit/qiskit-terra/pull/6761
  * [Imamichi](https://github.com/t-imamichi): New expectation value design PoC https://github.com/ikkoham/qiskit-terra/tree/expval-discussion/qiskit/evaluators
@@ -48,7 +51,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: 
 
-Demo notebooks: 
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2-sept-21
 
 * [Julien](https://github.com/Cryoris): Evolution gates https://github.com/Qiskit/qiskit-terra/issues/6863
 * [Isha](https://github.com/irajput): Making 1Q sequences produced by the synthesis routine with optimization 3 more efficient using nested FlowControllers for nested conditionals. https://github.com/Qiskit/qiskit-terra/pull/6962 https://github.com/Qiskit/qiskit-terra/pull/6940
