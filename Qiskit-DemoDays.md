@@ -19,7 +19,7 @@ The link with the recording is posted here the next day. The password for each v
 ***
 
 ### Oct 28, 2021
- * TBD: qiskit-finance, a high level intro and tour
+ * [Carmen](https://github.com/carmenrv): qiskit-finance, a high level intro and tour
 
 ***
 
