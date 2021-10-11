@@ -38,7 +38,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
  * [Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/
  * [Avery](https://github.com/averyparr): Support for multiple evaluation modes for model classes in dynamics https://github.com/Qiskit/qiskit-dynamics/pull/20
- * [Jake](https://github.com/jakelishman) Performance improvement in the `CommutationAnalysis` pass
+ * [Jake](https://github.com/jakelishman): Performance improvement in the `CommutationAnalysis` pass
  https://github.com/Qiskit/qiskit-terra/pull/6982
 
 ***
