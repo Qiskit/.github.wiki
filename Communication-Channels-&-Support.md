@@ -17,6 +17,7 @@ Channels for general questions on implementation:
 * [#aer](https://qiskit.slack.com/archives/C88B13092)
 * [#ignis](https://qiskit.slack.com/archives/CGZDF48EN)
 * [#qiskitters](https://qiskit.slack.com/archives/C9YTUV077)
+* [#qiskit-101](https://qiskit.slack.com/archives/C02F4PAP0MD) - for newcomers with introductory questions
 
 Channels for contributing to Qiskit development:
 * [#qiskit-dev](https://qiskit.slack.com/archives/C025DF09HUJ) - for discussions on the development of Qiskit (architecture, roadmap etc.)
