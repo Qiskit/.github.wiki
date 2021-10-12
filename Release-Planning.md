@@ -82,10 +82,9 @@ Key contact: [@jyu00](https://github.com/jyu00)
 
 *To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)*  
 
-Current release: 0.16
- * Updated ResultsDB interface for qiskit-experiments
+Current release: 0.17
 
-### 0.17 (after qiskit-ibm 0.1 released)
+### 0.18 (after qiskit-ibm 0.1 released)
  * The deprecation-warning release
 
 ## [qiskit-ibm](https://github.com/Qiskit-Partners/qiskit-ibm) 
