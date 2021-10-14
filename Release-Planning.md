@@ -99,7 +99,8 @@ Current release: 0.1
  * First release: RB, tomography, QV, T1, T2*, spectroscopy, simple calibrations
  * Support for ResultsDB for every released experiment
 
-### 0.2 (approx. date: early October)
+### 0.2 (approx. date: November - coordinated with Terra 0.19 release)
+ * Refactored experiment classes
  * Saving and loading composite experiments working with ResultsDB and frontend
  * Discriminator and level 1 data handling
  * Simplified and improved calibrations workflow
