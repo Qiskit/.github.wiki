@@ -27,7 +27,7 @@ The link with the recording is posted here the next day. The password for each v
 ***
 
 ### Oct 14, 2021
- * Iskandar: EF
+ * [Iskandar](https://github.com/IceKhan13): Entanglement Forging expectation value PoC https://github.com/IceKhan13/qiskit-terra/tree/chore/ef-expval/qiskit/evaluators
  * [Tamura](https://github.com/k-tamuraphys): Lattice model in qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/365
  
 ***
