@@ -25,6 +25,11 @@ The link with the recording is posted here the next day. The password for each v
 ***
 
 ### Oct 14, 2021
+
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=91e421a1c1c9155062304fc436da9b58  
+Password: `Demoday20211014`  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/14-oct-21
+
  * [Luciano](https://github.com/1ucian0): Layout allocation as a subgraph isomorphism problem, using VF2
  https://github.com/Qiskit/qiskit-terra/pull/6620
  * [Iskandar](https://github.com/IceKhan13): Entanglement Forging expectation value PoC https://github.com/IceKhan13/qiskit-terra/tree/chore/ef-expval/qiskit/evaluators
