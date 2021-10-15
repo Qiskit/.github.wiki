@@ -21,12 +21,12 @@ The link with the recording is posted here the next day. The password for each v
 ### Oct 28, 2021
  * [Carmen](https://github.com/carmenrv): qiskit-finance, a high level intro and tour
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm 
- <!-- * [Luciano](https://github.com/1ucian0): Layout allocation as a subgraph isomorphism problem, using VF2
- https://github.com/Qiskit/qiskit-terra/pull/6620 -->
 
 ***
 
 ### Oct 14, 2021
+ * [Luciano](https://github.com/1ucian0): Layout allocation as a subgraph isomorphism problem, using VF2
+ https://github.com/Qiskit/qiskit-terra/pull/6620
  * [Iskandar](https://github.com/IceKhan13): Entanglement Forging expectation value PoC https://github.com/IceKhan13/qiskit-terra/tree/chore/ef-expval/qiskit/evaluators
  * [Tamura](https://github.com/k-tamuraphys): Lattice model in qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/365
  
