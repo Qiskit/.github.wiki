@@ -46,7 +46,7 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-### 0.3 (approx. date: mid-November)
+### 0.3 (November - coordinated with Terra 0.19 release)
  * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
@@ -56,7 +56,7 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-### 0.3 (approx. date: mid-November)
+### 0.3 (November - coordinated with Terra 0.19 release)
  * [Lattice Model](https://github.com/Qiskit/qiskit-nature/pull/365)
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
@@ -74,7 +74,7 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
 
-### 0.3 (approx. date: mid-November)
+### 0.3 (November - coordinated with Terra 0.19 release)
  * ??
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
@@ -99,7 +99,7 @@ Current release: 0.1
  * First release: RB, tomography, QV, T1, T2*, spectroscopy, simple calibrations
  * Support for ResultsDB for every released experiment
 
-### 0.2 (approx. date: November - coordinated with Terra 0.19 release)
+### 0.2 (November - coordinated with Terra 0.19 release)
  * Refactored experiment classes
  * Saving and loading composite experiments working with ResultsDB and frontend
  * Discriminator and level 1 data handling
