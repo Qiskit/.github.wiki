@@ -90,7 +90,7 @@ Current release: 0.17
 ## [qiskit-ibm](https://github.com/Qiskit-Partners/qiskit-ibm) 
 Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
 
-### 0.1 (approx. date: early October)
+### 0.1 (approx. date: late October)
  * Initial release
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
