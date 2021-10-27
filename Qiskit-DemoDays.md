@@ -7,7 +7,7 @@ The general agenda consist of two parts:
  * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is QA/feedback after each demo. Including QA the amount of time allocated for each demos is 15 mins.
  * Release news (15 mins or less): We collectively evaluate the current state of the roadmap and we share coming release dates.
 
-The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the demoday.
+The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expires after a year.
 
 
 <!--  * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 -->
@@ -20,8 +20,10 @@ The link with the recording is posted here the next day. The password for each v
 ***
 
 ### Oct 28, 2021
- * [Carmen](https://github.com/carmenrv): qiskit-finance, a high level intro and tour
- * [Imamichi](https://github.com/t-imamichi): performance improvements in qiskit-nature that trickle down to qiskit-terra. https://github.com/Qiskit/qiskit-nature/pull/397
+ * [Carmen](https://github.com/carmenrv): A high-level intro and tour around qiskit-finance.
+ * [Imamichi](https://github.com/t-imamichi): Performance improvements in qiskit-nature that trickle down to qiskit-terra. https://github.com/Qiskit/qiskit-nature/pull/397
+ * [Harshit](https://github.com/TheGupta2012): Building a debugger for the transpiler 
+https://github.com/qiskit-advocate/qamp-fall-21/issues/24
 
 ***
 
