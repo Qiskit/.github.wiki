@@ -21,7 +21,7 @@ The link with the recording is posted here the next day. The password for each v
 ***
 
 ### Oct 28, 2021
- * [Carmen](https://github.com/carmenrv): A high-level intro and tour around qiskit-finance.
+ * [Carmen](https://github.com/carmenrv): A high-level intro and tour around [qiskit-finance](https://qiskit.org/documentation/tutorials/finance/). See https://youtu.be/UtMVoGXlz04?t=2064 for more details.
  * [Imamichi](https://github.com/t-imamichi): Performance improvements in qiskit-nature that trickle down to qiskit-terra. https://github.com/Qiskit/qiskit-nature/pull/397
  * [Harshit](https://github.com/TheGupta2012): Building a debugger for the transpiler 
 https://github.com/qiskit-advocate/qamp-fall-21/issues/24
