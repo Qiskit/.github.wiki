@@ -15,6 +15,7 @@ The link with the recording is posted here the next day. The password for each v
 
 ### Nov 11, 2021
  * [Arne](https://github.com/Qiskit/qiskit-machine-learning/pull/237): Pegasos algorithm in qiskit-machine-learning.
+ * Max: DFT embedding in nature.
 <!-- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm -->
 
 ***
