@@ -21,6 +21,11 @@ The link with the recording is posted here the next day. The password for each v
 ***
 
 ### Oct 28, 2021
+
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=74edf12632bfd503ac3ede2331d8e707  
+Password: `Demoday20211028`  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/28-oct-21
+
  * [Carmen](https://github.com/carmenrv): A high-level intro and tour around [qiskit-finance](https://qiskit.org/documentation/tutorials/finance/). See https://youtu.be/UtMVoGXlz04?t=2064 for more details.
  * [Imamichi](https://github.com/t-imamichi): Performance improvements in qiskit-nature that trickle down to qiskit-terra. https://github.com/Qiskit/qiskit-nature/pull/397
  * [Harshit](https://github.com/TheGupta2012): Building a debugger for the transpiler 
