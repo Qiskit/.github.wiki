@@ -1,4 +1,4 @@
-The **Qiskit DemoDay** is a recorded, biweekly, open (by invitation), and public (the recording) meeting with fellow developers.
+The **Qiskit DemoDay** is a recorded, biweekly, open (by invitation), and public (the recording) meeting with fellow Qiskit developers.
 
 The goal is to be a meeting point for Qiskit developers, where we share coming features and bugfixes, get feedback about them, and sync about release dates.
 
