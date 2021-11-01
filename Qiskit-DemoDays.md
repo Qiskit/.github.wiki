@@ -10,13 +10,15 @@ The general agenda consist of two parts:
 The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
 
-<!--  * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 -->
+<!--
+ * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 
+ * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm -->
 ***
 
 ### Nov 11, 2021
  * [Arne](https://github.com/Qiskit/qiskit-machine-learning/pull/237): Pegasos algorithm in qiskit-machine-learning.
  * Max: DFT embedding in nature.
-<!-- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm -->
+ * [Ali](https://github.com/ajavadia): Synthesis into RZX https://github.com/Qiskit/qiskit-terra/pull/6551
 
 ***
 
