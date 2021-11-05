@@ -138,6 +138,17 @@ Current release: 0.6
  
 ***
 
+
+## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
+[![License](https://img.shields.io/github/license/Qiskit/qiskit-metal.svg?style=popout-square)](https://opensource.org/licenses/Apache-2.0)<!--- long-description-skip-begin -->[![Release](https://img.shields.io/github/release/Qiskit/qiskit-metal.svg?style=popout-square)](https://github.com/Qiskit/qiskit-metal/releases)<!--- long-description-skip-begin -->[![join slack](https://img.shields.io/badge/slack-@qiskit-yellow.svg?logo=slack&style=popout-square)](https://ibm.co/joinqiskitslack)[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4618153.svg)](https://doi.org/10.5281/zenodo.4618153)
+**Key contact:** [@zlatko-minev](https://github.com/zlatko-minev)  
+**Current release:** [0.0.4](https://github.com/Qiskit/qiskit-metal)
+**Release plan:** Dec to 0.0.5 
+> Qiskit Metal is an open-source framework for engineers and scientists to design superconducting quantum devices with ease.
+
+<img src="https://raw.githubusercontent.com/Qiskit/qiskit-metal/main/docs/images/zkm_banner.png" alt="Qiskit Metal" width="250px">
+
+
 # Deprecated packages
 
 ## [qiskit-aqua](https://github.com/Qiskit/qiskit-aqua) 
