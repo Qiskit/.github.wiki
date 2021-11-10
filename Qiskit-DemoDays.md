@@ -12,7 +12,10 @@ The link with the recording is posted here the next day. The password for each v
 
 <!--
  * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 
- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm -->
+ * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm    
+ * [Max](https://github.com/mrossinek): DFT embedding in Qiskit Nature (https://aip.scitation.org/doi/abs/10.1063/5.0029536).
+
+-->
 ***
 
 ### Feb 4, 2022
@@ -38,7 +41,7 @@ Nov 25, 2021 - **Break**
 
 ### Nov 11, 2021
  * [Arne](https://github.com/Arne-Thomsen): Pegasos algorithm in qiskit-machine-learning. https://github.com/Qiskit/qiskit-machine-learning/pull/237
- * [Max](https://github.com/mrossinek): DFT embedding in Qiskit Nature (https://aip.scitation.org/doi/abs/10.1063/5.0029536).
+ * [Max](https://github.com/mrossinek): Dictionary-based `aux_operators`. https://github.com/Qiskit/qiskit-terra/pull/6870 https://github.com/Qiskit/qiskit-nature/pull/406
  * [Ali](https://github.com/ajavadia): Synthesis into RZX https://github.com/Qiskit/qiskit-terra/pull/6551
 
 ***
