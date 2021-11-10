@@ -15,6 +15,27 @@ The link with the recording is posted here the next day. The password for each v
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm -->
 ***
 
+### Feb 4, 2022
+
+ * 
+
+***
+
+January, 2022 - **Break**  
+Dec 23, 2021 - **Break**
+
+***
+
+### Dec 9, 2021
+
+ * 
+
+***
+
+Nov 25, 2021 - **Break**
+
+***
+
 ### Nov 11, 2021
  * [Arne](https://github.com/Arne-Thomsen): Pegasos algorithm in qiskit-machine-learning. https://github.com/Qiskit/qiskit-machine-learning/pull/237
  * [Max](https://github.com/mrossinek): DFT embedding in Qiskit Nature (https://aip.scitation.org/doi/abs/10.1063/5.0029536).
