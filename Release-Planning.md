@@ -130,6 +130,11 @@ Key contact: None
 Current release: 0.6  
 *Mostly frozen. All new development should live in qiskit-experiments*
 
+Blockers to deprecate qiskit-ignis:
+ * https://github.com/Qiskit/qiskit-ignis/pull/602 deprecates Ignis
+ * https://github.com/Qiskit/qiskit-experiments/issues/110 Migration guide
+ * qiskit-terra 0.19 release that includes https://github.com/Qiskit/qiskit-terra/pull/6867
+
 ### 0.7
 **(approx. date: late June, coordinated with qiskit-experiments)**
  * small additions in topological codes
