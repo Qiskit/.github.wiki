@@ -41,6 +41,11 @@ Nov 25, 2021 - **Break**
 ***
 
 ### Nov 11, 2021
+
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e163854a1b36581e750073e12679c8ff  
+Password: `Demoday20211111`  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/11-nov-21
+
  * [Arne](https://github.com/Arne-Thomsen): Pegasos algorithm in qiskit-machine-learning. https://github.com/Qiskit/qiskit-machine-learning/pull/237
  * [Max](https://github.com/mrossinek): Dictionary-based `aux_operators`. https://github.com/Qiskit/qiskit-terra/pull/6870 https://github.com/Qiskit/qiskit-nature/pull/406
  * [Ali](https://github.com/ajavadia): Synthesis into RZX https://github.com/Qiskit/qiskit-terra/pull/6551
