@@ -32,7 +32,7 @@ Dec 23, 2021 - **Break**
 ### Dec 9, 2021
 
  * [Freya](https://github.com/fs1132429): Integrate `AdaptVQE` with Qiskit Terra's gradients https://github.com/Qiskit/qiskit-nature/issues/123
- *
+ * [Cenk](https://github.com/cnktysz): Analyse and improve performance of Qiskit Machine Learning https://github.com/qiskit-advocate/qamp-fall-21/issues/14
 
 ***
 
