@@ -32,6 +32,7 @@ Dec 23, 2021 - **Break**
 ### Dec 9, 2021
 
  * [Julien](https://github.com/Cryoris): Two-step transpilation for variational algorithms https://github.com/Qiskit/qiskit-terra/pull/7217
+ * [Itoko](https://github.com/itoko): Add transpiler passes in Aer for adding instruction-dependent noises https://github.com/Qiskit/qiskit-aer/pull/1391 
  * [Freya](https://github.com/fs1132429): Integrate `AdaptVQE` with Qiskit Terra's gradients https://github.com/Qiskit/qiskit-nature/pull/445
  * [Cenk](https://github.com/cnktysz): Analyse and improve performance of Qiskit Machine Learning https://github.com/qiskit-advocate/qamp-fall-21/issues/14
 
