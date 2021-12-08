@@ -123,7 +123,8 @@ Current release: n/a
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
 Key contact: None  
-Current release: 0.6  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
+
 *Mostly frozen. All new development should live in qiskit-experiments*
 
 Blockers to deprecate qiskit-ignis:
