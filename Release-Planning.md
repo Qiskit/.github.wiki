@@ -13,22 +13,18 @@ https://qiskit.org/documentation/release_notes.html
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
-Current release: [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
- * [Enable QV64/128 experiments](https://github.com/qiskit/qiskit-terra/issues/6436):
-   * [dynamical decoupling](https://github.com/qiskit/qiskit-terra/issues/6438)
-   * [cplex-based mapper](https://github.com/qiskit/qiskit-terra/issues/6437)
-   * [pulse-optimized SU4](https://github.com/qiskit/qiskit-terra/issues/6439)
- * ID-as-Delay is going to be deprecated
-
-### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
-**(approx. date: mid-November)**
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-terra.svg?style=popout-square)](https://github.com/Qiskit/qiskit-terra/releases)
  * Initial QASM3 i/o support (luciano) with control flow in circuits (kevin)
  * inserting simulator errors in circuits (itoko chris jake)
  * EvolutionGate (julien)
  * ISA definition (ali and matt)
 
+### [0.20](https://github.com/Qiskit/qiskit-terra/milestone/19) 
+**(approx. date: first-half of 2022)**
+ * feature1
+
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
-Current release: 0.9  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aer.svg?style=popout-square)](https://github.com/Qiskit/qiskit-aer/releases)  
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
 
  * [Cluster backend for circuits](https://github.com/Qiskit/qiskit-aer/pull/1281) with Dask
@@ -39,14 +35,14 @@ Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
-Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=Z2lkOi8vcmFwdG9yL1JlbGVhc2UvNTk4NzA&repos=329700534)
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-optimization.svg)](https://github.com/Qiskit/qiskit-optimization/releases)
  * [Gurobi Optimizer](https://github.com/Qiskit/qiskit-optimization/pull/45)
  * [Model translation framework](https://github.com/Qiskit/qiskit-optimization/pull/122)
  * [Indicator constraint](https://github.com/Qiskit/qiskit-optimization/pull/151)
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-### 0.3 (November - coordinated with Terra 0.19 release)
+### 0.3 (~Dec 15)
  * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
