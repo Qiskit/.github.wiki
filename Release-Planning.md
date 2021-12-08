@@ -60,7 +60,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
  * [improvements in performance](https://github.com/qiskit/qiskit-machine-learning/issues/57)
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
@@ -98,9 +98,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-dynamics.svg)](https://github.com/Qiskit/qiskit-dynamics/releases)
-
-### 0.1 (approx. date: ??)
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-dynamics.svg)](https://github.com/Qiskit/qiskit-dynamics/releases)  
  * Initial release
  * Build models in terms of arbitrary operators
  * Model transformations: rotating frames, rotating wave approximation
@@ -108,6 +106,8 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * Solver interface
  * JAX integration: automatic differentiation, just-in-time compilation
  * User choice of numerical methods for evaluating models
+
+### 0.2 (approx. date: ??)
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Key contact: [@jyu00](https://github.com/jyu00)  
