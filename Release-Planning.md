@@ -9,10 +9,10 @@ https://qiskit.org/documentation/release_notes.html
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-terra.svg)](https://github.com/Qiskit/qiskit-terra/releases)
- * Initial QASM3 i/o support (luciano) with control flow in circuits (kevin)
- * inserting simulator errors in circuits (itoko chris jake)
- * EvolutionGate (julien)
- * ISA definition (ali and matt)
+ * Initial QASM3 i/o support with control flow in circuits
+ * inserting simulator errors in circuits
+ * EvolutionGate
+ * ISA definition
 
 **[0.20](https://github.com/Qiskit/qiskit-terra/milestone/19) (approx. date: first-half of 2022)**
  * ??
@@ -110,8 +110,8 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@jyu00](https://github.com/jyu00)  
 Current release: n/a 
 
-**0.1 (approx. date: ??)**
- * 
+**0.1 (approx. date: ??)**  
+ * ??
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
 
