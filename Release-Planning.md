@@ -14,9 +14,8 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * EvolutionGate (julien)
  * ISA definition (ali and matt)
 
-### [0.20](https://github.com/Qiskit/qiskit-terra/milestone/19) 
-**(approx. date: first-half of 2022)**
- * feature1
+**[0.20](https://github.com/Qiskit/qiskit-terra/milestone/19) (approx. date: first-half of 2022)**
+ * ??
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aer.svg)](https://github.com/Qiskit/qiskit-aer/releases)  
@@ -24,8 +23,7 @@ Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
  * [Cluster backend for circuits](https://github.com/Qiskit/qiskit-aer/pull/1281) with Dask
 
-### 0.10
-**(approx. ??)**
+**0.10 (approx. ??)**
  * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
@@ -37,7 +35,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-### 0.3 (~Dec 15)
+**0.3 (~Dec 15)**
  * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
@@ -47,7 +45,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-### 0.3 (~Dec 15)
+**0.3 (~Dec 15)**
  * [Lattice Model](https://github.com/Qiskit/qiskit-nature/pull/365)
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
@@ -55,7 +53,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-finance.svg)](https://github.com/Qiskit/qiskit-finance/releases)
  * [Enhance PortfolioOptimization](https://github.com/Qiskit/qiskit-finance/pull/57)
 
-### 0.3 (approx. date: ??)
+**0.3 (approx. date: ??)**
  * ??
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
@@ -65,7 +63,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
 
-### 0.3 (~Dec 15)
+**0.3 (~Dec 15)**
  * ??
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
@@ -75,13 +73,13 @@ Key contact: [@jyu00](https://github.com/jyu00)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
 
-### 0.19 (after qiskit-ibm 0.1 released)
+**0.19 (after qiskit-ibm 0.1 released)**
  * The deprecation-warning release
 
 ## [qiskit-ibm](https://github.com/Qiskit-Partners/qiskit-ibm) 
 Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
 
-### 0.1 (approx. date: ??)
+**0.1 (approx. date: ??)**
  * Initial release
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
@@ -90,7 +88,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * First release: RB, tomography, QV, T1, T2*, spectroscopy, simple calibrations
  * Support for ResultsDB for every released experiment
 
-### 0.2 (~Dec 15)
+**0.2 (~Dec 15)**
  * Refactored experiment classes
  * Saving and loading composite experiments working with ResultsDB and frontend
  * Discriminator and level 1 data handling
@@ -104,7 +102,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * Refactor dispatch and Array class, separating Array from dispatch module, and 
    deprecating direct usage of the dispatch module in preparation for future changes.
 
-**0.3 (approx. date: Dec 8)**
+**0.3 (approx. date: ??)**
  * ??
 
 
@@ -112,28 +110,18 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@jyu00](https://github.com/jyu00)  
 Current release: n/a 
 
-### 0.1
-**(approx. date: ??)**
+**0.1 (approx. date: ??)**
  * 
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
-Key contact: None  
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
 
-*Mostly frozen. All new development should live in qiskit-experiments*
+**_maintenance and compatibility fixes only_ state until retirement (not before April 2022). It is being replaced by qiskit-experiments**
 
-Blockers to deprecate qiskit-ignis:
- * https://github.com/Qiskit/qiskit-ignis/pull/602 deprecates Ignis
- * https://github.com/Qiskit/qiskit-experiments/issues/110 Migration guide
- * qiskit-terra 0.19 release that includes https://github.com/Qiskit/qiskit-terra/pull/6867
-
-### 0.7
-**(approx. date: late June, coordinated with qiskit-experiments)**
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ignis.svg)](https://github.com/Qiskit/qiskit-ignis/releases)
  * small additions in topological codes
  * Deprecates the methods and functions that are going to live in qiskit-experiments
  * Once release, it will be in _maintenance and compatibility fixes only_ state until retirement. 
- 
-***
+ * https://github.com/Qiskit/qiskit-experiments/issues/110 Migration guide
 
 
 ## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
@@ -141,14 +129,15 @@ Blockers to deprecate qiskit-ignis:
 **Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit-metal.svg)](https://github.com/Qiskit/qiskit-metal/releases)
 
 
-### 0.0.5 (Dec)
- *  
+**0.0.5 (Dec)**
+ *  ??
 
+***
 
 # Deprecated packages
 
 ## [qiskit-aqua](https://github.com/Qiskit/qiskit-aqua) 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aqua.svg)](https://github.com/Qiskit/qiskit-aqua/releases)
   
-Repo was archived on December 2021.  
-The code included in qiskit-aqua was split out to separate application repositories, with core algorithm and operator function moving to qiskit-terra.
+Repository was archived on December 2021.  
+The code included in qiskit-aqua was split out to separate application repositories (`qiskit-optimization`, `qiskit-machine-learning`, `qiskit-nature`, `qiskit-finance`), with core algorithm and operator function moved to `qiskit-terra`.
