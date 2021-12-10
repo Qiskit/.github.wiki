@@ -99,19 +99,14 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-dynamics.svg)](https://github.com/Qiskit/qiskit-dynamics/releases)  
- * Initial release
- * Build models in terms of arbitrary operators
- * Model transformations: rotating frames, rotating wave approximation
- * Signals with carrier frequencies
- * Solver interface
- * JAX integration: automatic differentiation, just-in-time compilation
- * User choice of numerical methods for evaluating models
-
-### 0.2 (approx. date: Dec 8)
  * Add support for JAX sparse type - recommended only for use on CPU.
  * Add parallelized JAX fixed-step solvers - recommended only for use on GPU.
  * Refactor dispatch and Array class, separating Array from dispatch module, and 
    deprecating direct usage of the dispatch module in preparation for future changes.
+
+**0.3 (approx. date: Dec 8)**
+ * ??
+
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Key contact: [@jyu00](https://github.com/jyu00)  
