@@ -20,7 +20,9 @@ The link with the recording is posted here the next day. The password for each v
 
 ### Feb 4, 2022
 
- * 
+ * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia https://github.ibm.com/John-Lapeyre/qiskit_alt
+
+
 
 ***
 
