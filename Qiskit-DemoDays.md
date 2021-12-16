@@ -33,6 +33,10 @@ Dec 23, 2021 - **Break**
 
 ### Dec 9, 2021
 
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=9f3028d84333415738b97a8e41ea8609  
+Password: `Demoday20211209`  
+<!-- Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/9-dec-21 -->
+
  * [Julien](https://github.com/Cryoris): Two-step transpilation for variational algorithms https://github.com/Qiskit/qiskit-terra/pull/7217
  * [Itoko](https://github.com/itoko): Add transpiler passes in Aer for adding instruction-dependent noises https://github.com/Qiskit/qiskit-aer/pull/1391 
  * [Freya](https://github.com/fs1132429): Integrate `AdaptVQE` with Qiskit Terra's gradients https://github.com/Qiskit/qiskit-nature/pull/445
