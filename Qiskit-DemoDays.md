@@ -14,13 +14,15 @@ The link with the recording is posted here the next day. The password for each v
  * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm    
  * [Max](https://github.com/mrossinek): DFT embedding in Qiskit Nature (https://aip.scitation.org/doi/abs/10.1063/5.0029536).
-
 -->
+
 ***
 
 ### Feb 4, 2022
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
+ * [Matthew](https://github.com/mtreinish): qiskit-neko - An integration test suite for Qiskit
+
 
 ***
 
