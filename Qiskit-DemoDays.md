@@ -22,7 +22,7 @@ The link with the recording is posted here the next day. The password for each v
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
  * [Matthew](https://github.com/mtreinish): qiskit-neko - An integration test suite for Qiskit
-
+ * [Jake](https://github.com/jakelishman):  Improving import time with lazy imoprts https://github.com/Qiskit/qiskit-terra/pull/7525
 
 ***
 
