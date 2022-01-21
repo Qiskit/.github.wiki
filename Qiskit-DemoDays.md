@@ -18,11 +18,16 @@ The link with the recording is posted here the next day. The password for each v
 
 ***
 
-### Feb 4, 2022
+### Feb 17, 2022
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
+
+
+### Feb 3, 2022
+
+ * [dlasecki](https://github.com/dlasecki): Qiskit Application Benchmarks https://qiskit.github.io/qiskit-app-benchmarks/
  * [Matthew](https://github.com/mtreinish): qiskit-neko - An integration test suite for Qiskit
- * [Jake](https://github.com/jakelishman):  Improving import time with lazy imoprts https://github.com/Qiskit/qiskit-terra/pull/7525
+ * [Jake](https://github.com/jakelishman):  Improving import time with lazy imports https://github.com/Qiskit/qiskit-terra/pull/7525
 
 ***
 
