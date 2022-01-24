@@ -20,10 +20,19 @@ The link with the recording is posted here the next day. The password for each v
 
 ### Feb 17, 2022
 
+Recording:  
+Password:  
+Demo notebooks:  
+
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
 
+***
 
 ### Feb 3, 2022
+
+Recording:  
+Password:  
+Demo notebooks:  
 
  * [dlasecki](https://github.com/dlasecki): Qiskit Application Benchmarks https://qiskit.github.io/qiskit-app-benchmarks/
  * [Matthew](https://github.com/mtreinish): qiskit-neko - An integration test suite for Qiskit
