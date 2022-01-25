@@ -25,6 +25,7 @@ Password:
 Demo notebooks:  
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
+ * [Jun](https://github.com/doichanj): Aer experimental support of cuQuantum https://github.com/Qiskit/qiskit-aer/pull/1400
 
 ***
 
