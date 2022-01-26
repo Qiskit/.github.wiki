@@ -2,8 +2,7 @@ This is a living document detailing upcoming releases of qiskit. Dates and conte
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 Key contact: [@mtreinish](https://github.com/mtreinish)  
-https://qiskit.org/documentation/release_notes.html
-
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html)   
  * Remove qiskit-ignis: deprecated in 0.33 (Dec 2021) it should be removed not before 3 months after then.
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
@@ -18,8 +17,8 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * ??
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aer.svg)](https://github.com/Qiskit/qiskit-aer/releases)  
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aer.svg)](https://github.com/Qiskit/qiskit-aer/releases)  
 
  * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
