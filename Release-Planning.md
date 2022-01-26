@@ -35,8 +35,8 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-**0.4 (approx. date: ??)**
- * ??
+**0.4 (approx. date: Apr 2022, after Terra 0.20 release)**
+ - [Text representation](https://github.com/Qiskit/qiskit-optimization/issues/77)
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
@@ -45,8 +45,17 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: ??)**
- * [Lattice Model](https://github.com/Qiskit/qiskit-nature/pull/365)
+**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: Apr 2022, after Terra 0.20 release)**
+ - Lattice problem
+ - Backlog
+   - HDF5 integration
+   - MP2 coefficients
+   - PH hamiltonian
+   - OOVQE
+   - Seniority zero
+   - Protein folding result interpretation
+   - Logarithmic mapper
+   - Finalize driver updates
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
@@ -63,8 +72,10 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
 
-**0.4 (approx. date: ??)**
- * ??
+**0.4 (approx. date: Apr 2022, after Terra 0.20 release)**
+ - Quantum Boltzmann Machine implementation
+ - ExpectionValueQNN (depends on new Terra primitives)
+ - Performance improvements
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@jyu00](https://github.com/jyu00)  
