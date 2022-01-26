@@ -85,14 +85,12 @@ Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
- * First release: RB, tomography, QV, T1, T2*, spectroscopy, simple calibrations
- * Support for ResultsDB for every released experiment
-
-**0.2 (~Dec 15)**
  * Refactored experiment classes
  * Saving and loading composite experiments working with ResultsDB and frontend
- * Discriminator and level 1 data handling
  * Simplified and improved calibrations workflow
+
+**0.3**
+ * ??
 
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
