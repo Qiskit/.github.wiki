@@ -22,7 +22,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
  * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
-**0.11 (approx. ??)**
+**0.11 (approx. date: ??)**
 
  * ??
 
@@ -35,7 +35,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-**0.3 (~Dec 15)**
+**0.4 (approx. date: ??)**
  * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
@@ -45,7 +45,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-**0.3 (~Dec 15)**
+**0.4 (approx. date: ??)**
  * [Lattice Model](https://github.com/Qiskit/qiskit-nature/pull/365)
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
@@ -53,7 +53,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-finance.svg)](https://github.com/Qiskit/qiskit-finance/releases)
  * [Enhance PortfolioOptimization](https://github.com/Qiskit/qiskit-finance/pull/57)
 
-**0.3 (approx. date: ??)**
+**0.4 (approx. date: ??)**
  * ??
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
@@ -63,7 +63,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
 
-**0.3 (~Dec 15)**
+**0.4 (approx. date: ??)**
  * ??
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
@@ -127,7 +127,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 **Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit-metal.svg)](https://github.com/Qiskit/qiskit-metal/releases)
 
 
-**0.0.5 (Dec)**
+**0.0.5 (approx. date: )**
  *  ??
 
 ***
