@@ -45,7 +45,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-**0.4 (approx. date: ??)**
+**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: ??)**
  * [Lattice Model](https://github.com/Qiskit/qiskit-nature/pull/365)
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
