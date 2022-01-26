@@ -39,7 +39,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  - [Text representation](https://github.com/Qiskit/qiskit-optimization/issues/77)
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
-Key contact: [@pbark](https://github.com/pbark) and [@mrossinek](https://github.com/mrossinek)
+Key contact: [@pbark](https://github.com/pbark) and [@mrossinek](https://github.com/mrossinek)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-nature.svg)](https://github.com/Qiskit/qiskit-nature/releases)
  * [Updated Drivers](https://github.com/Qiskit/qiskit-nature/issues/147)
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
@@ -66,7 +66,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * ??
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
-Key contact: [@sadekusar-drl](https://github.com/adekusar-drl)  
+Key contact: [@adekusar-drl](https://github.com/adekusar-drl)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
  * [improvements in performance](https://github.com/qiskit/qiskit-machine-learning/issues/57)
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
