@@ -68,9 +68,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
 Key contact: [@adekusar-drl](https://github.com/adekusar-drl)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
- * [improvements in performance](https://github.com/qiskit/qiskit-machine-learning/issues/57)
- * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
- * Improve PyTorch integration
+ - A new `TorchRuntime` for on cloud based model training
+ - Added support for free/user parameters to `QuantumKernel`, thus a feature map can be trained before a model is fit.
+ - A new `PegasosQSVC` classifier that in some cases may outperform a regular `QSVC`.
 
 **0.4 (approx. date: Apr 2022, after Terra 0.20 release)**
  - Quantum Boltzmann Machine implementation
