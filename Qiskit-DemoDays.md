@@ -24,7 +24,7 @@ Password:
 Demo notebooks:  
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
- * TBD
+ * [Kevin](https://github.com/kevinsung): QuadraticHamiltonian in qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/482 and https://github.com/Qiskit/qiskit-nature/pull/483
  * TBD
 
 ***
