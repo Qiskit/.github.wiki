@@ -17,6 +17,18 @@ The link with the recording is posted here the next day. The password for each v
 
 ***
 
+### Mar 3, 2022
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD
+ * TBD
+ * TBD
+
+***
+
 ### Feb 17, 2022
 
 Recording:  
