@@ -11,7 +11,6 @@ The link with the recording is posted here the next day. The password for each v
 
 
 <!--
- * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm    
  * [Max](https://github.com/mrossinek): DFT embedding in Qiskit Nature (https://aip.scitation.org/doi/abs/10.1063/5.0029536).
 -->
@@ -26,6 +25,7 @@ Demo notebooks:
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
  * [Jun](https://github.com/doichanj): Aer experimental support of cuQuantum https://github.com/Qiskit/qiskit-aer/pull/1400
+ * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 
 
 ***
 
