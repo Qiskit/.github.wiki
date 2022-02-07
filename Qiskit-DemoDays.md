@@ -23,7 +23,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD
+ * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
  * TBD
  * TBD
 
@@ -35,7 +35,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
+ * [Max](https://github.com/mrossinek): HDF5-Property framework integration with qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/461 .
  * [Jun](https://github.com/doichanj): Aer experimental support of cuQuantum https://github.com/Qiskit/qiskit-aer/pull/1400
  * [Caleb](https://github.com/calebj15): `QuantumKernelTrainer` for qiskit-machine-learning https://github.com/Qiskit/qiskit-machine-learning/pull/230 
 
