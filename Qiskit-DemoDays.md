@@ -53,7 +53,7 @@ Demo notebooks:
 
 ***
 
-January, 2022 - **Break**  
+Jan, 2022 - **Break**  
 Dec 23, 2021 - **Break**
 
 ***
