@@ -13,7 +13,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * EvolutionGate
  * ISA definition
 
-**[0.20](https://github.com/Qiskit/qiskit-terra/milestone/19) (approx. date: first-half of 2022)**
+**[0.20](https://github.com/Qiskit/qiskit-terra/milestone/19) (approx. date: late March - early April)**
  * ??
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
