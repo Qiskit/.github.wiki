@@ -43,9 +43,9 @@ Demo notebooks:
 
 ### Feb 3, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=dbea1a27708d31ed2e07f235ce61163d
+Password: Demoday20220203
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/3-feb-22
 
  * [dlasecki](https://github.com/dlasecki): Qiskit Application Benchmarks https://qiskit.github.io/qiskit-app-benchmarks/
  * [Matthew](https://github.com/mtreinish): qiskit-neko - An integration test suite for Qiskit
