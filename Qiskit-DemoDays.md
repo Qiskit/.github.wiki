@@ -17,13 +17,26 @@ The link with the recording is posted here the next day. The password for each v
 
 ***
 
-### Mar 3, 2022
+### Mar 17, 2022
 
 Recording:  
 Password:  
 Demo notebooks:  
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
+ * TBD <!--[Pauline](https://github.com/paulineollitrault)-->: qEOM module in qiskit-nature
+ * TBD
+
+
+***
+
+### Mar 3, 2022
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * [Pauline](https://github.com/paulineollitrault): vibrational structure modules in qiskit-nature
  * [Kevin](https://github.com/kevinsung): QuadraticHamiltonian in qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/482 and https://github.com/Qiskit/qiskit-nature/pull/483
  * [Naoki](https://github.com/nkanazawa1989) Fixing ASAP/ALAP scheduling pass https://github.com/Qiskit/qiskit-terra/pull/7655
 
