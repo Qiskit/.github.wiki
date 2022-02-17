@@ -100,8 +100,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * Saving and loading composite experiments working with ResultsDB and frontend
  * Simplified and improved calibrations workflow
 
-**0.3**
- * ??
+**0.3 (approx. date: March/April?)**
+ * Additional experiments to support monitoring and calibrations workflow
+ * Improved handling of analysis callbacks
 
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
