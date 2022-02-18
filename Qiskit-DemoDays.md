@@ -46,7 +46,7 @@ Demo notebooks:
 
 Recording:  
 Password:  
-Demo notebooks:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/17-feb-22  
 
  * [Max](https://github.com/mrossinek): HDF5-Property framework integration with qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/461 .
  * [Jun](https://github.com/doichanj): Aer experimental support of cuQuantum https://github.com/Qiskit/qiskit-aer/pull/1400
