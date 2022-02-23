@@ -25,7 +25,7 @@ Demo notebooks:
 
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
  * TBD <!--[Pauline](https://github.com/paulineollitrault)-->: qEOM module in qiskit-nature
- * TBD
+ * [Declan](https://github.com/declanmillar): Fix VQC training with `warm_start=True` https://github.com/Qiskit/qiskit-machine-learning/pull/312
 
 
 ***
