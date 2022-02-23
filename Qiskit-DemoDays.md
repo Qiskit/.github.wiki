@@ -44,8 +44,8 @@ Demo notebooks:
 
 ### Feb 17, 2022
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=530410b4dd0cb532fd5eb36d6ce82b69  
+Password: `Demoday20220217`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/17-feb-22  
 
  * [Max](https://github.com/mrossinek): HDF5-Property framework integration with qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/461 .
