@@ -10,10 +10,6 @@ The general agenda consist of two parts:
 The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
 
-<!--
- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm    
- * [Max](https://github.com/mrossinek): DFT embedding in Qiskit Nature (https://aip.scitation.org/doi/abs/10.1063/5.0029536).
--->
 
 ***
 
@@ -23,21 +19,22 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
- * TBD
- * TBD
+ * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm     
+ <!-- * [Gadi](): qiskit-ibm-experiment -->
+ * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
 
 ***
+
 ### Mar 17, 2022
 
 Recording:  
 Password:  
 Demo notebooks:  
 
- * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
  * TBD <!--[Pauline](https://github.com/paulineollitrault)-->: qEOM module in qiskit-nature
- * [Declan](https://github.com/declanmillar): Fix VQC training with `warm_start=True` https://github.com/Qiskit/qiskit-machine-learning/pull/312
+ * []() and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime
  * [Naoki](https://github.com/nkanazawa1989): Fixing ASAP/ALAP scheduling pass https://github.com/Qiskit/qiskit-terra/pull/7655
+ * [Declan](https://github.com/declanmillar): Fix VQC training with `warm_start=True` https://github.com/Qiskit/qiskit-machine-learning/pull/312
 
 ***
 
