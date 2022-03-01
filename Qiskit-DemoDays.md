@@ -48,7 +48,7 @@ Password:
 Demo notebooks:  
 
  * [Pauline](https://github.com/paulineollitrault): vibrational structure modules in qiskit-nature
- * [Kevin](https://github.com/kevinsung): QuadraticHamiltonian in qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/482 and https://github.com/Qiskit/qiskit-nature/pull/483
+ * [Kevin](https://github.com/kevinsung): quadratic Hamiltonians and Slater determinants https://github.com/Qiskit/qiskit-nature/pull/482 and https://github.com/Qiskit/qiskit-nature/pull/483
  * [Naoki](https://github.com/nkanazawa1989): A faster `Counts` object https://github.com/nkanazawa1989/qiskit-terra/blob/feature/ndcounts/temp_nd_count_demo.ipynb
 
 ***
