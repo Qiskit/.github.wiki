@@ -165,8 +165,6 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Repository was archived on December 2021.  
 The code included in qiskit-aqua was split out to separate application repositories (`qiskit-optimization`, `qiskit-machine-learning`, `qiskit-nature`, `qiskit-finance`), with core algorithm and operator function moved to `qiskit-terra`.
 
-# Archived packages
-
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Current release: never released.
 
