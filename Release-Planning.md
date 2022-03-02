@@ -168,5 +168,7 @@ The code included in qiskit-aqua was split out to separate application repositor
 # Archived packages
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
-Key contact: [@jyu00](https://github.com/jyu00)  
-This repository has been merged with `qiskit-ibm-runtime` to keep documentation closer to code. This repository is archived and no longer maintained. Please use `qiskit-ibm-runtime` instead.
+Current release: never released.
+
+Repository was archived on February 2021.  
+This repository has been merged with `qiskit-ibm-runtime` to keep documentation closer to code. This repository is archived and no longer maintained.
