@@ -78,7 +78,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  - Performance improvements
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
-Key contact: [@jyu00](https://github.com/jyu00)  
+Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
 
 * To be split in:
   * qiskit-ibm-provider
@@ -95,7 +95,7 @@ Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.1 (approx. date: ??)**
+**0.1 (approx. date: towards end of March 2022)**
  * Initial release
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
@@ -103,15 +103,15 @@ Key contact: [@gadial](https://github.com/gadial)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-experiment.svg)](https://github.com/Qiskit/qiskit-ibm-experiment/releases)
 
-**0.1 (approx. date: ??)**
+**0.1 (approx. date: towards end of March 2022)**
  * Initial release
 
 ## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
-Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
+Key contact(s): [@rathishcholarajan](https://github.com/rathishcholarajan), [@daka1510](https://github.com/daka1510)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
 
-**0.2 (approx. date: ??)**
+**0.2 (approx. date: April 2022)**
  * <coming feature?>
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
@@ -134,14 +134,6 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
    deprecating direct usage of the dispatch module in preparation for future changes.
 
 **0.3 (approx. date: ??)**
- * ??
-
-
-## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
-Key contact: [@jyu00](https://github.com/jyu00)  
-Current release: n/a 
-
-**0.1 (approx. date: ??)**  
  * ??
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
@@ -172,3 +164,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
   
 Repository was archived on December 2021.  
 The code included in qiskit-aqua was split out to separate application repositories (`qiskit-optimization`, `qiskit-machine-learning`, `qiskit-nature`, `qiskit-finance`), with core algorithm and operator function moved to `qiskit-terra`.
+
+# Archived packages
+
+## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
+Key contact: [@jyu00](https://github.com/jyu00)  
+This repository has been merged with `qiskit-ibm-runtime` to keep documentation closer to code. This repository is archived and no longer maintained. Please use `qiskit-ibm-runtime` instead.
