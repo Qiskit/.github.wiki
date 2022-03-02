@@ -1,24 +1,41 @@
 The **Qiskit DemoDay** is a recorded, biweekly, open (by invitation), and public (the recording) meeting with fellow Qiskit developers.
 
-The goal is to be a meeting point for Qiskit developers, where we share coming features and bugfixes, get feedback about them, and sync about release dates.
+The goal is to be a meeting point for Qiskit developers, where we share coming features/bugfixes/improvements, get feedback about them, and sync about release dates.
 
 The general agenda consist of two parts:
 
- * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is QA/feedback after each demo. Including QA the amount of time allocated for each demos is 15 mins.
- * Release news (15 mins or less): We collectively evaluate the current state of the roadmap and we share coming release dates.
+ * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is Q&A/feedback after each demo. Including Q&A the amount of time allocated for each demos is 15 mins.
+ * Release news (15 mins or less): We share recent or coming releases. Bring your news!
 
-The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
+The link with the recording is usually posted in the next days after. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
 ***
 
-### Apr 14, 2022
+### May 5, 2022
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD
+ * TBD
+ * TBD
+
+***
+
+### Apr 28, 2022
 
 Recording:  
 Password:  
 Demo notebooks:  
 
  * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger
+ * TBD
+ * TBD
 
+***
+
+Apr 14, 2022 - **Break**
 
 ***
 
