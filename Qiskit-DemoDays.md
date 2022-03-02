@@ -9,7 +9,16 @@ The general agenda consist of two parts:
 
 The link with the recording is posted here the next day. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
+***
 
+### Apr 14, 2022
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * [Harshit](https://github.com/TheGupta2012): [ecosystem] A transpiler debugger 
+https://github.com/qiskit-advocate/qamp-fall-21/issues/24
 
 ***
 
@@ -19,8 +28,8 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit-Partners/qiskit-ibm     
- <!-- * [Gadi](): qiskit-ibm-experiment -->
+ * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
+ * [Gadi](https://github.com/gadial): Introducing qiskit-ibm-experiment https://github.com/Qiskit/qiskit-ibm-experiment
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
 
 ***
@@ -32,7 +41,7 @@ Password:
 Demo notebooks:  
 
  * TBD <!--[Pauline](https://github.com/paulineollitrault)-->: qEOM module in qiskit-nature
- * []() and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime
+ * [Daniel](https://github.com/daka1510) and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime https://github.com/Qiskit/qiskit-ibm-runtime
  * [Naoki](https://github.com/nkanazawa1989): Fixing ASAP/ALAP scheduling pass https://github.com/Qiskit/qiskit-terra/pull/7655
  * [Declan](https://github.com/declanmillar): Fix VQC training with `warm_start=True` https://github.com/Qiskit/qiskit-machine-learning/pull/312
 
