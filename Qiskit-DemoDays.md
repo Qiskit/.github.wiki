@@ -17,8 +17,8 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Harshit](https://github.com/TheGupta2012): [ecosystem] A transpiler debugger 
-https://github.com/qiskit-advocate/qamp-fall-21/issues/24
+ * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger
+
 
 ***
 
