@@ -80,18 +80,39 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@jyu00](https://github.com/jyu00)  
 
-*To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)*  
+* To be split in:
+  * qiskit-ibm-provider
+  * qiskit-ibm-experiment
+  * qiskit-ibm-runtime 
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
 
-**0.19 (after qiskit-ibm 0.1 released)**
+**0.19 (after qiskit-ibm-* 0.1 released)**
  * The deprecation-warning release
 
-## [qiskit-ibm](https://github.com/Qiskit-Partners/qiskit-ibm) 
+## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
 Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
+
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
 **0.1 (approx. date: ??)**
  * Initial release
+
+## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
+Key contact: [@gadial](https://github.com/gadial)  
+
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-experiment.svg)](https://github.com/Qiskit/qiskit-ibm-experiment/releases)
+
+**0.1 (approx. date: ??)**
+ * Initial release
+
+## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
+Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
+
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
+
+**0.2 (approx. date: ??)**
+ * <coming feature?>
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
