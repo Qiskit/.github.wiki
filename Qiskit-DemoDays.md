@@ -17,7 +17,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD
+ *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
  * TBD
  * TBD
 
@@ -30,8 +30,7 @@ Password:
 Demo notebooks:  
 
  * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger
- * TBD
- * TBD
+ * 
 
 ***
 
@@ -57,7 +56,6 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD <!--[Pauline](https://github.com/paulineollitrault)-->: qEOM module in qiskit-nature
  * [Daniel](https://github.com/daka1510) and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime https://github.com/Qiskit/qiskit-ibm-runtime
  * [Naoki](https://github.com/nkanazawa1989): Fixing ASAP/ALAP scheduling pass https://github.com/Qiskit/qiskit-terra/pull/7655
  * [Declan](https://github.com/declanmillar): Fix VQC training with `warm_start=True` https://github.com/Qiskit/qiskit-machine-learning/pull/312
