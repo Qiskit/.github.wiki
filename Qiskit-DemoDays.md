@@ -65,9 +65,9 @@ Demo notebooks:
 
 ### Mar 3, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e385ea2ad363f59182e638d4816d9ef9  
+Password: `Demoday20220303`  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/20220303  
 
  * [Pauline](https://github.com/paulineollitrault): vibrational structure modules in qiskit-nature
  * [Kevin](https://github.com/kevinsung): quadratic Hamiltonians and Slater determinants https://github.com/Qiskit/qiskit-nature/pull/482 and https://github.com/Qiskit/qiskit-nature/pull/483
