@@ -31,6 +31,7 @@ Demo notebooks:
 
  * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger
  * Moritz Kirste: The european OpenSuperQ project
+ * [Imamichi](https://github.com/t-imamichi): a faster `SparsePauliOp.simplify` https://github.com/Qiskit/qiskit-terra/pull/7656
 
 ***
 
