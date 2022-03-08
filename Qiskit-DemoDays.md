@@ -30,7 +30,7 @@ Password:
 Demo notebooks:  
 
  * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger
- * 
+ * Moritz Kirste: The european OpenSuperQ project
 
 ***
 
