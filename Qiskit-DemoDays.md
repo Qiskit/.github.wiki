@@ -10,6 +10,17 @@ The general agenda consist of two parts:
 The link with the recording is usually posted in the next days after. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
 ***
+### May 26, 2022
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
+ * [Julien](https://github.com/Cryoris): fast gradients and QFI
+ * TBD
+
+***
 
 ### May 12, 2022
 
@@ -18,7 +29,7 @@ Password:
 Demo notebooks:  
 
  *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
- * [Julien](https://github.com/Cryoris): fast gradients and QFI
+ * TBD
  * TBD
 
 ***
