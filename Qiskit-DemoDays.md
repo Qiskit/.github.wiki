@@ -11,14 +11,14 @@ The link with the recording is usually posted in the next days after. The passwo
 
 ***
 
-### May 5, 2022
+### May 12, 2022
 
 Recording:  
 Password:  
 Demo notebooks:  
 
  *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
- * TBD
+ * [Julien](https://github.com/Cryoris): fast gradients and QFI
  * TBD
 
 ***
