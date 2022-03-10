@@ -17,7 +17,7 @@ Password:
 Demo notebooks:  
 
  *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
- * [Julien](https://github.com/Cryoris): fast gradients and QFI
+ * TBD [Julien](https://github.com/Cryoris): fast gradients and QFI
  * TBD
 
 ***
