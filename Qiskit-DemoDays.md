@@ -16,7 +16,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
+ * TBD
  * TBD [Julien](https://github.com/Cryoris): fast gradients and QFI
  * TBD
 
@@ -28,8 +28,8 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
- * TBD
+ * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
+ * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
  * TBD
 
 ***
