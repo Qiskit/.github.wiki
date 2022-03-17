@@ -66,7 +66,7 @@ Demo notebooks:
 
 Recording:  
 Password:  
-Demo notebooks:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-03-17  
 
  * [Daniel](https://github.com/daka1510) and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime https://github.com/Qiskit/qiskit-ibm-runtime
  * [Declan](https://github.com/declanmillar): Fix VQC training with `warm_start=True` https://github.com/Qiskit/qiskit-machine-learning/pull/312
