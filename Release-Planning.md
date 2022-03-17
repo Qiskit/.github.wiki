@@ -87,7 +87,7 @@ Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
 
-**0.19 (after qiskit-ibm-* 0.1 released)**
+**0.19 (after `qiskit-ibm-*` 0.1)**
  * The deprecation-warning release
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
