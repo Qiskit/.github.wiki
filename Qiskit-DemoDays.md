@@ -69,8 +69,8 @@ Password:
 Demo notebooks:  
 
  * [Daniel](https://github.com/daka1510) and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime https://github.com/Qiskit/qiskit-ibm-runtime
- * [Naoki](https://github.com/nkanazawa1989): Fixing ASAP/ALAP scheduling pass https://github.com/Qiskit/qiskit-terra/pull/7655
  * [Declan](https://github.com/declanmillar): Fix VQC training with `warm_start=True` https://github.com/Qiskit/qiskit-machine-learning/pull/312
+ * [Naoki](https://github.com/nkanazawa1989): Fixing ASAP/ALAP scheduling pass https://github.com/Qiskit/qiskit-terra/pull/7655
 
 ***
 
