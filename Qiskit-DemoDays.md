@@ -13,7 +13,7 @@ The link with the recording is usually posted in the next days after. The passwo
 ### May 26, 2022
 
 Recording:  
-Password:  
+Password:
 Demo notebooks:  
 
  * TBD
@@ -64,8 +64,8 @@ Demo notebooks:
 
 ### Mar 17, 2022
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=aa7ba1ec1475314f482f3eb711b4ec30  
+Password: `Demoday20220317`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-03-17  
 
  * [Daniel](https://github.com/daka1510) and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime https://github.com/Qiskit/qiskit-ibm-runtime
@@ -78,7 +78,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e385ea2ad363f59182e638d4816d9ef9  
 Password: `Demoday20220303`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/20220303  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-03-03  
 
  * [Pauline](https://github.com/paulineollitrault): vibrational structure modules in qiskit-nature
  * [Kevin](https://github.com/kevinsung): quadratic Hamiltonians and Slater determinants https://github.com/Qiskit/qiskit-nature/pull/482 and https://github.com/Qiskit/qiskit-nature/pull/483
@@ -90,7 +90,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=530410b4dd0cb532fd5eb36d6ce82b69  
 Password: `Demoday20220217`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/17-feb-22  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-02-17  
 
  * [Max](https://github.com/mrossinek): HDF5-Property framework integration with qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/461 .
  * [Jun](https://github.com/doichanj): Aer experimental support of cuQuantum https://github.com/Qiskit/qiskit-aer/pull/1400
@@ -102,7 +102,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=dbea1a27708d31ed2e07f235ce61163d  
 Password: `Demoday20220203`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/3-feb-22
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-02-03  
 
  * [dlasecki](https://github.com/dlasecki): Qiskit Application Benchmarks https://qiskit.github.io/qiskit-app-benchmarks/
  * [Matthew](https://github.com/mtreinish): qiskit-neko - An integration test suite for Qiskit
@@ -119,7 +119,7 @@ Dec 23, 2021 - **Break**
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=9f3028d84333415738b97a8e41ea8609  
 Password: `Demoday20211209`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/9-dec-21
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-12-09
 
  * [Julien](https://github.com/Cryoris): Two-step transpilation for variational algorithms https://github.com/Qiskit/qiskit-terra/pull/7217
  * [Itoko](https://github.com/itoko): Add transpiler passes in Aer for adding instruction-dependent noises https://github.com/Qiskit/qiskit-aer/pull/1391 
@@ -136,7 +136,7 @@ Nov 25, 2021 - **Break**
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e163854a1b36581e750073e12679c8ff  
 Password: `Demoday20211111`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/11-nov-21
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-11-11
 
  * [Arne](https://github.com/Arne-Thomsen): Pegasos algorithm in qiskit-machine-learning. https://github.com/Qiskit/qiskit-machine-learning/pull/237
  * [Max](https://github.com/mrossinek): Dictionary-based `aux_operators`. https://github.com/Qiskit/qiskit-terra/pull/6870 https://github.com/Qiskit/qiskit-nature/pull/406
@@ -148,7 +148,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=74edf12632bfd503ac3ede2331d8e707  
 Password: `Demoday20211028`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/28-oct-21
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-10-28
 
  * [Carmen](https://github.com/carmenrv): A high-level intro and tour around [qiskit-finance](https://qiskit.org/documentation/tutorials/finance/). See https://youtu.be/UtMVoGXlz04?t=2064 for more details.
  * [Imamichi](https://github.com/t-imamichi): Performance improvements in qiskit-nature that trickle down to qiskit-terra. https://github.com/Qiskit/qiskit-nature/pull/397
@@ -161,7 +161,7 @@ https://github.com/qiskit-advocate/qamp-fall-21/issues/24
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=91e421a1c1c9155062304fc436da9b58  
 Password: `Demoday20211014`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/14-oct-21
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-10-14
 
  * [Luciano](https://github.com/1ucian0): Layout allocation as a subgraph isomorphism problem, using VF2
  https://github.com/Qiskit/qiskit-terra/pull/6620
@@ -174,7 +174,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=00af74aa23b7258b71f93236fa6368a9  
 Password: `Demoday20210930`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/30-sept-21  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-09-30  
 
  * [Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/
  * [Avery](https://github.com/averyparr): Support for multiple evaluation modes for model classes in dynamics https://github.com/Qiskit/qiskit-dynamics/pull/20
@@ -187,7 +187,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6f3b3dc73263a0067d5c5d45caa2f88e  
 Password: `Demoday20210916`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/16-sept-21  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-09-16  
 
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning https://github.com/Qiskit/qiskit-terra/pull/6761
  * [Imamichi](https://github.com/t-imamichi): New expectation value design PoC https://github.com/ikkoham/qiskit-terra/tree/expval-discussion/qiskit/evaluators
@@ -199,7 +199,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=7ad44e91d60d3f53e83e72e0b6447d7a  
 Password: `Demoday20210902`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2-sept-21
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-09-02
 
 * [Julien](https://github.com/Cryoris): Evolution gates https://github.com/Qiskit/qiskit-terra/issues/6863
 * [Isha](https://github.com/irajput): Making 1Q sequences produced by the synthesis routine with optimization 3 more efficient using nested FlowControllers for nested conditionals. https://github.com/Qiskit/qiskit-terra/pull/6962 https://github.com/Qiskit/qiskit-terra/pull/6940
@@ -211,7 +211,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=5ea6edec3592c2b84642945b604aa379  
 Password: `Demoday20210819`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/19-aug-21
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-08-19
 
 * [Edwin](https://github.com/enavarro51): Replace DAGNode class with OpNode, InNode, and OutNode classes https://github.com/Qiskit/qiskit-terra/pull/6567
 * [Naoki](https://github.com/nkanazawa1989): seamless integration of calibration and applications (more specifically this is Richardson extrapolation using qiskit experiment and nature) https://github.com/Qiskit/qiskit-terra/pull/6759 https://github.com/Qiskit/qiskit-experiments/pull/185
