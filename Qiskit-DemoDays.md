@@ -17,7 +17,7 @@ Password:
 Demo notebooks:  
 
  * TBD
- * TBD [Julien](https://github.com/Cryoris): fast gradients and QFI
+ * TBD 
  * TBD
 
 ***
@@ -30,7 +30,7 @@ Demo notebooks:
 
  * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
- * TBD
+ * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
 
 ***
 
@@ -56,9 +56,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
+ * [Julien](https://github.com/Cryoris): fast gradients and QFI
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * [Gadi](https://github.com/gadial): Introducing qiskit-ibm-experiment https://github.com/Qiskit/qiskit-ibm-experiment
- * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
 
 ***
 
