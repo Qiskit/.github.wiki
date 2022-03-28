@@ -56,7 +56,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Julien](https://github.com/Cryoris): fast gradients and QFI
+ * [Julien](https://github.com/Cryoris): Classically efficient evaluation of circuit gradients and the QFI”
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * [Gadi](https://github.com/gadial): Introducing qiskit-ibm-experiment https://github.com/Qiskit/qiskit-ibm-experiment
 
