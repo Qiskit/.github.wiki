@@ -115,15 +115,16 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * <coming feature?>
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
-Key contact: [@coruscating](https://github.com/coruscating)  
+Key contact: [@coruscating](https://github.com/coruscating)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
  * Refactored experiment classes
  * Saving and loading composite experiments working with ResultsDB and frontend
  * Simplified and improved calibrations workflow
 
-**0.3 (approx. date: March/April?)**
+**0.3 (approx. date: April)**
  * Additional experiments to support monitoring and calibrations workflow
- * Improved handling of analysis callbacks
+ * Improved handling of analysis callbacks and experiment metadata
+ * Restless experiments
 
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
