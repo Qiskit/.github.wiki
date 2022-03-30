@@ -31,6 +31,7 @@ Demo notebooks:
  * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
+ <!-- * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger -->
 
 ***
 
@@ -40,7 +41,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger
+ * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * Moritz Kirste: The european OpenSuperQ project
  * [Imamichi](https://github.com/t-imamichi): a faster `SparsePauliOp.simplify` https://github.com/Qiskit/qiskit-terra/pull/7656
 
@@ -57,7 +58,7 @@ Password:
 Demo notebooks:  
 
  * [Julien](https://github.com/Cryoris): Classically efficient evaluation of circuit gradients and the QFI”
- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
+ * TBD
  * [Gadi](https://github.com/gadial): Introducing qiskit-ibm-experiment https://github.com/Qiskit/qiskit-ibm-experiment
 
 ***
