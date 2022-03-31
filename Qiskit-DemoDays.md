@@ -57,7 +57,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Julien](https://github.com/Cryoris): Classically efficient evaluation of circuit gradients and the QFI”
+ * [Julien](https://github.com/Cryoris): Classically efficient evaluation of circuit gradients and the QFI
  * [Abby](https://github.com/javabster) Separate State Preparation from Initialize https://github.com/Qiskit/qiskit-terra/pull/7666
  * [Gadi](https://github.com/gadial): Introducing qiskit-ibm-experiment https://github.com/Qiskit/qiskit-ibm-experiment
 
