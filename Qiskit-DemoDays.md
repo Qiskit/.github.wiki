@@ -55,7 +55,7 @@ Apr 14, 2022 - **Break**
 
 Recording:  
 Password:  
-Demo notebooks:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-03-31  
 
  * [Julien](https://github.com/Cryoris): Classically efficient evaluation of circuit gradients and the QFI https://github.com/cryoris/surfer
 
