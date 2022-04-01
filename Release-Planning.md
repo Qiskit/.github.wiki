@@ -86,7 +86,7 @@ Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
 
 **0.19 (after `qiskit-ibm-*` 0.1)**
- * The deprecation-warning release
+ * [The deprecation-warning release](https://github.com/Qiskit/qiskit-ibmq-provider/issues/1042)
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
 Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
@@ -109,8 +109,8 @@ Key contact(s): [@rathishcholarajan](https://github.com/rathishcholarajan), [@da
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
 
-**0.2 (approx. date: April 2022)**
- * <coming feature?>
+**0.4 (approx. date: ??)**
+ * ??
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)
