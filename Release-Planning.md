@@ -1,19 +1,18 @@
-This is a living document detailing upcoming releases of qiskit. Dates and content are subject to change.
+This is a living document detailing upcoming releases of Qiskit. Dates and content are subject to change.
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 Key contact: [@mtreinish](https://github.com/mtreinish)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html)   
- * Remove qiskit-ignis: deprecated in 0.33 (Dec 2021) it should be removed not before 3 months after then.
+ * Terra 0.20
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-terra.svg)](https://github.com/Qiskit/qiskit-terra/releases)
- * Initial QASM3 i/o support with control flow in circuits
- * inserting simulator errors in circuits
- * EvolutionGate
- * ISA definition
+ * The introduction of multithreaded modules written in Rust to accelerate the performance of certain portions of Qiskit Terra and improve scaling with larger numbers of qubits. 
+ * More native support for working with a `Target` in the transpiler. 
+ * The introduction of the `qiskit.primitives` module. 
 
-**[0.20](https://github.com/Qiskit/qiskit-terra/milestone/19) (approx. date: late March - early April)**
+**[0.21](https://github.com/Qiskit/qiskit-terra/milestone/23)**
  * ??
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
