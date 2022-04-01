@@ -12,7 +12,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * More native support for working with a `Target` in the transpiler. 
  * The introduction of the `qiskit.primitives` module. 
 
-**[0.21](https://github.com/Qiskit/qiskit-terra/milestone/23)**
+**[0.21](https://github.com/Qiskit/qiskit-terra/milestone/23) (approx. date: ??)**
  * ??
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
@@ -21,8 +21,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
  * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
-**0.11 (approx. date: ??)**
-
+**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: ??)**
  * ??
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
