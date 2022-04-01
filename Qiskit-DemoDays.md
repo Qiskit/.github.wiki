@@ -53,12 +53,11 @@ Apr 14, 2022 - **Break**
 
 ### Mar 31, 2022
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=b7c059478c9f40b7a1bf5b71fb56e5a7  
+Password: `Demoday20220331`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-03-31  
 
  * [Julien](https://github.com/Cryoris): Classically efficient evaluation of circuit gradients and the QFI https://github.com/cryoris/surfer
-
  * [Abby](https://github.com/javabster) Separate State Preparation from Initialize https://github.com/Qiskit/qiskit-terra/pull/7666
  * [Gadi](https://github.com/gadial): Introducing qiskit-ibm-experiment https://github.com/Qiskit/qiskit-ibm-experiment
 
