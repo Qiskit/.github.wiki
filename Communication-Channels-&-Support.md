@@ -24,7 +24,7 @@ Channels for contributing to Qiskit development:
 * [#qiskit-pr-help](https://qiskit.slack.com/archives/C024ELK40TW) - for support on making PRs to any Qiskit repos
 
 # Qiskit Office Hours
-Twice a month a core maintainer will be hosting a 1hr webex session where anyone is free to drop in if they need support on a Qiskit GitHub issue. If you’re stuck, have a question or need help with a review come along and we’ll be happy to help you!
+Twice a month a core maintainer will be hosting a 1hr webex session where anyone contributing to Qiskit development can drop in if they need support on a Qiskit GitHub issue. If you’re stuck, have a question or need help with a review come along and we’ll be happy to help you!
 
 🕐  **Timings:**
 * 2nd Monday of every month 2pm GMT / 9am EST
