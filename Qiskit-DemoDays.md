@@ -16,7 +16,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- * TBD
+ *  <!-- * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger -->
  * TBD 
  * TBD
 
@@ -31,7 +31,6 @@ Demo notebooks:
  * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
- <!-- * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger -->
 
 ***
 
