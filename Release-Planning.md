@@ -2,8 +2,10 @@ This is a living document detailing upcoming releases of Qiskit. Dates and conte
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 Key contact: [@mtreinish](https://github.com/mtreinish)  
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html)   
- * Terra 0.20
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html) 
+
+For future release:
+ * Remove qiskit-ignis: deprecated in 0.33 (Dec 2021) it should be removed not before 3 months after then.
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
