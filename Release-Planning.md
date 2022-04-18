@@ -114,7 +114,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * ??
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
-Key contact: [@coruscating](https://github.com/coruscating)
+Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
  * Refactored experiment classes
  * Saving and loading composite experiments working with ResultsDB and frontend
