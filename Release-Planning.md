@@ -144,7 +144,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * small additions in topological codes
  * Deprecates the methods and functions that are going to live in qiskit-experiments
  * Once release, it will be in _maintenance and compatibility fixes only_ state until retirement. 
- * https://github.com/Qiskit/qiskit-experiments/issues/110 Migration guide
+ * Migration guide: https://github.com/Qiskit/qiskit-ignis#migration-guide
 
 
 ## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
