@@ -29,6 +29,7 @@ Password:
 Demo notebooks:  
 
  * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
+ * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
 
@@ -40,7 +41,6 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * Moritz Kirste: The european OpenSuperQ project
  * [Imamichi](https://github.com/t-imamichi): a faster `SparsePauliOp.simplify` https://github.com/Qiskit/qiskit-terra/pull/7656
 
