@@ -10,6 +10,18 @@ The general agenda consist of two parts:
 The link with the recording is usually posted in the next days after. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
 ***
+ 
+### Jun 9, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature --> 
+
+***
+
 ### May 26, 2022
 
 Recording:  
@@ -17,8 +29,8 @@ Password:
 Demo notebooks:  
 
  *  <!-- * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger -->
- *  * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature --> 
- * TBD
+ *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature --> 
+ *  [Daniel](https://github.com/eggerdj): swap strategies transpiler pass https://github.com/Qiskit/qiskit-terra/pull/7813
 
 ***
 
@@ -30,6 +42,7 @@ Demo notebooks:
 
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
+ * [Daniel](https://github.com/eggerdj): Cold atom provider https://github.com/Qiskit-Extensions/qiskit-cold-atom/
 
 ***
 
