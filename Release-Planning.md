@@ -37,8 +37,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-**0.4 (approx. date: Apr 2022, after Terra 0.20 release)**
- - [Text representation](https://github.com/Qiskit/qiskit-optimization/issues/77)
+**0.4 (approx. date: Jul 2022, after Terra 0.21 release)**
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@pbark](https://github.com/pbark) and [@mrossinek](https://github.com/mrossinek)  
