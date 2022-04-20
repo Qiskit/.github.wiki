@@ -17,7 +17,7 @@ Password:
 Demo notebooks:  
 
  *  <!-- * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger -->
- * TBD 
+ *  * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature --> 
  * TBD
 
 ***
@@ -28,7 +28,6 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
  * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
