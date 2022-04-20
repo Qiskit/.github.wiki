@@ -73,10 +73,10 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  - Added support for free/user parameters to `QuantumKernel`, thus a feature map can be trained before a model is fit.
  - A new `PegasosQSVC` classifier that in some cases may outperform a regular `QSVC`.
 
-**0.4 (approx. date: Apr 2022, after Terra 0.20 release)**
- - Quantum Boltzmann Machine implementation
- - ExpectionValueQNN (depends on new Terra primitives)
- - Performance improvements
+**0.4 (approx. date: May 2022)**
+ - New algorithm `EffectiveDimension` based on the paper https://arxiv.org/abs/2112.04807 and a new tutorial
+ - New API for saving/loading and continuous model training and a new tutorial
+ - Toy datasets are deprecated now
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
