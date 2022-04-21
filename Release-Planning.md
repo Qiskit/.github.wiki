@@ -46,7 +46,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: Apr 2022, after Terra 0.20 release)**
+**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: May 2022)**
  - Lattice problem
  - Backlog
    - HDF5 integration
