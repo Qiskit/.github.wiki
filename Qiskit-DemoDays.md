@@ -29,7 +29,7 @@ Password:
 Demo notebooks:  
 
  *  <!-- * [Harshit](https://github.com/TheGupta2012): A transpiler debugger https://github.com/kdk/qiskit-timeline-debugger -->
- *  [A-tA-v](https://github.com/A-tA-v) Accelerated implementation of objective function class for approximate quantum compiling https://github.com/Qiskit/qiskit-terra/pull/7697
+ *  [A-tA-v](https://github.com/A-tA-v): Accelerated implementation of objective function class for approximate quantum compiling https://github.com/Qiskit/qiskit-terra/pull/7697
  *  [Daniel](https://github.com/eggerdj): swap strategies transpiler pass https://github.com/Qiskit/qiskit-terra/pull/7813
 
 ***
