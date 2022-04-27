@@ -53,8 +53,8 @@ Password:
 Demo notebooks:  
 
  * [Imamichi](https://github.com/t-imamichi): a faster `SparsePauliOp.simplify` https://github.com/Qiskit/qiskit-terra/pull/7656
- * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia 
- * Moritz Kirste: The european OpenSuperQ project
+ * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia https://github.com/Qiskit-Extensions/qiskit-alt
+ * Moritz Kirste and Daniel Weigand: Qiskit in the OpenSuperQ project
 
 ***
 
