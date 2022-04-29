@@ -102,7 +102,7 @@ Key contact: [@gadial](https://github.com/gadial)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-experiment.svg)](https://github.com/Qiskit/qiskit-ibm-experiment/releases)
 
 **0.2 (approx. date: ?)**
- * 
+ * ??
 
 ## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
 Key contact(s): [@rathishcholarajan](https://github.com/rathishcholarajan), [@daka1510](https://github.com/daka1510)
