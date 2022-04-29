@@ -93,7 +93,7 @@ Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.1 (approx. date: towards end of March 2022)**
+**0.1 (approx. date: towards mid-May 2022)**
  * Initial release
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
