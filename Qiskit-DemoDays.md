@@ -40,7 +40,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- *  David: AWS Braket provider for Qiskit https://github.com/qiskit-community/qiskit-braket-plugin
+ *  [David](https://github.com/Morcu): AWS Braket provider for Qiskit https://github.com/qiskit-community/qiskit-braket-provider
  *  [A-tA-v](https://github.com/A-tA-v): Accelerated implementation of objective function class for approximate quantum compiling https://github.com/Qiskit/qiskit-terra/pull/7697
  *  [Daniel](https://github.com/eggerdj): swap strategies transpiler pass https://github.com/Qiskit/qiskit-terra/pull/7813
 
