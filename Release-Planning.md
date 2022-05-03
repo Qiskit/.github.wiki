@@ -16,7 +16,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 **[0.21](https://github.com/Qiskit/qiskit-terra/milestone/23) (approx. date: June 30 2022)**
  Important Dates:
- * Feature, Deprecation, and Removal Proposal Deadline: June 2, 2022
+ * Feature, Deprecation, and Removal Proposal Deadline: June 9, 2022
  * Target RC1 date: June 23, 2022
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
