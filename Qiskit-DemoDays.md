@@ -11,6 +11,18 @@ The link with the recording is usually posted in the next days after. The passwo
 
 ***
  
+### Jun 23, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  [Declan](https://github.com/declanmillar): https://github.com/Qiskit/qiskit-nature/pull/590 
+ *  TBD
+ *  TBD
+
+***
+ 
 ### Jun 9, 2022
 
 Recording:  
@@ -40,7 +52,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Rathish](https://github.com/rathishcholarajan): qiskit-ibm-provider, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
+ * [Rathish](https://github.com/rathishcholarajan): `qiskit-ibm-provider`, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
  * [Daniel](https://github.com/eggerdj): Cold atom provider https://github.com/Qiskit-Extensions/qiskit-cold-atom/
 
