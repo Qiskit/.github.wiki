@@ -17,7 +17,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- *  [Declan](https://github.com/declanmillar): https://github.com/Qiskit/qiskit-nature/pull/590 
+ *  [Declan](https://github.com/declanmillar): Computing Møller-Plesset 2nd order corrections https://github.com/Qiskit/qiskit-nature/pull/590 
  *  TBD
  *  TBD
 
