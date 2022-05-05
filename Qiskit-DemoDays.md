@@ -31,7 +31,7 @@ Demo notebooks:
 
  * [Marc](https://github.com/MarcDrudis): Protein folding interpret method https://github.com/Qiskit/qiskit-nature/pull/655
  * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
- * TBD
+ * [Jim](https://github.com/garrison): quantum random access optimization, a prototype https://github.com/qiskit-community/prototype-qrao
 
 ***
 
