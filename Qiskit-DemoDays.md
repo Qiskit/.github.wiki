@@ -29,8 +29,9 @@ Recording:
 Password:
 Demo notebooks:  
 
- *  TBD
- *  <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature --> 
+ * [Marc](https://github.com/MarcDrudis): Protein folding interpret method https://github.com/Qiskit/qiskit-nature/pull/655
+ * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
+ * TBD
 
 ***
 
