@@ -61,9 +61,9 @@ Demo notebooks:
 
 ### Apr 28, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=54968fdf0d806bbc1aa9c16a326a35bc  
+Password: `Demoday20220428`  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-04-28  
 
  * [Imamichi](https://github.com/t-imamichi): a faster `SparsePauliOp.simplify` https://github.com/Qiskit/qiskit-terra/pull/7656
  * [John](https://github.ibm.com/John-Lapeyre): qiskit_alt - Qiskit features backed by Julia https://github.com/Qiskit-Extensions/qiskit-alt
