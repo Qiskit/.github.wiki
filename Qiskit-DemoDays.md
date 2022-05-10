@@ -1,6 +1,6 @@
-The **Qiskit DemoDay** is a recorded, biweekly, open (by invitation), and public (the recording) meeting with fellow Qiskit developers.
+The **Qiskit DemoDay** is a recorded, biweekly, open, and public meeting with fellow Qiskit developers.
 
-The goal is to be a meeting point for Qiskit developers, where we share coming features/bugfixes/improvements, get feedback about them, and sync about release dates.
+The goal is to be a meeting point for Qiskit developers, where we share coming features/bugfixes/improvements, get feedback about them, and sync about coming and past releases.
 
 The general agenda consist of two parts:
 
@@ -8,6 +8,8 @@ The general agenda consist of two parts:
  * Release news (15 mins or less): We share recent or coming releases. Bring your news!
 
 The link with the recording is usually posted in the next days after. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
+
+If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
 
 ***
  
