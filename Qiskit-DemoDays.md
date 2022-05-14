@@ -53,8 +53,8 @@ Demo notebooks:
 
 ### May 12, 2022
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=02722e03e43dd2aa680501247735aeae
-Password: `DemoDay20220512`
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=02722e03e43dd2aa680501247735aeae  
+Password: `DemoDay20220512`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-05-12 
 
  * [Rathish](https://github.com/rathishcholarajan): `qiskit-ibm-provider`, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
