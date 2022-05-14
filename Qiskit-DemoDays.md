@@ -53,13 +53,17 @@ Demo notebooks:
 
 ### May 12, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=02722e03e43dd2aa680501247735aeae
+Password: `DemoDay20220512`
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-05-12 
 
  * [Rathish](https://github.com/rathishcholarajan): `qiskit-ibm-provider`, the "new" IBM Quantum provider. https://github.com/Qiskit/qiskit-ibm-provider
  * [ElePT](https://github.com/ElePT): Effective Dimension Algorithm  in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/issues/318
  * [Daniel](https://github.com/eggerdj): Cold atom provider https://github.com/Qiskit-Extensions/qiskit-cold-atom/
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * PRs for `terra 0.21` should be in before June 9th.
+   * `ignis` to be removed with the next `terra` minor release.
+   * `ibm-provider 0.1` to be released soon.
 
 ***
 
