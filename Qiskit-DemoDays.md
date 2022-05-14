@@ -34,7 +34,7 @@ Password:
 Demo notebooks:  
 
  * [Marc](https://github.com/MarcDrudis): Protein folding interpret method https://github.com/Qiskit/qiskit-nature/pull/655
- * [Jun](https://github.com/doichanj):Optimized MPI simulator gets faster https://github.com/Qiskit/qiskit-aer/pull/1515
+ * [Jun](https://github.com/doichanj): MPI simulator gets faster https://github.com/Qiskit/qiskit-aer/pull/1515
  * [Jim](https://github.com/garrison): quantum random access optimization, a prototype https://github.com/qiskit-community/prototype-qrao
 
 ***
