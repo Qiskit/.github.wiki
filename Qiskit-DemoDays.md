@@ -11,6 +11,8 @@ The link with the recording is usually posted in the next days after. The passwo
 
 If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
 
+<!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
+
 ***
  
 ### Jun 23, 2022
@@ -32,7 +34,7 @@ Password:
 Demo notebooks:  
 
  * [Marc](https://github.com/MarcDrudis): Protein folding interpret method https://github.com/Qiskit/qiskit-nature/pull/655
- * <!--[Pauline](https://github.com/paulineollitrault): qEOM module in qiskit-nature -->
+ * [Jun](https://github.com/doichanj):Optimized MPI simulator gets faster https://github.com/Qiskit/qiskit-aer/pull/1515
  * [Jim](https://github.com/garrison): quantum random access optimization, a prototype https://github.com/qiskit-community/prototype-qrao
 
 ***
