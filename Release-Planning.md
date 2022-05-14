@@ -5,7 +5,7 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html) 
 
 For future release:
- * Remove qiskit-ignis: deprecated in 0.33 (Dec 2021) it should be removed not before 3 months after then.
+ * Remove `qiskit-ignis` (deprecated in 0.33 - Dec 2021) with the `qiskit-terra` 0.21 release.
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
