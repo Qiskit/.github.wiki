@@ -4,6 +4,13 @@ This is a living document detailing upcoming releases of Qiskit. Dates and conte
 Key contact: [@mtreinish](https://github.com/mtreinish)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html) 
 
+Currently includes: 
+ * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	
+ * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
+ * In process to be removed:
+   * [Qiskit Ignis](#qiskit-ignis) `qiskit-ignis`		
+   * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`		
+
 For future release:
  * Remove `qiskit-ignis` (deprecated in 0.33 - Dec 2021) with the `qiskit-terra` 0.21 release.
 
