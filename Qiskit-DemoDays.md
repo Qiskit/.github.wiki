@@ -15,6 +15,29 @@ If you would like to participate, check out  https://ibm.biz/qiskitdemoday (pass
 
 ***
  
+### Jul 21, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  [Max](https://github.com/mrossinek): QubitMappers
+ *  TBD
+ *  TBD
+***
+ 
+### Jul 7, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+***
+ 
 ### Jun 23, 2022
 
 Recording:  
