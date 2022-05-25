@@ -27,8 +27,8 @@ Channels for contributing to Qiskit development:
 Twice a month a core maintainer will be hosting a 1hr webex session where anyone contributing to Qiskit development can drop in if they need support on a Qiskit GitHub issue. If you’re stuck, have a question or need help with a review come along and we’ll be happy to help you!
 
 🕐  **Timings:**
-* 2nd Monday of every month 2pm UTC / 9am EST
-* 4th Monday of every month 5pm UTC / 12pm EST
+* 2nd Monday of every month 2pm UTC
+* 4th Monday of every month 5pm UTC
 
 📍 **Location:**  
 https://ibm.webex.com/ibm/j.php?MTID=mf3e20e95030999a4548ca6dec034fe42
