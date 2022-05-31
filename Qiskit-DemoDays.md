@@ -64,8 +64,8 @@ Demo notebooks:
 
 ### May 26, 2022
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=42eb1f5f9be1c3f086f04ea48e8674ec
-Password: Demoday20220526  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=42eb1f5f9be1c3f086f04ea48e8674ec  
+Password: `Demoday20220526`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-05-26  
 
  * [Jun](https://github.com/doichanj): MPI simulator gets faster https://github.com/Qiskit/qiskit-aer/pull/1515
