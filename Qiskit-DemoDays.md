@@ -64,13 +64,13 @@ Demo notebooks:
 
 ### May 26, 2022
 
-Recording:  
-Password:
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=42eb1f5f9be1c3f086f04ea48e8674ec
+Password: Demoday20220526  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-05-26  
 
- *  [David](https://github.com/Morcu): AWS Braket provider for Qiskit https://github.com/qiskit-community/qiskit-braket-provider
- *  [A-tA-v](https://github.com/A-tA-v): Accelerated implementation of objective function class for approximate quantum compiling https://github.com/Qiskit/qiskit-terra/pull/7697
  * [Jun](https://github.com/doichanj): MPI simulator gets faster https://github.com/Qiskit/qiskit-aer/pull/1515
+ * [David](https://github.com/Morcu): AWS Braket provider for Qiskit https://github.com/qiskit-community/qiskit-braket-provider
+ * [A-tA-v](https://github.com/A-tA-v): Accelerated implementation of objective function class for approximate quantum compiling https://github.com/Qiskit/qiskit-terra/pull/7697
 
 ***
 
