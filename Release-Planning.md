@@ -154,7 +154,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 **Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit-metal.svg)](https://github.com/Qiskit/qiskit-metal/releases)
 
 
-**0.0.5 (approx. date: )**
+**0.2.0 (approx. date: )**
  *  ??
 
 ***
