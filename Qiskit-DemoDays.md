@@ -59,6 +59,10 @@ Demo notebooks:
  * [Marc](https://github.com/MarcDrudis): Protein folding interpret method https://github.com/Qiskit/qiskit-nature/pull/655
  * [Jim](https://github.com/garrison): quantum random access optimization, a prototype https://github.com/qiskit-community/prototype-qrao
  * [Daniel](https://github.com/eggerdj): swap strategies transpiler pass https://github.com/Qiskit/qiskit-terra/pull/7813
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * `metal 0.1` released!
+   * `nature 0.4` to be released soon.
+   * `ibm-provider 0.1` to be released soon.
 
 ***
 
@@ -71,7 +75,9 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  * [Jun](https://github.com/doichanj): MPI simulator gets faster https://github.com/Qiskit/qiskit-aer/pull/1515
  * [David](https://github.com/Morcu): AWS Braket provider for Qiskit https://github.com/qiskit-community/qiskit-braket-provider
  * [A-tA-v](https://github.com/A-tA-v): Accelerated implementation of objective function class for approximate quantum compiling https://github.com/Qiskit/qiskit-terra/pull/7697
-
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * `nature 0.4` to be released soon.
+   * `ibm-provider 0.1` to be released soon.
 ***
 
 ### May 12, 2022
