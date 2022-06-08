@@ -53,7 +53,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
 
-**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: May 2022)**
+**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: Jun 2022)**
  - Lattice problem
  - Backlog
    - HDF5 integration
@@ -98,7 +98,7 @@ Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.1 (approx. date: towards mid-May 2022)**
+**0.1 (approx. date: blocked on web API changes)**
  * Initial release
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
