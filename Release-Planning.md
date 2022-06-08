@@ -161,14 +161,14 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 # Deprecated packages
 
-## [qiskit-aqua](https://github.com/Qiskit/qiskit-aqua) 
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aqua.svg)](https://github.com/Qiskit/qiskit-aqua/releases)
-  
-Repository was archived on December 2021.  
-The code included in qiskit-aqua was split out to separate application repositories (`qiskit-optimization`, `qiskit-machine-learning`, `qiskit-nature`, `qiskit-finance`), with core algorithm and operator function moved to `qiskit-terra`.
-
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Current release: never released.
 
 Repository was archived on February 2021.  
 This repository has been merged with `qiskit-ibm-runtime` to keep documentation closer to code. This repository is archived and no longer maintained.
+
+## [qiskit-aqua](https://github.com/Qiskit/qiskit-aqua) 
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aqua.svg)](https://github.com/Qiskit/qiskit-aqua/releases)
+  
+Repository was archived on December 2021.  
+The code included in qiskit-aqua was split out to separate application repositories (`qiskit-optimization`, `qiskit-machine-learning`, `qiskit-nature`, `qiskit-finance`), with core algorithm and operator function moved to `qiskit-terra`.
