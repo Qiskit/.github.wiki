@@ -62,7 +62,7 @@ Demo notebooks:
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
    * `metal 0.1` released!
    * `nature 0.4` to be released soon.
-   * `ibm-provider 0.1` to be released soon.
+   * `ibm-provider 0.1` to be released soon, blocked on API changes.
 
 ***
 
