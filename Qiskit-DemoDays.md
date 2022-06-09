@@ -53,8 +53,8 @@ Demo notebooks:
 ### Jun 9, 2022
 
 Recording:  
-Password:
-Demo notebooks:  
+Password:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-06-09  
 
  * [Marc](https://github.com/MarcDrudis): Protein folding interpret method https://github.com/Qiskit/qiskit-nature/pull/655
  * [Jim](https://github.com/garrison): quantum random access optimization, a prototype https://github.com/qiskit-community/prototype-qrao
