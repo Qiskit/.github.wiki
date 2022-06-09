@@ -60,7 +60,8 @@ Demo notebooks:
  * [Jim](https://github.com/garrison): quantum random access optimization, a prototype https://github.com/qiskit-community/prototype-qrao
  * [Daniel](https://github.com/eggerdj): swap strategies transpiler pass https://github.com/Qiskit/qiskit-terra/pull/7813
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-   * `metal 0.1` released!
+   * last day for PRs for `terra 0.21`.
+   * `metal 0.1` released.
    * `nature 0.4` to be released soon.
    * `ibm-provider 0.1` to be released soon, blocked on API changes.
 
