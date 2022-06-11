@@ -52,8 +52,8 @@ Demo notebooks:
  
 ### Jun 9, 2022
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e3cf2981cc022f0e572af3ce40f88d1b  
+Password: `Demoday20220609`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-06-09  
 
  * [Marc](https://github.com/MarcDrudis): Protein folding interpret method https://github.com/Qiskit/qiskit-nature/pull/655
