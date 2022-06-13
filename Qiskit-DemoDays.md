@@ -15,6 +15,18 @@ If you would like to participate, check out  https://ibm.biz/qiskitdemoday (pass
 
 ***
  
+### Aug 4, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+***
+ 
 ### Jul 21, 2022
 
 Recording:  
