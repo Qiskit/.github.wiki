@@ -33,7 +33,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- * [Max](https://github.com/mrossinek): QubitMappers
+ * [Max](https://github.com/mrossinek): QubitMappers https://github.com/Qiskit/qiskit-nature/issues/18
  * [Naoki](https://github.com/nkanazawa1989): Serializable parametric pulse https://github.com/Qiskit/qiskit-terra/pull/7821 
  * [Itoko](https://github.com/itoko): compute coherence limit error https://github.com/Qiskit/qiskit-experiments/pull/779
 ***
