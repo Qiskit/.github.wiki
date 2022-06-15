@@ -21,7 +21,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- *  TBD
+ *  [Priti](https://github.com/priti-ashvin-shah-ibm): Qiskit Metal https://qiskit.org/metal
  *  TBD
  *  TBD
 
@@ -35,7 +35,7 @@ Demo notebooks:
 
  * [Max](https://github.com/mrossinek): QubitMappers
  * [Naoki](https://github.com/nkanazawa1989): Serializable parametric pulse https://github.com/Qiskit/qiskit-terra/pull/7821 
- * TBD
+ * [Itoko](https://github.com/itoko): compute coherence limit error https://github.com/Qiskit/qiskit-experiments/pull/779
 ***
  
 ### Jul 7, 2022
