@@ -44,7 +44,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- *  TBD
+ *  [Tanya](https://github.com/tgag17): QAMP Spring 22 Project #10 Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
  *  TBD
  *  TBD
 
