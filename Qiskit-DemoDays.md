@@ -59,6 +59,8 @@ Demo notebooks:
  *  [Declan](https://github.com/declanmillar): Computing Møller-Plesset 2nd order corrections https://github.com/Qiskit/qiskit-nature/pull/590 
  *  [Kevin](https://github.com/kevinhartman): Time-Optimal Qubit Mapping (TOQM) integration https://github.com/Qiskit/qiskit-terra/pull/7825 https://github.com/qiskit-toqm/
  *  [Matthew](https://github.com/mtreinish): StagedPassManager class for pass manager with defined stages https://github.com/Qiskit/qiskit-terra/pull/6403
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+     * `terra 0.21` RC1 ~June 23th - Final release 30th(?) 
 
 ***
  
