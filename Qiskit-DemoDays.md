@@ -40,12 +40,14 @@ Demo notebooks:
  
 ### Jul 7, 2022
 
+[Qiskit Advocate Mentorship Program (QAMP) Spring 22](https://github.com/qiskit-advocate/qamp-spring-22) Special
+
 Recording:  
 Password:
 Demo notebooks:  
 
- *  [Tanya](https://github.com/tgag17): QAMP Spring 22 Project #10 Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
- *  TBD
+ *  [Tanya](https://github.com/tgag17): Project #10 Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
+ *  [Rafał](https://github.com/rafal-pracht) Project #16 Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
  *  TBD
 
 ***
