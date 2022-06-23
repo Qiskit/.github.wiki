@@ -62,7 +62,10 @@ Demo notebooks:
  *  [Kevin](https://github.com/kevinhartman): Time-Optimal Qubit Mapping (TOQM) integration https://github.com/Qiskit/qiskit-terra/pull/7825 https://github.com/qiskit-toqm/
  *  [Matthew](https://github.com/mtreinish): StagedPassManager class for pass manager with defined stages https://github.com/Qiskit/qiskit-terra/pull/6403
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.21` RC1 ~June 23th - Final release 30th(?) 
+     * `terra 0.21` RC1 ~June 23th - Final release 30th(?)
+       - this unlocks `optimization` release, to be done soon after (?)
+     * `nature 0.4` [released](https://github.com/Qiskit/qiskit-nature/releases/tag/0.4.0)
+     * `ibm-runtime 0.5` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.5.0)
 
 ***
  
