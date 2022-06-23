@@ -49,13 +49,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@pbark](https://github.com/pbark) and [@mrossinek](https://github.com/mrossinek)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-nature.svg)](https://github.com/Qiskit/qiskit-nature/releases)
- * [Updated Drivers](https://github.com/Qiskit/qiskit-nature/issues/147)
- * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
- * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
-
-**[0.4](https://github.com/Qiskit/qiskit-nature/milestone/2) (approx. date: Jun 2022)**
- - Lattice problem
- - Backlog
+   - Lattice problem
    - HDF5 integration
    - MP2 coefficients
    - PH hamiltonian
@@ -64,6 +58,10 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
    - Protein folding result interpretation
    - Logarithmic mapper
    - Finalize driver updates
+
+**[0.5](https://github.com/Qiskit/qiskit-nature/milestone/3) (approx. date: Nov 2022)**
+
+ * ??
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
