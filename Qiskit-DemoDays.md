@@ -55,8 +55,8 @@ Demo notebooks:
 ### Jun 23, 2022
 
 Recording:  
-Password:
-Demo notebooks:  
+Password:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-06-23  
 
  *  [Declan](https://github.com/declanmillar): Computing Møller-Plesset 2nd order corrections https://github.com/Qiskit/qiskit-nature/pull/590 
  *  [Kevin](https://github.com/kevinhartman): Time-Optimal Qubit Mapping (TOQM) integration https://github.com/Qiskit/qiskit-terra/pull/7825 https://github.com/qiskit-toqm/
