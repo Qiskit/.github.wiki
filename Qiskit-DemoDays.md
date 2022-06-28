@@ -54,8 +54,8 @@ Demo notebooks:
  
 ### Jun 23, 2022
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6cc1210f45d0b20c54ae97b87f2ffad0  
+Password: `Demoday20220623`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-06-23  
 
  *  [Declan](https://github.com/declanmillar): Computing Møller-Plesset 2nd order corrections https://github.com/Qiskit/qiskit-nature/pull/590 
