@@ -47,7 +47,7 @@ Password:
 Demo notebooks:  
 
  *  [Tanya](https://github.com/tgag17): Project #10 Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
- *  [Rafał](https://github.com/rafal-pracht) Project #16 Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
+ *  [Rafał](https://github.com/rafal-pracht) and [Sahar](https://github.com/saharbenrached): Project #16 Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
  *  TBD
 
 ***
