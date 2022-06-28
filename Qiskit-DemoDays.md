@@ -30,7 +30,7 @@ Demo notebooks:
 ### Jul 21, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  * [Max](https://github.com/mrossinek): QubitMappers https://github.com/Qiskit/qiskit-nature/issues/18
@@ -43,7 +43,7 @@ Demo notebooks:
 [Qiskit Advocate Mentorship Program (QAMP) Spring 22](https://github.com/qiskit-advocate/qamp-spring-22) Special
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  *  [Tanya](https://github.com/tgag17): Project #10 Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
