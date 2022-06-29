@@ -46,9 +46,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
+ *  [Yuma](https://github.com/YumaNK), [Kazumaza](https://github.com/kUmezawa) and [Daiki](https://github.com/daiki0623): Project #20 Implement new features and improve documentation in Operators https://github.com/qiskit-advocate/qamp-spring-22/issues/20
  *  [Tanya](https://github.com/tgag17): Project #10 Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
  *  [Rafał](https://github.com/rafal-pracht) and [Sahar](https://github.com/saharbenrached): Project #16 Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
- *  TBD
 
 ***
  
