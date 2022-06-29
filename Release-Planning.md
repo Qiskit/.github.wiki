@@ -22,9 +22,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * The introduction of the `qiskit.primitives` module. 
 
 **[0.21](https://github.com/Qiskit/qiskit-terra/milestone/23) (approx. date: June 30 2022)**
- Important Dates:
- * Feature, Deprecation, and Removal Proposal **Deadline: June 9, 2022**
- * Target RC1 date: June 23, 2022
+ * Important Dates:
+   * Feature, Deprecation, and Removal Proposal **Deadline: June 9, 2022**
+   * Target RC1 date: June 23, 2022
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
@@ -32,7 +32,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
  * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
-**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: ??)**
+**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: end of July)**
  * ??
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
