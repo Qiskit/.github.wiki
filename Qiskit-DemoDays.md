@@ -46,10 +46,14 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  [Yuma](https://github.com/YumaNK), [Kazumaza](https://github.com/kUmezawa) and [Daiki](https://github.com/daiki0623): Project #20 Implement new features and improve documentation in Operators https://github.com/qiskit-advocate/qamp-spring-22/issues/20
- *  [Tanya](https://github.com/tgag17): Project #10 Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
- *  [Rafał](https://github.com/rafal-pracht) and [Sahar](https://github.com/saharbenrached): Project #16 Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
+ *  [Yuma](https://github.com/YumaNK), [Kazumaza](https://github.com/kUmezawa) and [Daiki](https://github.com/daiki0623): Implement new features and improve documentation in Operators https://github.com/qiskit-advocate/qamp-spring-22/issues/20
+ *  [Tanya](https://github.com/tgag17): Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
+ *  [Rafał](https://github.com/rafal-pracht) and [Sahar](https://github.com/saharbenrached): Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+     * `terra 0.21` released(?)
+     * `aer 0.11` to be released at the end of July
 
+   
 ***
  
 ### Jun 23, 2022
@@ -62,10 +66,10 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  *  [Kevin](https://github.com/kevinhartman): Time-Optimal Qubit Mapping (TOQM) integration https://github.com/Qiskit/qiskit-terra/pull/7825 https://github.com/qiskit-toqm/
  *  [Matthew](https://github.com/mtreinish): StagedPassManager class for pass manager with defined stages https://github.com/Qiskit/qiskit-terra/pull/6403
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.21` RC1 ~June 23th - Final release 30th(?)
-       - this unlocks `optimization` release, to be done soon after (?)
+     * `terra 0.21` RC1 June ~23th - Final release June ~30th
      * `nature 0.4` [released](https://github.com/Qiskit/qiskit-nature/releases/tag/0.4.0)
      * `ibm-runtime 0.5` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.5.0)
+     * `optimization 0.4` to be released soon
 
 ***
  
