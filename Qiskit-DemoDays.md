@@ -33,7 +33,7 @@ Password:
 Demo notebooks:  
 
  *  [Priti](https://github.com/priti-ashvin-shah-ibm): Qiskit Metal https://qiskit.org/metal
- *  TBD
+ *  [Iskandar](https://github.com/IceKhan13): TBD
  *  TBD
 
 ***
