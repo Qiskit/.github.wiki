@@ -4,13 +4,113 @@ The goal is to be a meeting point for Qiskit developers, where we share coming f
 
 The general agenda consist of two parts:
 
- * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is Q&A/feedback after each demo. Including Q&A the amount of time allocated for each demos is 15 mins.
+ * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is Q&A/feedback after each demo. Including Q&A the amount of time allocated for each demo is 15 mins.
  * Release news (15 mins or less): We share recent or coming releases. Bring your news!
 
 The link with the recording is usually posted in the next days after. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
 If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
 
+<!--
+***
+
+Until Feb, 2023 - **Break**  
+
+***
+
+### Dec 8, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+
+***
+ 
+### Nov 24, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+***
+ 
+### Nov 10, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+***
+ 
+### Oct 27, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+***
+ 
+### Oct 13, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+***
+ 
+### Sep 29, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  [Max](https://github.com/mrossinek): Towards a non-driver focused future in Qiskit Nature https://github.com/Qiskit/qiskit-nature/issues/701
+ *  TBD
+ *  TBD
+***
+ 
+### Sep 15, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
+
+***
+ 
+### Sep 1, 2022
+
+Recording:  
+Password:
+Demo notebooks:  
+
+ *  TBD
+ *  TBD
+ *  TBD
 
 ***
  
@@ -25,6 +125,7 @@ Demo notebooks:
  *  TBD
 
 ***
+-->
  
 ### Aug 4, 2022
 
@@ -61,7 +162,8 @@ Demo notebooks:
  *  [Tanya](https://github.com/tgag17): Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
  *  [Rafał](https://github.com/rafal-pracht) and [Sahar](https://github.com/saharbenrached): Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.21` released(?)
+     * `terra 0.21` [released](https://github.com/Qiskit/qiskit-terra/releases/tag/0.21.0)
+     * `optimziation 0.4` [released](https://github.com/Qiskit/qiskit-optimization/releases/tag/0.4.0).
      * `aer 0.11` to be released at the end of July
 
    
