@@ -30,16 +30,8 @@ Demo notebooks:
 
 
 ***
- 
-### Nov 24, 2022
 
-Recording:  
-Password:
-Demo notebooks:  
-
- *  TBD
- *  TBD
- *  TBD
+Nov 24, 2022 - **Break**  
 
 ***
  
