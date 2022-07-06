@@ -91,6 +91,7 @@ Demo notebooks:
  *  TBD
  *  TBD
  *  TBD
+-->
 
 ***
  
@@ -103,7 +104,6 @@ Demo notebooks:
  *  TBD
  *  TBD
  *  TBD
--->
 
 ***
  
@@ -114,20 +114,12 @@ Password:
 Demo notebooks:  
 
  *  [Drew](https://github.com/dsvandet): Qiskit QEC https://github.com/qiskit-community/qiskit-qec
- *  TBD
- *  TBD
-
-***
- 
-### Aug 4, 2022
-
-Recording:  
-Password:
-Demo notebooks:  
-
  *  [Priti](https://github.com/priti-ashvin-shah-ibm): Qiskit Metal https://qiskit.org/metal
  *  [Iskandar](https://github.com/IceKhan13): TBD
- *  TBD
+
+***
+
+Aug 4, 2022 - **Break**  
 
 ***
  
