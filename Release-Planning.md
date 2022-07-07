@@ -36,7 +36,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-optimization.svg)](https://github.com/Qiskit/qiskit-optimization/releases)
 
-**0.4 (approx. date: ?)**
+**0.5 (approx. date: ?)**
 
  * ?
 
