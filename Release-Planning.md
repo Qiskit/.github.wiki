@@ -35,13 +35,10 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-optimization.svg)](https://github.com/Qiskit/qiskit-optimization/releases)
- * [Gurobi Optimizer](https://github.com/Qiskit/qiskit-optimization/pull/45)
- * [Model translation framework](https://github.com/Qiskit/qiskit-optimization/pull/122)
- * [Indicator constraint](https://github.com/Qiskit/qiskit-optimization/pull/151)
- * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
- * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-**0.4 (approx. date: Jul 2022, after Terra 0.21 release)**
+**0.4 (approx. date: ?)**
+
+ * ?
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@pbark](https://github.com/pbark) and [@mrossinek](https://github.com/mrossinek)  
