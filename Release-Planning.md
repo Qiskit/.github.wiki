@@ -106,7 +106,7 @@ Key contact(s): [@rathishcholarajan](https://github.com/rathishcholarajan), [@da
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
 
-**0.6 (approx. date: ??)**
+**0.7 (approx. date: ??)**
  * ??
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
