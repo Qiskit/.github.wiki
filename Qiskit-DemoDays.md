@@ -148,6 +148,7 @@ Demo notebooks:
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
      * `terra 0.21` [released](https://github.com/Qiskit/qiskit-terra/releases/tag/0.21.0)
      * `optimziation 0.4` [released](https://github.com/Qiskit/qiskit-optimization/releases/tag/0.4.0).
+     * `qiskit-ibm-runtime 0.6` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.6.0)
      * `aer 0.11` to be released at the end of July
 
    
