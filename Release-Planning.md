@@ -17,14 +17,11 @@ For future release:
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-terra.svg)](https://github.com/Qiskit/qiskit-terra/releases)
- * The introduction of multithreaded modules written in Rust to accelerate the performance of certain portions of Qiskit Terra and improve scaling with larger numbers of qubits. 
- * More native support for working with a `Target` in the transpiler. 
- * The introduction of the `qiskit.primitives` module. 
 
-**[0.21](https://github.com/Qiskit/qiskit-terra/milestone/23) (approx. date: June 30 2022)**
+**[0.22](https://github.com/Qiskit/qiskit-terra/milestone/26) (approx. date: Dec 2022)**
  * Important Dates:
-   * Feature, Deprecation, and Removal Proposal **Deadline: June 9, 2022**
-   * Target RC1 date: June 23, 2022
+   * Feature, Deprecation, and Removal Proposal **Deadline: early-Nov 2022**
+   * Target RC1 date: late-Nov, 2022
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
