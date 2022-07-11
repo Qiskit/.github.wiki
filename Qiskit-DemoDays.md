@@ -132,6 +132,10 @@ Demo notebooks:
  * [Max](https://github.com/mrossinek): QubitMappers https://github.com/Qiskit/qiskit-nature/issues/18
  * [Naoki](https://github.com/nkanazawa1989): Serializable parametric pulse https://github.com/Qiskit/qiskit-terra/pull/7821 
  * [Itoko](https://github.com/itoko): compute coherence limit error https://github.com/Qiskit/qiskit-experiments/pull/779
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+     * `terra` moving towards to a fixed 3-month release cycle: Oct-Jan-April-July.
+
+
 ***
  
 ### Jul 7, 2022
