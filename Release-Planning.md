@@ -18,10 +18,10 @@ For future release:
 Key contact: [@1ucian0](https://github.com/1ucian0)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-terra.svg)](https://github.com/Qiskit/qiskit-terra/releases)
 
-**[0.22](https://github.com/Qiskit/qiskit-terra/milestone/26) (approx. date: Dec 2022)**
+**[0.22](https://github.com/Qiskit/qiskit-terra/milestone/26) (early Oct 2022)**
  * Important Dates:
-   * Feature, Deprecation, and Removal Proposal **Deadline: early-Nov 2022**
-   * Target RC1 date: late-Nov, 2022
+   - Feature, Deprecation, and Removal Proposal Deadline: September 8, 2022
+   - Target RC1 date: September 22, 2022
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
