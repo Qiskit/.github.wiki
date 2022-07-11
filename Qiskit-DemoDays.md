@@ -138,8 +138,8 @@ Demo notebooks:
 
 [Qiskit Advocate Mentorship Program (QAMP) Spring 22](https://github.com/qiskit-advocate/qamp-spring-22) Special
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=878831b2c8fafbc80866c95ab2723619    
+Password: `Demoday20220707`  
 Demo notebooks:  
 
  *  [Yuma](https://github.com/YumaNK), [Kazumaza](https://github.com/kUmezawa) and [Daiki](https://github.com/daiki0623): Implement new features and improve documentation in Operators https://github.com/qiskit-advocate/qamp-spring-22/issues/20
