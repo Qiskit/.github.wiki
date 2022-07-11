@@ -18,7 +18,7 @@ For future release:
 Key contact: [@1ucian0](https://github.com/1ucian0)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-terra.svg)](https://github.com/Qiskit/qiskit-terra/releases)
 
-Terra has a fixed 3-month Oct-Jan-April-July cycle.
+Terra has a fixed 3-month Jan-April-July-Oct cycle.
 
 **[0.22](https://github.com/Qiskit/qiskit-terra/milestone/26) (early Oct 2022)**
  * Important Dates:
