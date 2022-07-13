@@ -144,7 +144,7 @@ Demo notebooks:
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=878831b2c8fafbc80866c95ab2723619    
 Password: `Demoday20220707`  
-Demo notebooks:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-07-07  
 
  *  [Yuma](https://github.com/YumaNK), [Kazumaza](https://github.com/kUmezawa) and [Daiki](https://github.com/daiki0623): Implement new features and improve documentation in Operators https://github.com/qiskit-advocate/qamp-spring-22/issues/20
  *  [Tanya](https://github.com/tgag17): Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
