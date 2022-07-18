@@ -8,11 +8,7 @@ Currently includes:
  * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	
  * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
  * In process to be removed:
-   * [Qiskit Ignis](#qiskit-ignis) `qiskit-ignis`		
    * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`		
-
-For future release:
- * Remove `qiskit-ignis` (deprecated in 0.33 - Dec 2021) with the `qiskit-terra` 0.21 release.
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
@@ -133,16 +129,6 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 **0.3 (approx. date: ??)**
  * ??
 
-## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
-
-**_maintenance and compatibility fixes only_ state until retirement (not before April 2022). It is being replaced by qiskit-experiments**
-
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ignis.svg)](https://github.com/Qiskit/qiskit-ignis/releases)
- * small additions in topological codes
- * Deprecates the methods and functions that are going to live in qiskit-experiments
- * Once release, it will be in _maintenance and compatibility fixes only_ state until retirement. 
- * Migration guide: https://github.com/Qiskit/qiskit-ignis#migration-guide
-
 
 ## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
 **Key contact:** [@zlatko-minev](https://github.com/zlatko-minev)  
@@ -155,6 +141,16 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ***
 
 # Deprecated packages
+
+These repositories are archived and no longer maintained.
+
+## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ignis.svg)](https://github.com/Qiskit/qiskit-ignis/releases)
+
+Repository was archived on July 2022.  
+
+Replaced by `qiskit-experiments`. Checkout [the migration guide](https://github.com/Qiskit/qiskit-ignis#migration-guide).
+
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Current release: never released.
