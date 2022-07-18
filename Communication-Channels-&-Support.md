@@ -8,6 +8,7 @@ If you have found a bug or would like to request a feature you can open an issue
 * [Qiskit SDK repositories](https://github.com/qiskit-community)
 * [Qiskit Community repositories](https://github.com/Qiskit/)
 * [Providers repositories](https://github.com/Qiskit-Partners)
+* [Research repositories](https://github.com/qiskit-research)
 
 # Qiskit Slack
 Channels for general questions on implementation:
