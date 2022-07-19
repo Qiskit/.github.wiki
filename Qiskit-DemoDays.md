@@ -134,6 +134,7 @@ Demo notebooks:
  * [Itoko](https://github.com/itoko): compute coherence limit error https://github.com/Qiskit/qiskit-experiments/pull/779
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
      * `terra` moving towards to a fixed 3-month release cycle: Jan-April-July-Oct.
+     * Since `qiskit 0.32`, `ignis` was removed from the meta-package and the repo was archived.
 
 
 ***
