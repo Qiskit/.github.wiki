@@ -41,6 +41,6 @@ Twice a month a core maintainer will be hosting a 1hr webex session where anyone
 
 * [Quantum Computing Stack Exchange](https://quantumcomputing.stackexchange.com/) - for questions on specific Qiskit implementation or general quantum computing
 
-***
-
-Want to leave anonymous feedback about your experience using Qiskit and/or interacting with the community? You can give us your feedback at [qisk.it/feedback](https://qisk.it/feedback)
+# General Feedback
+Want to leave anonymous feedback about your experience using Qiskit and/or interacting with the community? 
+You can give us your feedback at [qisk.it/feedback](https://qisk.it/feedback)
