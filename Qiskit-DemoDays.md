@@ -129,9 +129,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  [Max](https://github.com/mrossinek): Towards a non-driver focused future in Qiskit Nature https://github.com/Qiskit/qiskit-nature/issues/701
- * [Naoki](https://github.com/nkanazawa1989): Serializable parametric pulse https://github.com/Qiskit/qiskit-terra/pull/7821 
+ * [Naoki](https://github.com/nkanazawa1989): Serializable parametric pulse https://github.com/Qiskit/qiskit-terra/pull/7821 https://github.com/Qiskit/qiskit-terra/pull/7300
  * [Itoko](https://github.com/itoko): compute coherence limit error https://github.com/Qiskit/qiskit-experiments/pull/779
+ *  [Max](https://github.com/mrossinek): Towards a non-driver focused future in Qiskit Nature https://github.com/Qiskit/qiskit-nature/issues/701
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
      * `terra` moving towards to a fixed 3-month release cycle: Jan-April-July-Oct.
      * Since `qiskit 0.32`, `ignis` was removed from the meta-package and the repo was archived.
