@@ -125,8 +125,8 @@ Aug 4, 2022 - **Break**
  
 ### Jul 21, 2022
 
-Recording:  
-Password:  
+Recording : https://ibm.webex.com/ibm/ldr.php?RCID=56275201510f0577317ae4ab0c710bbe  
+Password: `Demoday20220721`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-07-21  
 
  * [Naoki](https://github.com/nkanazawa1989): Serializable parametric pulse https://github.com/Qiskit/qiskit-terra/pull/7821 https://github.com/Qiskit/qiskit-terra/pull/7300
