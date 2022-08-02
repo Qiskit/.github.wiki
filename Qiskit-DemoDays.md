@@ -65,7 +65,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- *  TBD
+ *  Edward Chen: TBD
  *  TBD
  *  TBD
 
