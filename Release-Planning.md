@@ -5,10 +5,13 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html) 
 
 Currently includes: 
- * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	
- * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
+ * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	 
  * In process to be removed:
-   * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`		
+   * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
+   * [Qiskit Aer](#qiskit-aer):
+       * `qiskit-aer 0.11` start the deprecation timer for removing it as a release note. 
+       * `qiskit-terra 0.22` or after `qiskit-aer 0.11`, the namespace `qiskit.provider.aer` and `qiskit.Aer` will deprecate warning.
+       * 6 months later after `qiskit-aer 0.11`, the package will be removed from the meta-package. 
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
@@ -21,6 +24,8 @@ Terra has a fixed 3-month Jan-April-July-Oct cycle.
    - Feature, Deprecation, and Removal Proposal Deadline: September 8, 2022
    - Target RC1 date: September 22, 2022
  * (possible?) deprecation of Python 3.7
+ * `qiskit.provider.aer` and `qiskit.Aer` will be deprecated
+
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
@@ -28,8 +33,8 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
  * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
-**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: end of July)**
- * ??
+**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: mid-August)**
+ * `qiskit.provider.Aer` to be renamed `qiskit_aer` https://github.com/Qiskit/qiskit-aer/pull/1526
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
