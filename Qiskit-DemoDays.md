@@ -105,7 +105,7 @@ Demo notebooks:
 
  *  TBD
  *  Sitong: frequency-collision-aware layout algorithm
- *  [Iskandar](https://github.com/IceKhan13): TBD
+ *  [Abby](https://github.com/javabster): TBD
 
 ***
  
