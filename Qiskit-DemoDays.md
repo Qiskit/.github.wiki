@@ -103,7 +103,7 @@ Recording:
 Password:
 Demo notebooks:  
 
- *  TBD
+ *  [Drew](https://github.com/dsvandet): Qiskit QEC https://github.com/qiskit-community/qiskit-qec
  *  Sitong: frequency-collision-aware layout algorithm
  *  [Abby](https://github.com/javabster): TBD
 
@@ -112,12 +112,12 @@ Demo notebooks:
 ### Aug 18, 2022
 
 Recording:  
-Password:
-Demo notebooks:  
+Password:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-08-18  
 
- *  [Drew](https://github.com/dsvandet): Qiskit QEC https://github.com/qiskit-community/qiskit-qec
  *  [Priti](https://github.com/priti-ashvin-shah-ibm): Qiskit Metal https://qiskit.org/metal
  *  Tamiya: Suffix averaging optimizer for VQE
+ *  [Matthew](https://github.com/mtreinish): Sabre improvements
 
 ***
 
