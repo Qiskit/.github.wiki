@@ -111,8 +111,8 @@ Demo notebooks:
  
 ### Aug 18, 2022
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e311ff0f767a9ea9749d2f1df30fd4e6    
+Password: `Demoday20220818`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-08-18  
 
  *  [Priti](https://github.com/priti-ashvin-shah-ibm): Qiskit Metal https://qiskit.org/metal
