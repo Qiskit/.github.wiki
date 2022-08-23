@@ -118,6 +118,8 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  *  [Priti](https://github.com/priti-ashvin-shah-ibm): Qiskit Metal https://qiskit.org/metal
  *  Tamiya: Suffix averaging optimizer for VQE https://arxiv.org/abs/2111.07952
  *  [Matthew](https://github.com/mtreinish): Sabre performance improvements https://github.com/Qiskit/qiskit-terra/pull/7977
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+     * `aer` release at the end of the month. This release will start the process of removing `aer` out of the metapackage. 
 
 ***
 
