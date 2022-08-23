@@ -116,8 +116,8 @@ Password: `Demoday20220818`
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-08-18  
 
  *  [Priti](https://github.com/priti-ashvin-shah-ibm): Qiskit Metal https://qiskit.org/metal
- *  Tamiya: Suffix averaging optimizer for VQE
- *  [Matthew](https://github.com/mtreinish): Sabre improvements
+ *  Tamiya: Suffix averaging optimizer for VQE https://arxiv.org/abs/2111.07952
+ *  [Matthew](https://github.com/mtreinish): Sabre performance improvements https://github.com/Qiskit/qiskit-terra/pull/7977
 
 ***
 
