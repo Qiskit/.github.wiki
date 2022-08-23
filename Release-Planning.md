@@ -33,8 +33,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
  * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
 
-**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: mid-August)**
+**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: end-August)**
  * `qiskit.provider.Aer` to be renamed `qiskit_aer` https://github.com/Qiskit/qiskit-aer/pull/1526
+ * The process to remove `qiskit-aer` package from the metapackage is starting in this release. See https://github.com/qiskit-community/feedback/wiki/Release-Planning#qiskit-metapackage for more information.
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
