@@ -21,7 +21,7 @@ Until Feb, 2023 - **Break**
 ### Dec 8, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  *  TBD
@@ -38,7 +38,7 @@ Nov 24, 2022 - **Break**
 ### Nov 10, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  *  TBD
@@ -50,7 +50,7 @@ Demo notebooks:
 ### Oct 27, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  *  TBD
@@ -62,7 +62,7 @@ Demo notebooks:
 ### Oct 13, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  *  Edward Chen: TBD
@@ -74,7 +74,7 @@ Demo notebooks:
 ### Sep 29, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  *  TBD
@@ -88,7 +88,7 @@ Demo notebooks:
 ### Sep 15, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks:  
 
  *  TBD
@@ -104,8 +104,8 @@ Password:
 Demo notebooks:  
 
  *  [Drew](https://github.com/dsvandet): Qiskit QEC https://github.com/qiskit-community/qiskit-qec
- *  Sitong: frequency-collision-aware layout algorithm
- *  [Abby](https://github.com/javabster): TBD
+ *  [Sitong](https://github.com/sitong1011): Frequency Collision-aware Layout Passes https://github.com/Qiskit/qiskit-terra/pull/8621
+ *  [Abby](https://github.com/javabster): Qiskit ecosystem https://qiskit.org/ecosystem
 
 ***
  
