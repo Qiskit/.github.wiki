@@ -91,7 +91,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  TBD
+ *  [Matthew](https://github.com/mtreinish): stage plugin interface for `transpile` https://github.com/Qiskit/qiskit-terra/pull/8305
  *  TBD
  *  TBD
 
