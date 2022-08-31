@@ -23,6 +23,7 @@ Terra has a fixed 3-month Jan-April-July-Oct cycle.
  * Important Dates:
    - Feature, Deprecation, and Removal Proposal Deadline: September 8, 2022
    - Target RC1 date: September 22, 2022
+   - Aimed released: October 04, 2022
  * (possible?) deprecation of Python 3.7
  * `qiskit.provider.aer` and `qiskit.Aer` will be deprecated
 
