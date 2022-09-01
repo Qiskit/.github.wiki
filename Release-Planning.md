@@ -21,11 +21,15 @@ Terra has a fixed 3-month Jan-April-July-Oct cycle.
 
 **[0.22](https://github.com/Qiskit/qiskit-terra/milestone/26) (early Oct 2022)**
  * Important Dates:
-   - Feature, Deprecation, and Removal Proposal Deadline: September 8, 2022
-   - Target RC1 date: September 22, 2022
-   - Aimed released: October 04, 2022
- * (possible?) deprecation of Python 3.7
+   - Feature, Deprecation, and Removal Proposal Deadline: September 15th, 2022
+   - Target RC1 date: September 29th, 2022
+   - Aimed released: October 11th, 2022
  * `qiskit.provider.aer` and `qiskit.Aer` will be deprecated
+ * Custom backend transpiler stages: https://github.com/Qiskit/qiskit-terra/pull/8648
+ * Transpiler Plugins: https://github.com/Qiskit/qiskit-terra/pull/8305
+ * Sabre things: https://github.com/Qiskit/qiskit-terra/pull/8552, https://github.com/Qiskit/qiskit-terra/pull/8572, https://github.com/Qiskit/qiskit-terra/pull/8388, and https://github.com/Qiskit/qiskit-terra/pull/7977
+ * Algorithms to primitives
+ * Transpiler support for control flow: https://github.com/Qiskit/qiskit-terra/issues/8630
 
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
