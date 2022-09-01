@@ -110,6 +110,7 @@ Demo notebooks:
      * `terra` release was postponed a week.
      * `ibm-provider` initial release planned for end of September.
        * Starting the process to deprecate `ibmq-provider` (after that, `ibmq-provider 0.20` will deprecate.
+     * `aer 0.11` to be released soon.
      * Recent releases:
        * `experiments 0.4` [released](https://github.com/Qiskit/qiskit-experiments/releases/tag/0.4.0).
        * `dynamics 0.3` [released](https://github.com/Qiskit/qiskit-dynamics/releases/tag/0.3.0).
