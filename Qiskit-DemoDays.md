@@ -75,6 +75,8 @@ Demo notebooks:
  
 ### Sep 29, 2022
 
+Primitive special edition!
+
 Recording:  
 Password:  
 Demo notebooks:  
@@ -91,9 +93,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  [Matthew](https://github.com/mtreinish): stage plugin interface for `transpile` https://github.com/Qiskit/qiskit-terra/pull/8305
- *  [Tara](https://github.com/murphytarra): Quantum Convolutional Neural Networks. https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
- *  TBD
+ *  [Matthew](https://github.com/mtreinish): stage plugin interface for `transpile` - https://github.com/Qiskit/qiskit-terra/pull/8305
+ *  [Tara](https://github.com/murphytarra): Quantum Convolutional Neural Networks - https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
+ *  [ElePT](https://github.com/ElePT): Fidelity interface using primitives - https://github.com/Qiskit/qiskit-terra/pull/8303
 
 ***
  
