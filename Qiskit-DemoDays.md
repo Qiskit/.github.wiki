@@ -69,6 +69,8 @@ Demo notebooks:
  *  TBD
  *  TBD
 
+-->
+
 ***
  
 ### Sep 29, 2022
@@ -81,8 +83,6 @@ Demo notebooks:
  *  TBD
  *  TBD
 
--->
-
 ***
  
 ### Sep 15, 2022
@@ -92,7 +92,7 @@ Password:
 Demo notebooks:  
 
  *  [Matthew](https://github.com/mtreinish): stage plugin interface for `transpile` https://github.com/Qiskit/qiskit-terra/pull/8305
- *  TBD
+ *  Tara: Quantum Convolutional Neural Networks. https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
  *  TBD
 
 ***
