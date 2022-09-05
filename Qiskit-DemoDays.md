@@ -103,15 +103,16 @@ Demo notebooks:
 
 Recording:  
 Password:
-Demo notebooks:  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-09-01  
 
  *  [Drew](https://github.com/dsvandet): Qiskit QEC https://github.com/qiskit-community/qiskit-qec
  *  [Sitong](https://github.com/sitong1011): Frequency Collision-aware Layout Passes https://github.com/Qiskit/qiskit-terra/pull/8621
  *  [Abby](https://github.com/javabster): Qiskit ecosystem https://qiskit.org/ecosystem
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra` release was postponed a week.
-     * `ibm-provider` initial release planned for end of September.
-       * Starting the process to deprecate `ibmq-provider` (after that, `ibmq-provider 0.20` will deprecate.
+     * `terra 0.22` release was postponed a week.
+     * `ibm-provider 0.1` initial release planned for end of September.
+       * After that, `ibmq-provider 0.20` will release with deprecation in favor of `ibm-provider`
+       * `ibm-provider 0.1` wont be included in the metapackage
      * `aer 0.11` to be released soon.
      * Recent releases:
        * `experiments 0.4` [released](https://github.com/Qiskit/qiskit-experiments/releases/tag/0.4.0).
