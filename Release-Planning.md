@@ -90,10 +90,13 @@ Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
 
-0.19 is the last release of qiskit-ibmq-provider. It will be split into 3 separate providers:
+0.19 is the last release of qiskit-ibmq-provider with new features. It will be split into 3 separate providers:
   * qiskit-ibm-provider
   * qiskit-ibm-experiment
   * qiskit-ibm-runtime 
+
+**0.20 (approx. date: end of Sep)**
+ * deprecation warning and migration guide
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
 Key contact: TBD  
