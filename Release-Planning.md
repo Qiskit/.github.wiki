@@ -96,11 +96,11 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
   * qiskit-ibm-runtime 
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
-Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
+Key contact: TBD  
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.1 (approx. date: blocked on web API changes)**
+**0.1 (approx. date: end of Sep)**
  * Initial release
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
