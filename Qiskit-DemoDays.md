@@ -81,8 +81,8 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  TBD
- *  TBD
+ *  [a-matsuo](https://github.com/a-matsuo): Gradients with the primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
+ *  [Declan](https://github.com/declanmillar): VQE on primitives
  *  TBD
 
 ***
