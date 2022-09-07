@@ -58,7 +58,8 @@ Demo notebooks:
  *  TBD
 
 ***
- 
+-->
+
 ### Oct 13, 2022
 
 Recording:  
@@ -70,7 +71,7 @@ Demo notebooks:
  *  TBD
 
 ***
- 
+
 ### Sep 29, 2022
 
 Primitive special edition!
