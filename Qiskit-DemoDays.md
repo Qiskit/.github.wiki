@@ -69,8 +69,6 @@ Demo notebooks:
  *  TBD
  *  TBD
 
--->
-
 ***
  
 ### Sep 29, 2022
@@ -81,9 +79,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  [a-matsuo](https://github.com/a-matsuo): Gradients with the primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
+ *  [a-matsuo](https://github.com/a-matsuo): Gradients on primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
  *  [Declan](https://github.com/declanmillar): VQE on primitives
- *  TBD
+ *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
 
 ***
  
