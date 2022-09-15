@@ -95,13 +95,15 @@ Demo notebooks:
  *  [Matthew](https://github.com/mtreinish): stage plugin interface for `transpile` - https://github.com/Qiskit/qiskit-terra/pull/8305
  *  [Tara](https://github.com/murphytarra): Quantum Convolutional Neural Networks - https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
  *  [ElePT](https://github.com/ElePT): Fidelity interface using primitives - https://github.com/Qiskit/qiskit-terra/pull/8303
-
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+     * `aer 0.11` released today.
+     * `terra 0.22` API freeze starting today.
 ***
  
 ### Sep 1, 2022
 
 Recording:  
-Password:
+Password:  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-09-01  
 
  *  [Drew](https://github.com/dsvandet): Qiskit QEC https://github.com/qiskit-community/qiskit-qec
