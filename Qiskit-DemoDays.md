@@ -96,14 +96,14 @@ Demo notebooks:
  *  [Tara](https://github.com/murphytarra): Quantum Convolutional Neural Networks - https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
  *  [ElePT](https://github.com/ElePT): Fidelity interface using primitives - https://github.com/Qiskit/qiskit-terra/pull/8303
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `aer 0.11` released today.
+     * `aer 0.11` [released](https://github.com/Qiskit/qiskit-aer/releases/tag/0.11.0) today.
      * `terra 0.22` API freeze starting today.
 ***
  
 ### Sep 1, 2022
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=b06100e609dde8a7abfe367b16df1fef  
+Password: `Demoday20220901`  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-09-01  
 
  *  [Drew](https://github.com/dsvandet): Qiskit QEC https://github.com/qiskit-community/qiskit-qec
