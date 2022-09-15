@@ -36,11 +36,13 @@ Terra has a fixed 3-month Jan-April-July-Oct cycle.
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aer.svg)](https://github.com/Qiskit/qiskit-aer/releases)  
 
- * [Cluster backend for shots](https://github.com/Qiskit/qiskit-aer/pull/1298) with Dask
+ * It is now recommended to import from the package `qiskit_aer` rather than `qiskit.providers.aer`, though those imports will continue to work for several more Terra versions, and will begin warning shortly.  This is one of the last pieces of work towards completely disentangling the old namespace packaging. https://github.com/Qiskit/qiskit-aer/pull/1526 See https://github.com/qiskit-community/feedback/wiki/Release-Planning#qiskit-metapackage for more information.
+ * A new subclass of `qiskit.quantum_info.Statevector` that uses Aer’s simulators to evolve.
+ * Aer's implementation of `Sampler` and `Estimator` (subject to any changes to the interface Terra 0.22 makes)
+ * Support for running with Nvidia’s cuQuantum.
 
-**[0.11](https://github.com/Qiskit/qiskit-aer/milestone/18) (approx. date: end-August)**
- * `qiskit.provider.Aer` to be renamed `qiskit_aer` https://github.com/Qiskit/qiskit-aer/pull/1526
- * The process to remove `qiskit-aer` package from the metapackage is starting in this release. See https://github.com/qiskit-community/feedback/wiki/Release-Planning#qiskit-metapackage for more information.
+**[0.12](https://github.com/Qiskit/qiskit-aer/milestone/21) (approx. date: ??)**
+ * ??
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
