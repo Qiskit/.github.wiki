@@ -9,9 +9,9 @@ Currently includes:
  * In process to be removed:
    * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
    * [Qiskit Aer](#qiskit-aer):
-       * `qiskit-aer 0.11` start the deprecation timer for removing it as a release note. 
-       * `qiskit-terra 0.22` or after `qiskit-aer 0.11`, the namespace `qiskit.provider.aer` and `qiskit.Aer` will deprecate warning.
-       * 6 months later after `qiskit-aer 0.11`, the package will be removed from the meta-package. 
+       * `qiskit-aer 0.11` start the deprecation timer for removing it as a release note and allows for `qiskit_aer` to be use instead of `qiskit.providers.aer`.
+       * In `qiskit-terra 0.22` the namespace `qiskit.provider.aer` and `qiskit.Aer` will deprecate warning.
+       * 6 months later after `qiskit-aer 0.11` (Sep 15, 2022), the package will be removed from the meta-package (not before April, 2023). 
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
