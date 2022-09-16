@@ -127,23 +127,16 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
- * Additional experiments to support monitoring and calibrations workflow
- * Improved handling of analysis callbacks and experiment metadata
- * Restless experiments
 
-**[0.4](https://github.com/Qiskit/qiskit-experiments/milestone/4) (approx. date: ??)**
- * ??
+**0.5 (approx. date: TBD)**
+ * ?
 
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-dynamics.svg)](https://github.com/Qiskit/qiskit-dynamics/releases)  
- * Add support for JAX sparse type - recommended only for use on CPU.
- * Add parallelized JAX fixed-step solvers - recommended only for use on GPU.
- * Refactor dispatch and Array class, separating Array from dispatch module, and 
-   deprecating direct usage of the dispatch module in preparation for future changes.
 
-**0.3 (approx. date: ??)**
- * ??
+**0.4 (approx. date: TBD)**
+ * ?
 
 
 ## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
