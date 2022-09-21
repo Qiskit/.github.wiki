@@ -80,12 +80,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
 Key contact: [@adekusar-drl](https://github.com/adekusar-drl)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
- - New algorithm `EffectiveDimension` based on the paper https://arxiv.org/abs/2112.04807 and a new tutorial
- - New API for saving/loading and continuous model training and a new tutorial
- - Toy datasets are deprecated now
 
-**0.5 (approx. date: ??)**
- - ??
+**0.5 (approx. date: after `terra 0.22`)**
+ - Deprecate the runtime client: https://github.com/Qiskit/qiskit-machine-learning/issues/472
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
