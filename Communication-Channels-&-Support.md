@@ -66,4 +66,4 @@ Twice a month a core maintainer will be hosting a 1hr webex session where anyone
 
 # General Feedback
 Want to leave anonymous feedback about your experience using Qiskit and/or interacting with the community? 
-You can give us your feedback at [qisk.it/feedback](https://qisk.it/feedback)
+You can give us your feedback at [qisk.it/feedback](https://qisk.it/feedback). If you prefer e-email, hello-at-qiskit.org .
