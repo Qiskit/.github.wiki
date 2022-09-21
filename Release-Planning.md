@@ -82,6 +82,10 @@ Key contact: [@adekusar-drl](https://github.com/adekusar-drl)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
 
 **0.5 (approx. date: after `terra 0.22`)**
+ - Implement a new `QuantumKernel` based on the Fidelity primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/456
+ - Implement a new `EstimatorQNN` based on the Estimator primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/401
+ - Implement a new `SamplerQNN` based on the Sampler primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/400
+ - Add a new Quantum Convolutional Neural Network tutorial. Already available here: https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
  - Deprecate the runtime client: https://github.com/Qiskit/qiskit-machine-learning/issues/472
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
