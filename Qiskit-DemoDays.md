@@ -81,7 +81,8 @@ Password:
 Demo notebooks:  
 
  *  [a-matsuo](https://github.com/a-matsuo): Gradients on primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
- *  [Declan](https://github.com/declanmillar): VQE on primitives
+ *  [Declan](https://github.com/declanmillar): VQE on primitives - https://github.com/Qiskit/qiskit-terra/pull/8702
+https://github.com/Qiskit/qiskit-terra/pull/8669
  *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
      * `terra 0.22rc1` today?
