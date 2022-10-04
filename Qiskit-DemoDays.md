@@ -77,7 +77,7 @@ Demo notebooks:
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=dc9affe6080ff3822d6dcd3b1da9f9a1    
 Password: `Demoday20220929`  
-Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-09-29  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-09-29  
 
  *  [a-matsuo](https://github.com/a-matsuo): Gradients on primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
  *  [Declan](https://github.com/declanmillar): VQE on primitives - https://github.com/Qiskit/qiskit-terra/pull/8702
