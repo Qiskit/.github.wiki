@@ -46,6 +46,7 @@ Demo notebooks:
  *  TBD
 
 ***
+-->
  
 ### Oct 27, 2022
 
@@ -58,7 +59,7 @@ Demo notebooks:
  *  TBD
 
 ***
--->
+
 
 ### Oct 13, 2022
 
@@ -67,7 +68,7 @@ Password:
 Demo notebooks:  
 
  *  Edward Chen: TBD
- *  TBD
+ *  [ewinston](https://github.com/ewinston): transpiler support for control flow 
  *  TBD
 
 ***
