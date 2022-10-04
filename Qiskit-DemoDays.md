@@ -75,16 +75,16 @@ Demo notebooks:
 
 ### Sep 29, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=dc9affe6080ff3822d6dcd3b1da9f9a1    
+Password: `Demoday20220929`  
+Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-09-29  
 
  *  [a-matsuo](https://github.com/a-matsuo): Gradients on primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
  *  [Declan](https://github.com/declanmillar): VQE on primitives - https://github.com/Qiskit/qiskit-terra/pull/8702
 https://github.com/Qiskit/qiskit-terra/pull/8669
  *  [Luciano](https://github.com/1ucian0): Deprecate warning box in docs - https://github.com/Qiskit/qiskit-terra/pull/8600
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.22rc1` rescheduled for early October.
+     * `terra 0.22rc1` rescheduled for early October. The release for `terra 0.22` stays scheduled for Oct 11th.
      * `machine-learning 0.5` will be released after `terra 0.22`
 ***
  
