@@ -69,7 +69,7 @@ Demo notebooks:
 
  *  Edward Chen: TBD
  *  [ewinston](https://github.com/ewinston): transpiler support for control flow 
- *  TBD
+ *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
 
 ***
 
@@ -84,7 +84,7 @@ Demo notebooks:
  *  [a-matsuo](https://github.com/a-matsuo): Gradients on primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
  *  [Declan](https://github.com/declanmillar): VQE on primitives - https://github.com/Qiskit/qiskit-terra/pull/8702
 https://github.com/Qiskit/qiskit-terra/pull/8669
- *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
+ *  Luciano: 
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
      * `terra 0.22rc1` today?
      * `machine-learning 0.5` is blocked by `terra 0.22`
