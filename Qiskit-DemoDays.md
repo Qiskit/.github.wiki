@@ -75,8 +75,6 @@ Demo notebooks:
 
 ### Sep 29, 2022
 
-Primitive special edition!
-
 Recording:  
 Password:  
 Demo notebooks:  
@@ -84,10 +82,10 @@ Demo notebooks:
  *  [a-matsuo](https://github.com/a-matsuo): Gradients on primitives - https://github.com/Qiskit/qiskit-terra/pull/8528
  *  [Declan](https://github.com/declanmillar): VQE on primitives - https://github.com/Qiskit/qiskit-terra/pull/8702
 https://github.com/Qiskit/qiskit-terra/pull/8669
- *  Luciano: 
+ *  [Luciano](https://github.com/1ucian0): Deprecate warning box in docs - https://github.com/Qiskit/qiskit-terra/pull/8600
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.22rc1` today?
-     * `machine-learning 0.5` is blocked by `terra 0.22`
+     * `terra 0.22rc1` rescheduled for early October.
+     * `machine-learning 0.5` will be released after `terra 0.22`
 ***
  
 ### Sep 15, 2022
