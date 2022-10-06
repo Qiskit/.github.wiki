@@ -11,7 +11,6 @@ The link with the recording is usually posted in the next days after. The passwo
 
 If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
 
-<!--
 ***
 
 Until Feb, 2023 - **Break**  
@@ -30,7 +29,6 @@ Demo notebooks:
 
 
 ***
--->
 
 Nov 24, 2022 - **Break**  
 
