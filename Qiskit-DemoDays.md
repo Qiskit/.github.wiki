@@ -65,8 +65,8 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  Edward Chen: TBD
- *  [ewinston](https://github.com/ewinston): transpiler support for control flow 
+ *  [Edward](https://github.com/ehchen): Introduction to Dynamic Circuits and QEC with Qiskit
+ *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
  *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
 
 ***
