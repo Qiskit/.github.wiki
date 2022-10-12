@@ -52,7 +52,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  TBD
+ *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
  *  TBD
  *  TBD
 
@@ -66,8 +66,8 @@ Password:
 Demo notebooks:  
 
  *  [Edward](https://github.com/ehchen): Introduction to Dynamic Circuits and QEC with Qiskit
- *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
  *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
+ *  [Jake](https://github.com/jakelishman):  Builder interface for control-flow
 
 ***
 
