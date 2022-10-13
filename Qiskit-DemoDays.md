@@ -68,7 +68,10 @@ Demo notebooks:
  *  [Edward](https://github.com/ehchen): Introduction to Dynamic Circuits and QEC with Qiskit
  *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
  *  [Jake](https://github.com/jakelishman):  Builder interface for control-flow
-
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+     * `terra 0.22` is out today.
+     * `machine-learning 0.5` will be released soon.
+     * `experiments 0.5` will be released in Nov.
 ***
 
 ### Sep 29, 2022
