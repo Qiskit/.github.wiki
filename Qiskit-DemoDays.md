@@ -50,7 +50,7 @@ Demo notebooks:
 
 Recording:  
 Password:  
-Demo notebooks:  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-10-13  
 
  *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
  *  TBD
