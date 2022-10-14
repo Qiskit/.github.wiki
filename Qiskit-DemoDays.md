@@ -23,7 +23,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  TBD
+ *  [Hayk](https://github.com/hay-k): Qiskit-on-IQM provider https://github.com/iqm-finland/qiskit-on-iqm
  *  TBD
  *  TBD
 
