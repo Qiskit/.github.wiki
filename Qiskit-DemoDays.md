@@ -61,12 +61,12 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
 
 ### Oct 13, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=7dd6d003a213b43c3571838989187384  
+Password: `Demoday20221013`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-10-13  
 
- *  [Edward](https://github.com/ehchen): Introduction to Dynamic Circuits and QEC with Qiskit
  *  [dlasecki](https://github.com/dlasecki): Time evolution algorithm on primitives
+ *  [Edward](https://github.com/ehchen): Introduction to Dynamic Circuits and QEC with Qiskit
  *  [Jake](https://github.com/jakelishman):  Builder interface for control-flow
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
      * `terra 0.22` is out today.
