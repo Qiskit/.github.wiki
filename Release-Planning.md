@@ -10,7 +10,6 @@ Currently includes:
    * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
    * [Qiskit Aer](#qiskit-aer):
        * `qiskit-aer 0.11` start the deprecation timer for removing it as a release note and allows for `qiskit_aer` to be use instead of `qiskit.providers.aer`.
-       * In `qiskit-terra 0.22` the namespace `qiskit.provider.aer` and `qiskit.Aer` will deprecate warning.
        * 6 months later after `qiskit-aer 0.11` (Sep 15, 2022), the package will be removed from the meta-package (not before April, 2023). 
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
@@ -19,18 +18,16 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 Terra has a fixed 3-month Jan-April-July-Oct cycle.
 
-**[0.22](https://github.com/Qiskit/qiskit-terra/milestone/26) (early Oct 2022)**
- * Important Dates:
-   - Feature, Deprecation, and Removal Proposal Deadline: September 15th, 2022
-   - Target RC1 date: September 29th, 2022
-   - Aimed released: October 11th, 2022
- * `qiskit.provider.aer` and `qiskit.Aer` will be deprecated
  * Custom backend transpiler stages: https://github.com/Qiskit/qiskit-terra/pull/8648
  * Transpiler Plugins: https://github.com/Qiskit/qiskit-terra/pull/8305
- * Sabre things: https://github.com/Qiskit/qiskit-terra/pull/8552, https://github.com/Qiskit/qiskit-terra/pull/8572, https://github.com/Qiskit/qiskit-terra/pull/8388, and https://github.com/Qiskit/qiskit-terra/pull/7977
+ * Sabre performance improvements: https://github.com/Qiskit/qiskit-terra/pull/8552, https://github.com/Qiskit/qiskit-terra/pull/8572, https://github.com/Qiskit/qiskit-terra/pull/8388, and https://github.com/Qiskit/qiskit-terra/pull/7977
  * Algorithms to primitives
  * Transpiler support for control flow: https://github.com/Qiskit/qiskit-terra/issues/8630
 
+**[0.23](https://github.com/Qiskit/qiskit-terra/milestone/28) (Jan 2023)**
+ * Important Dates:
+   - Feature, Deprecation, and Removal Proposal Deadline: January 5, 2023
+   - Target RC1 date: January 19, 2023
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
