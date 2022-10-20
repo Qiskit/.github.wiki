@@ -53,7 +53,7 @@ Password:
 Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-10-13  
 
  *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
- *  TBD
+ *  [Anton](https://github.com/adekusar-drl): New QuantumKernel implementation in Qiskit Machine Learning https://github.com/Qiskit/qiskit-machine-learning/pull/433
  *  TBD
 
 ***
