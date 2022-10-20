@@ -53,10 +53,10 @@ Password:
 Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-10-13  
 
  *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
- *  [Anton](https://github.com/adekusar-drl): New QuantumKernel implementation in Qiskit Machine Learning https://github.com/Qiskit/qiskit-machine-learning/pull/433
- *  [Tara](https://github.com/murphytarra): Quantum auto encoders
+ *  [Anton](https://github.com/adekusar-drl): New QuantumKernel implementation in Qiskit Machine Learning https://github.com/Qiskit/qiskit-machine-learning/pull/437 and https://github.com/Qiskit/qiskit-machine-learning/pull/488
+ *  TBD:
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `machine-learning 0.5` will be released soon.
+     * `machine-learning 0.5` will be released late Oct or early Nov.
      * `experiments 0.5` to be released in Nov.
      * `nature 0.5` to be released in Nov.
 
