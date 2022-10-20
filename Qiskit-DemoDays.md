@@ -54,7 +54,7 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
 
  *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
  *  [Anton](https://github.com/adekusar-drl): New QuantumKernel implementation in Qiskit Machine Learning https://github.com/Qiskit/qiskit-machine-learning/pull/433
- *  TBD
+ *  [Tara](https://github.com/murphytarra): Quantum auto encoders
 
 ***
 
