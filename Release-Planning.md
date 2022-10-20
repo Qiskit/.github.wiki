@@ -50,7 +50,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * ?
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
-Key contact: [@pbark](https://github.com/pbark) and [@mrossinek](https://github.com/mrossinek)  
+Key contact: [@mrossinek](https://github.com/mrossinek)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-nature.svg)](https://github.com/Qiskit/qiskit-nature/releases)
    - Lattice problem
    - HDF5 integration
