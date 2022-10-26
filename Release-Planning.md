@@ -95,15 +95,15 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
   * qiskit-ibm-experiment
   * qiskit-ibm-runtime 
 
-**0.20 (approx. date: end of Sep)**
+**0.20 (approx. date: ?)**
  * deprecation warning and migration guide
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
-Key contact: TBD  
+Key contact: [@jyu00](https://github.com/jyu00)  
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.1 (approx. date: end of Sep)**
+**0.0.1dev1 (approx. date: early Nov)**
  * Initial release
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
