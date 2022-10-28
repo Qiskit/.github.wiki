@@ -48,17 +48,18 @@ Demo notebooks:
  
 ### Oct 27, 2022
 
-Recording:  
-Password:  
-Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-10-13  
+Recording : https://ibm.webex.com/ibm/ldr.php?RCID=30b5af6a0bdad864bae5d929efb9a40d    
+Password: `Demoday20221027`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-10-27  
 
  *  [ewinston](https://github.com/ewinston): Transpiler support for control flow 
  *  [Anton](https://github.com/adekusar-drl): New QuantumKernel implementation in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/pull/437 and https://github.com/Qiskit/qiskit-machine-learning/pull/488
  *  [Conrad](https://github.com/conradhaupt): visualization module in `qiskit-experiments`
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `machine-learning 0.5` will be released late Oct or early Nov.
+     * `machine-learning 0.5` will be released in Nov.
      * `experiments 0.5` to be released in Nov.
      * `nature 0.5` to be released in Nov.
+     * `qiskit-ibm-runtime 0.7` just was released. 
 
 ***
 
