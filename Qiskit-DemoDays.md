@@ -24,7 +24,7 @@ Password:
 Demo notebooks:  
 
  *  [Hayk](https://github.com/hay-k): Qiskit-on-IQM provider https://github.com/iqm-finland/qiskit-on-iqm
- *  TBD
+ *  [ElePT](https://github.com/ElePT): `SamplerQNN` and `EstiamtorQNN` in `qiskit-machine-learning`
  *  TBD
 
 
