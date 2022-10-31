@@ -42,7 +42,7 @@ Demo notebooks:
 
  *  Merav and Itoko: RB improvements in `experiments`
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
- *  TBD
+ *  TBD: qiskit-ibm-runtime?
 
 ***
  
