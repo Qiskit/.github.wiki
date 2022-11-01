@@ -115,11 +115,11 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * ??
 
 ## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
-Key contact(s): [@rathishcholarajan](https://github.com/rathishcholarajan), [@daka1510](https://github.com/daka1510)
+Key contact(s): [@kt474](https://github.com/kt474)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
 
-**[0.8](https://github.com/Qiskit/qiskit-ibm-runtime/milestone/4) (approx. date: ??)**
+**[0.8](https://github.com/Qiskit/qiskit-ibm-runtime/milestone/4) (around Nov 7th)**
  * ??
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
