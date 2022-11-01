@@ -99,7 +99,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
  * deprecation warning and migration guide
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
-Key contact: [@jyu00](https://github.com/jyu00)  
+Key contact(s): [@kt474](https://github.com/kt474)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
