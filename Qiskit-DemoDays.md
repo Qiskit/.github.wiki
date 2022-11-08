@@ -25,7 +25,7 @@ Demo notebooks:
 
  *  [Hayk](https://github.com/hay-k): Qiskit-on-IQM provider https://github.com/iqm-finland/qiskit-on-iqm
  *  [ElePT](https://github.com/ElePT): `SamplerQNN` and `EstiamtorQNN` in `qiskit-machine-learning`
- *  TBD
+ *  [Jessie](https://github.com/jyu00): `qiskit-ibm-runtime`
 
 
 ***
@@ -42,7 +42,7 @@ Demo notebooks:
 
  *  Merav and Itoko: RB improvements in `experiments`
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
- *  TBD: qiskit-ibm-runtime?
+ *  TBD
 
 ***
  
