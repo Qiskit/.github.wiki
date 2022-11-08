@@ -40,9 +40,10 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  Merav and Itoko: RB improvements in `experiments`
+ *  [Merav](https://github.com/merav-aharoni) and [Itoko](https://github.com/itoko): RB improvements in `experiments`
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
- *  TBD
+ *  [Jake](https://github.com/jakelishman): OpenQASM3 Qiskit importer early peek
+
 
 ***
  
