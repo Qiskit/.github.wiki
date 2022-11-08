@@ -43,7 +43,11 @@ Demo notebooks:
  *  [Merav](https://github.com/merav-aharoni) and [Itoko](https://github.com/itoko): RB improvements in `experiments`
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
  *  [Jake](https://github.com/jakelishman): OpenQASM3 Qiskit importer early peek
-
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+     * `machine-learning 0.5` and `experiments 0.5` to be released soon.
+     * `ibm-runtime 0.8` to be released soon (yeap, again).
+     * [`nature 0.5`](https://github.com/Qiskit/qiskit-nature/releases/tag/0.5.0) released.
+     
 
 ***
  
