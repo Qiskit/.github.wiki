@@ -44,9 +44,14 @@ Demo notebooks:
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
  *  [Jake](https://github.com/jakelishman): OpenQASM3 Qiskit importer early peek
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `machine-learning 0.5` and `experiments 0.5` to be released soon.
-     * `ibm-runtime 0.8` to be released soon (yeap, again).
-     * [`nature 0.5`](https://github.com/Qiskit/qiskit-nature/releases/tag/0.5.0) released.
+     * Recent releases:
+       * `qiskit-ibm-runtime 0.8` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.8.0) (yeap, again).
+       * `qiskit-nature 0.5` [released](https://github.com/Qiskit/qiskit-nature/releases/tag/0.5.0).
+       * `qiskit-ibm-provider 0.1` [released](https://github.com/Qiskit/qiskit-ibm-provider/releases/tag/0.1.0) Not full `qiskit-ibmq-provider` replacement yet.
+     * Coming releases:
+       * `qiskit-ibm-provider 0.2` before the end of the year. This will start the deprecation of `qiskit-ibmq-provider`. 
+       * `qiskit-machine-learning 0.5` to be release any time soon.
+       * `experiments 0.5` planned in the coming weeks.
      
 
 ***
@@ -61,10 +66,10 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
  *  [Anton](https://github.com/adekusar-drl): New QuantumKernel implementation in `qiskit-machine-learning` https://github.com/Qiskit/qiskit-machine-learning/pull/437 and https://github.com/Qiskit/qiskit-machine-learning/pull/488
  *  [Conrad](https://github.com/conradhaupt): visualization module in `qiskit-experiments`
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `machine-learning 0.5` will be released in Nov.
-     * `experiments 0.5` to be released in Nov.
-     * `nature 0.5` to be released in Nov.
-     * `qiskit-ibm-runtime 0.7` just was released. 
+     * `qiskit-machine-learning 0.5` will be released in Nov.
+     * `qiskit-experiments 0.5` to be released in Nov.
+     * `qiskit-nature 0.5` to be released in Nov.
+     * `qiskit-qiskit-ibm-runtime 0.7` just was released. 
 
 ***
 
@@ -79,9 +84,9 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
  *  [Edward](https://github.com/ehchen): Introduction to Dynamic Circuits and QEC with Qiskit
  *  [Jake](https://github.com/jakelishman):  Builder interface for control-flow
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.22` is out today.
-     * `machine-learning 0.5` will be released soon.
-     * `experiments 0.5` will be released in Nov.
+     * `qiskit-terra 0.22` is out today.
+     * `qiskit-machine-learning 0.5` will be released soon.
+     * `qiskit-experiments 0.5` will be released in Nov.
 ***
 
 ### Sep 29, 2022
@@ -95,8 +100,8 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
 https://github.com/Qiskit/qiskit-terra/pull/8669
  *  [Luciano](https://github.com/1ucian0): Deprecate warning box in docs - https://github.com/Qiskit/qiskit-terra/pull/8600
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.22rc1` rescheduled for early October. The release for `terra 0.22` stays scheduled for Oct 11th.
-     * `machine-learning 0.5` will be released after `terra 0.22`
+     * `qiskit-terra 0.22rc1` rescheduled for early October. The release for `terra 0.22` stays scheduled for Oct 11th.
+     * `qiskit-machine-learning 0.5` will be released after `terra 0.22`
 ***
  
 ### Sep 15, 2022
@@ -109,8 +114,8 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  *  [Tara](https://github.com/murphytarra): Quantum Convolutional Neural Networks - https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
  *  [ElePT](https://github.com/ElePT): Fidelity interface using primitives - https://github.com/Qiskit/qiskit-terra/pull/8303
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `aer 0.11` [released](https://github.com/Qiskit/qiskit-aer/releases/tag/0.11.0) today.
-     * towards `terra 0.22`, today is PR freeze. If you want to change API and you don't have a PR proposed today, it won't make it into the release.
+     * `qiskit-aer 0.11` [released](https://github.com/Qiskit/qiskit-aer/releases/tag/0.11.0) today.
+     * towards `qiskit-terra 0.22`, today is PR freeze. If you want to change API and you don't have a PR proposed today, it won't make it into the release.
 ***
  
 ### Sep 1, 2022
@@ -123,14 +128,14 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  *  [Sitong](https://github.com/sitong1011): Frequency Collision-aware Layout Passes https://github.com/Qiskit/qiskit-terra/pull/8621
  *  [Abby](https://github.com/javabster): Qiskit ecosystem https://qiskit.org/ecosystem
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.22` release was postponed a week.
-     * `ibm-provider 0.1` initial release planned for end of September.
-       * After that, `ibmq-provider 0.20` will release with deprecation in favor of `ibm-provider`
-       * `ibm-provider 0.1` wont be included in the metapackage
-     * `aer 0.11` to be released soon.
+     * `qiskit-terra 0.22` release was postponed a week.
+     * `qiskit-ibm-provider 0.1` initial release planned for end of September.
+       * After that, `qiskit-ibmq-provider 0.20` will release with deprecation in favor of `qiskit-ibm-provider`
+       * `qiskit-ibm-provider 0.1` wont be included in the metapackage
+     * `qiskit-aer 0.11` to be released soon.
      * Recent releases:
-       * `experiments 0.4` [released](https://github.com/Qiskit/qiskit-experiments/releases/tag/0.4.0).
-       * `dynamics 0.3` [released](https://github.com/Qiskit/qiskit-dynamics/releases/tag/0.3.0).
+       * `qiskit-experiments 0.4` [released](https://github.com/Qiskit/qiskit-experiments/releases/tag/0.4.0).
+       * `qiskit-dynamics 0.3` [released](https://github.com/Qiskit/qiskit-dynamics/releases/tag/0.3.0).
 
 ***
  
@@ -144,7 +149,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  *  Tamiya: Suffix averaging optimizer for VQE https://arxiv.org/abs/2111.07952
  *  [Matthew](https://github.com/mtreinish): Sabre performance improvements https://github.com/Qiskit/qiskit-terra/pull/8388, https://github.com/Qiskit/qiskit-terra/pull/8572, and https://github.com/Qiskit/qiskit-terra/pull/8552
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `aer` release at the end of the month. This release will start the process of removing `aer` out of the metapackage. 
+     * `qiskit-aer` release at the end of the month. This release will start the process of removing `aer` out of the metapackage. 
 
 ***
 
@@ -162,9 +167,9 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  * [Itoko](https://github.com/itoko): compute coherence limit error https://github.com/Qiskit/qiskit-experiments/pull/779
  *  [Max](https://github.com/mrossinek): Towards a non-driver focused future in Qiskit Nature https://github.com/Qiskit/qiskit-nature/issues/701
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra` moving towards to a fixed 3-month release cycle in 2023: end of Jan-April-July-Oct.
-     * `terra` possible deadline for new PRs: early-Sep
-     * Since `qiskit 0.32`, `ignis` was removed from the meta-package and the repo was archived.
+     * `qiskit-terra` moving towards to a fixed 3-month release cycle in 2023: end of Jan-April-July-Oct.
+     * `qiskit-terra` possible deadline for new PRs: early-Sep
+     * Since `qiskit 0.32`, `qiskit-ignis` was removed from the meta-package and the repo was archived.
 
 ***
  
@@ -180,10 +185,10 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  *  [Tanya](https://github.com/tgag17): Expanding qiskit-neko testing https://github.com/qiskit-advocate/qamp-spring-22/issues/10
  *  [Rafał](https://github.com/rafal-pracht) and [Sahar](https://github.com/saharbenrached): Issues in qiskit-alt: a Julia backend for Qiskit https://github.com/qiskit-advocate/qamp-spring-22/issues/16
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.21` [released](https://github.com/Qiskit/qiskit-terra/releases/tag/0.21.0)
-     * `optimziation 0.4` [released](https://github.com/Qiskit/qiskit-optimization/releases/tag/0.4.0).
-     * `ibm-runtime 0.6` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.6.0)
-     * `aer 0.11` to be released at the end of July
+     * `qiskit-terra 0.21` [released](https://github.com/Qiskit/qiskit-terra/releases/tag/0.21.0)
+     * `qiskit-optimziation 0.4` [released](https://github.com/Qiskit/qiskit-optimization/releases/tag/0.4.0).
+     * `qiskit-ibm-runtime 0.6` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.6.0)
+     * `qiskit-aer 0.11` to be released at the end of July
 
    
 ***
@@ -198,10 +203,10 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  *  [Kevin](https://github.com/kevinhartman): Time-Optimal Qubit Mapping (TOQM) integration https://github.com/Qiskit/qiskit-terra/pull/7825 https://github.com/qiskit-toqm/
  *  [Matthew](https://github.com/mtreinish): StagedPassManager class for pass manager with defined stages https://github.com/Qiskit/qiskit-terra/pull/6403
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-     * `terra 0.21` RC1 June ~23th - Final release June ~30th
-     * `nature 0.4` [released](https://github.com/Qiskit/qiskit-nature/releases/tag/0.4.0)
-     * `ibm-runtime 0.5` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.5.0)
-     * `optimization 0.4` to be released soon
+     * `qiskit-terra 0.21` RC1 June ~23th - Final release June ~30th
+     * `qiskit-nature 0.4` [released](https://github.com/Qiskit/qiskit-nature/releases/tag/0.4.0)
+     * `qiskit-ibm-runtime 0.5` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.5.0)
+     * `qiskit-optimization 0.4` to be released soon
 
 ***
  
@@ -215,10 +220,10 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  * [Jim](https://github.com/garrison): quantum random access optimization, a prototype https://github.com/qiskit-community/prototype-qrao
  * [Daniel](https://github.com/eggerdj): swap strategies transpiler pass https://github.com/Qiskit/qiskit-terra/pull/7813
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-   * last day for PRs for `terra 0.21`.
-   * `metal 0.1` released.
-   * `nature 0.4` to be released soon.
-   * `ibm-provider 0.1` to be released soon, blocked on API changes.
+   * last day for PRs for `qiskit-terra 0.21`.
+   * `qiskit-metal 0.1` released.
+   * `qiskit-nature 0.4` to be released soon.
+   * `qiskit-ibm-provider 0.1` to be released soon, blocked on API changes.
 
 ***
 
@@ -232,8 +237,8 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  * [David](https://github.com/Morcu): AWS Braket provider for Qiskit https://github.com/qiskit-community/qiskit-braket-provider
  * [A-tA-v](https://github.com/A-tA-v): Accelerated implementation of objective function class for approximate quantum compiling https://github.com/Qiskit/qiskit-terra/pull/7697
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-   * `nature 0.4` to be released soon.
-   * `ibm-provider 0.1` to be released soon.
+   * `qiskit-nature 0.4` to be released soon.
+   * `qiskit-ibm-provider 0.1` to be released soon.
 ***
 
 ### May 12, 2022
@@ -247,8 +252,8 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
  * [Daniel](https://github.com/eggerdj): Cold atom provider https://github.com/Qiskit-Extensions/qiskit-cold-atom/
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
    * PRs for `terra 0.21` should be in before June 9th.
-   * `ignis` to be removed with the next `terra` minor release.
-   * `ibm-provider 0.1` to be released soon.
+   * `qiskit-ignis` to be removed with the next `terra` minor release.
+   * `qiskit-ibm-provider 0.1` to be released soon.
 
 ***
 
