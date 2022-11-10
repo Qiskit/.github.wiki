@@ -40,7 +40,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  [Merav](https://github.com/merav-aharoni) and [Itoko](https://github.com/itoko): RB improvements in `experiments`
+ *  [Merav](https://github.com/merav-aharoni) and [Itoko](https://github.com/itoko): RB improvements in `qiskit-experiments`
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
  *  [Jake](https://github.com/jakelishman): OpenQASM3 Qiskit importer early peek
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
@@ -51,7 +51,7 @@ Demo notebooks:
      * Coming releases:
        * `qiskit-ibm-provider 0.2` before the end of the year. This will start the deprecation of `qiskit-ibmq-provider`. 
        * `qiskit-machine-learning 0.5` to be release any time soon.
-       * `experiments 0.5` planned in the coming weeks.
+       * `qiskit-experiments 0.5` planned in the coming weeks.
      
 
 ***
@@ -69,7 +69,7 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
      * `qiskit-machine-learning 0.5` will be released in Nov.
      * `qiskit-experiments 0.5` to be released in Nov.
      * `qiskit-nature 0.5` to be released in Nov.
-     * `qiskit-qiskit-ibm-runtime 0.7` just was released. 
+     * `qiskit-ibm-runtime 0.7` just was released. 
 
 ***
 
