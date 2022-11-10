@@ -42,7 +42,7 @@ Demo notebooks:
 
  *  [Merav](https://github.com/merav-aharoni) and [Itoko](https://github.com/itoko): RB improvements in `qiskit-experiments`
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
- *  [Jake](https://github.com/jakelishman): OpenQASM3 Qiskit importer early peek
+ *  [Jake](https://github.com/jakelishman): OpenQASM3 Qiskit importer early peek - https://github.com/jakelishman/qiskit-qasm3-import
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
      * Recent releases:
        * `qiskit-ibm-runtime 0.8` [released](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.8.0) (yeap, again).
