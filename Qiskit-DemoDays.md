@@ -36,9 +36,9 @@ Nov 24, 2022 - **Break**
  
 ### Nov 10, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=c41d644c2faf168af48346727882d422  
+Password: `Demoday20221110`    
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-11-10  
 
  *  [Merav](https://github.com/merav-aharoni) and [Itoko](https://github.com/itoko): RB improvements in `qiskit-experiments`
  *  [doichanj](https://github.com/doichanj): Shot branching optimization for multi-shots simulations - https://github.com/Qiskit/qiskit-aer/pull/1596
