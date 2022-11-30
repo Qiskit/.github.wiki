@@ -45,9 +45,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-optimization.svg)](https://github.com/Qiskit/qiskit-optimization/releases)
 
-**0.5 (approx. date: ?)**
+**0.5 (approx. date: first half of Dec)**
 
- * ?
+ * Support primitive based algorithms
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@mrossinek](https://github.com/mrossinek)  
