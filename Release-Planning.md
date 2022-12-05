@@ -62,7 +62,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
    - Logarithmic mapper
    - Finalize driver updates
 
-**[0.5](https://github.com/Qiskit/qiskit-nature/milestone/3) (approx. date: Nov 2022)**
+**[0.6](https://github.com/Qiskit/qiskit-nature/milestone/3) (approx. date: TBD)**
 
  * ??
 
@@ -71,19 +71,21 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-finance.svg)](https://github.com/Qiskit/qiskit-finance/releases)
  * [Enhance PortfolioOptimization](https://github.com/Qiskit/qiskit-finance/pull/57)
 
-**0.4 (approx. date: ??)**
+**0.4 (approx. date: TBD)**
  * ??
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
 Key contact: [@adekusar-drl](https://github.com/adekusar-drl)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
 
-**0.5 (Late Oct, early Nov)**
  - Implement a new `QuantumKernel` based on the Fidelity primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/456
  - Implement a new `EstimatorQNN` based on the Estimator primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/401
  - Implement a new `SamplerQNN` based on the Sampler primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/400
  - Add a new Quantum Convolutional Neural Network tutorial. Already available here: https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
  - Deprecate the runtime client: https://github.com/Qiskit/qiskit-machine-learning/issues/472
+
+**0.6 (approx. date: TBD)**
+ * ??
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
@@ -95,7 +97,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
   * qiskit-ibm-experiment
   * qiskit-ibm-runtime 
 
-**0.20 (approx. date: ?)**
+**0.20 (approx. date: TBD)**
  * deprecation warning and migration guide
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
@@ -111,7 +113,7 @@ Key contact: [@gadial](https://github.com/gadial)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-experiment.svg)](https://github.com/Qiskit/qiskit-ibm-experiment/releases)
 
-**0.2 (approx. date: ?)**
+**0.2 (approx. date: TBD)**
  * ??
 
 ## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
@@ -119,14 +121,14 @@ Key contact(s): [@kt474](https://github.com/kt474)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
 
-**[0.8](https://github.com/Qiskit/qiskit-ibm-runtime/milestone/4) (around Nov 7th)**
+**0.9 (approx. date: TBD)**
  * ??
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
 
-**0.5 (approx. date: November)**
+**[0.5](https://github.com/Qiskit/qiskit-experiments/milestone/5) (approx. date: before end of 2023)**
  * Improved RB performance
  * Improved backend V2 compatibility
  * Two qubit experiments
