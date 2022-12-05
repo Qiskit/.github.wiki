@@ -24,9 +24,11 @@ Password:
 Demo notebooks:  
 
  *  [Hayk](https://github.com/hay-k): Qiskit-on-IQM provider https://github.com/iqm-finland/qiskit-on-iqm
- *  [ElePT](https://github.com/ElePT): `SamplerQNN` and `EstiamtorQNN` in `qiskit-machine-learning`
  *  [Jessie](https://github.com/jyu00): `qiskit-ibm-runtime`
-
+ *  [ElePT](https://github.com/ElePT): `SamplerQNN` and `EstimatorQNN` in `qiskit-machine-learning` - https://github.com/Qiskit/qiskit-machine-learning/tree/main/qiskit_machine_learning/neural_networks
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `qiskit-machine-learning 0.5` [released early Nov](https://github.com/Qiskit/qiskit-machine-learning/releases/tag/0.5.0)
+    * `qiskit-experiments 0.5` planned for the next week
 
 ***
 
@@ -432,8 +434,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Aug 19, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=5ea6edec3592c2b84642945b604aa379  
-Password: `Demoday20210819`  
+Recording: [expired]    
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-08-19
 
 * [Edwin](https://github.com/enavarro51): Replace DAGNode class with OpNode, InNode, and OutNode classes https://github.com/Qiskit/qiskit-terra/pull/6567
