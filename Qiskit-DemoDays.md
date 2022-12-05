@@ -342,8 +342,7 @@ Dec 23, 2021 - **Break**
 
 ### Dec 9, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=9f3028d84333415738b97a8e41ea8609  
-Password: `Demoday20211209`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-12-09
 
  * [Julien](https://github.com/Cryoris): Two-step transpilation for variational algorithms https://github.com/Qiskit/qiskit-terra/pull/7217
@@ -359,8 +358,7 @@ Nov 25, 2021 - **Break**
 
 ### Nov 11, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e163854a1b36581e750073e12679c8ff  
-Password: `Demoday20211111`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-11-11
 
  * [Arne](https://github.com/Arne-Thomsen): Pegasos algorithm in qiskit-machine-learning. https://github.com/Qiskit/qiskit-machine-learning/pull/237
@@ -371,8 +369,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Oct 28, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=74edf12632bfd503ac3ede2331d8e707  
-Password: `Demoday20211028`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-10-28
 
  * [Carmen](https://github.com/carmenrv): A high-level intro and tour around [qiskit-finance](https://qiskit.org/documentation/tutorials/finance/). See https://youtu.be/UtMVoGXlz04?t=2064 for more details.
@@ -384,8 +381,7 @@ https://github.com/qiskit-advocate/qamp-fall-21/issues/24
 
 ### Oct 14, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=91e421a1c1c9155062304fc436da9b58  
-Password: `Demoday20211014`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-10-14
 
  * [Luciano](https://github.com/1ucian0): Layout allocation as a subgraph isomorphism problem, using VF2
@@ -397,8 +393,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Sep 30, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=00af74aa23b7258b71f93236fa6368a9  
-Password: `Demoday20210930`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-09-30  
 
  * [Daniel](https://github.com/DanPuzzuoli): qiskit-dynamics, a high level intro and tour of the features of the new package. https://github.com/Qiskit/qiskit-dynamics/
@@ -410,8 +405,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Sep 16, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6f3b3dc73263a0067d5c5d45caa2f88e  
-Password: `Demoday20210916`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-09-16  
 
  * [Tharrmashastha](https://github.com/TharrmashasthaPV): Multi-bit conditioning https://github.com/Qiskit/qiskit-terra/pull/6761
@@ -422,8 +416,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Sep 2, 2021
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=7ad44e91d60d3f53e83e72e0b6447d7a  
-Password: `Demoday20210902`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2021-09-02
 
 * [Julien](https://github.com/Cryoris): Evolution gates https://github.com/Qiskit/qiskit-terra/issues/6863
