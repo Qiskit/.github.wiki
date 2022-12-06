@@ -11,9 +11,10 @@ The link with the recording is usually posted in the next days after. The passwo
 
 If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
 
+<!--- 
 ***
 
-### Feb 2, 2023
+### Feb 16, 2023
 
 Recording:  
 Password:  
@@ -22,6 +23,22 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
+
+--->
+
+***
+
+### Feb 2, 2023
+
+[Qiskit Advocate Mentorship Program (QAMP) Fall 22](https://github.com/qiskit-advocate/qamp-fall-22) Special
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * To be announced
+ * To be announced
+ * To be announced
 
 ***
 
@@ -35,8 +52,8 @@ Recording:
 Password:  
 Demo notebooks:  
 
- *  [Hayk](https://github.com/hay-k): Qiskit-on-IQM provider https://github.com/iqm-finland/qiskit-on-iqm
- *  [Jessie](https://github.com/jyu00): `qiskit-ibm-runtime`
+ *  [Hayk](https://github.com/hay-k): Qiskit-on-IQM provider - https://github.com/iqm-finland/qiskit-on-iqm
+ *  [Jessie](https://github.com/jyu00): IBM Client for Qiskit Runtime `qiskit-ibm-runtime` - https://github.com/Qiskit/qiskit-ibm-runtime
  *  [ElePT](https://github.com/ElePT): `SamplerQNN` and `EstimatorQNN` in `qiskit-machine-learning` - https://github.com/Qiskit/qiskit-machine-learning/tree/main/qiskit_machine_learning/neural_networks
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-machine-learning 0.5` [released early Nov](https://github.com/Qiskit/qiskit-machine-learning/releases/tag/0.5.0)
