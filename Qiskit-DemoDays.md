@@ -11,7 +11,7 @@ The link with the recording is usually posted in the next days after. The passwo
 
 If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
 
-<!--- 
+<!---  ---> 
 ***
 
 ### Feb 16, 2023
@@ -23,8 +23,6 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
-
---->
 
 ***
 
@@ -48,9 +46,9 @@ Until Feb, 2023 - **Break**
 
 ### Dec 8, 2022
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e9ed4ef688565be9d0956c67e780f784    
+Password: `Demoday20221208`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2022-12-08  
 
  *  [Hayk](https://github.com/hay-k): Qiskit-on-IQM provider - https://github.com/iqm-finland/qiskit-on-iqm
  *  [Jessie](https://github.com/jyu00): IBM Client for Qiskit Runtime `qiskit-ibm-runtime` - https://github.com/Qiskit/qiskit-ibm-runtime
@@ -58,7 +56,8 @@ Demo notebooks:
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-machine-learning 0.5` [released early Nov](https://github.com/Qiskit/qiskit-machine-learning/releases/tag/0.5.0)
     * `qiskit-experiments 0.5` planned for the next week
-
+    * `qiskit-iqm 6.2` released early Nov.
+    * `qiskit-aer 0.11.2` (and `qiskit-aer-gpu 0.11.2`) released this week, with Python 3.11 support.
 ***
 
 Nov 24, 2022 - **Break**  
