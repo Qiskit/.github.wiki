@@ -6,11 +6,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 Currently includes: 
  * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	 
- * In process to be removed:
+ * In process to be removed mid-2023:
    * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
-   * [Qiskit Aer](#qiskit-aer):
-       * `qiskit-aer 0.11` start the deprecation timer for removing it as a release note and allows for `qiskit_aer` to be use instead of `qiskit.providers.aer`.
-       * 6 months later after `qiskit-aer 0.11` (Sep 15, 2022), the package will be removed from the meta-package (not before April, 2023). 
+   * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
