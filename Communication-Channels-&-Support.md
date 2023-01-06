@@ -51,14 +51,17 @@ Social and off-topics:
 Twice a month a core maintainer will be hosting a 1hr webex session where anyone contributing to Qiskit development can drop in if they need support on a Qiskit GitHub issue. If you’re stuck, have a question or need help with a review come along and we’ll be happy to help you!
 
 🕐  **Timings:**
-* 2nd Monday of every month 2pm UTC, join here: https://ibm.webex.com/ibm/j.php?MTID=m5a537cb9bd1cadffcd1ca18c1d906eae
-* 4th Monday of every month 5pm UTC, join here: https://ibm.webex.com/ibm/j.php?MTID=mf97e9d103aa028cb5883019acae900b3
+* 2nd Monday of every month 1pm UTC, join here: https://ibm.webex.com/ibm/j.php?MTID=m030a547aa4a06c3d97b18ea0d8212cf3
+* 4th Monday of every month 5pm UTC, join here: https://ibm.webex.com/ibm/j.php?MTID=mb9739f8b9441ef15e084b5824c0bdf7d
 
 
 # Qiskit News & Content
 * [Qiskit Twitter](https://twitter.com/qiskit?lang=en)
 * [Qiskit YouTube](https://www.youtube.com/qiskit)
 * [Qiskit Medium](https://medium.com/qiskit)
+
+# Regular Open Source Meetups/Events
+You can check out our calendar of regular open-source events (such as Office Hours and DemoDays) [here](https://airtable.com/shrVeKtS8RDj0xKDd/tblWZ16mLG08YNbQM)
 
 # Other Forums
 
