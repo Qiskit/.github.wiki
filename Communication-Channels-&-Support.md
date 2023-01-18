@@ -61,7 +61,7 @@ Twice a month a core maintainer will be hosting a 1hr webex session where anyone
 * [Qiskit Medium](https://medium.com/qiskit)
 
 # Regular Open Source Meetups/Events
-You can check out our calendar of regular open-source events (such as Office Hours and DemoDays) as well as other Qiskit events [here]([https://qisk.it/calendar](https://medium.com/r/?url=http%3A%2F%2Fqisk.it%2Fcalendar)). You can also sync this calendar with your preferred calendar app using this link: https://qisk.it/calendar-sync
+You can check out our calendar of regular open-source events (such as Office Hours and DemoDays) as well as other Qiskit events [here](https://qisk.it/calendar). You can also sync this calendar with your preferred calendar app using this link: https://qisk.it/calendar-sync
 
 # Other Forums
 
