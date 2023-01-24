@@ -9,7 +9,7 @@ The general agenda consist of two parts:
 
 The link with the recording is usually posted in the next days after. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
-If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
+If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date (2pm UTC) and time (including `.ics` file for adding to your calendar). You can use this very same access to connect to the room when the meeting is happening.
 
 <!---  ---> 
 ***
