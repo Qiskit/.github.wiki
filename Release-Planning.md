@@ -50,19 +50,10 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@mrossinek](https://github.com/mrossinek)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-nature.svg)](https://github.com/Qiskit/qiskit-nature/releases)
-   - Lattice problem
-   - HDF5 integration
-   - MP2 coefficients
-   - PH hamiltonian
-   - OOVQE
-   - Seniority zero
-   - Protein folding result interpretation
-   - Logarithmic mapper
-   - Finalize driver updates
 
-**[0.6](https://github.com/Qiskit/qiskit-nature/milestone/3) (approx. date: TBD)**
+**[0.6](https://github.com/Qiskit/qiskit-nature/milestone/4) (approx. date: TBD)**
 
- * ??
+ * [`QubitConverter` refactoring](https://github.com/Qiskit/qiskit-nature/issues/967)
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
