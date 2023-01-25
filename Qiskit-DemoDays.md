@@ -14,7 +14,7 @@ If you would like to participate, check out  https://ibm.biz/qiskitdemoday (pass
 <!---  ---> 
 ***
 
-### Feb 16, 2023
+### Feb 23, 2023
 
 Recording:  
 Password:  
@@ -26,7 +26,7 @@ Demo notebooks:
 
 ***
 
-### Feb 2, 2023
+### Feb 9, 2023
 
 [Qiskit Advocate Mentorship Program (QAMP) Fall 22](https://github.com/qiskit-advocate/qamp-fall-22) Special
 
