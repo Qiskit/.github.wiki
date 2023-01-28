@@ -16,36 +16,28 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 Terra has a fixed 3-month Jan-April-July-Oct cycle.
 
- * Custom backend transpiler stages: https://github.com/Qiskit/qiskit-terra/pull/8648
- * Transpiler Plugins: https://github.com/Qiskit/qiskit-terra/pull/8305
- * Sabre performance improvements: https://github.com/Qiskit/qiskit-terra/pull/8552, https://github.com/Qiskit/qiskit-terra/pull/8572, https://github.com/Qiskit/qiskit-terra/pull/8388, and https://github.com/Qiskit/qiskit-terra/pull/7977
- * Algorithms to primitives
- * Transpiler support for control flow: https://github.com/Qiskit/qiskit-terra/issues/8630
-
-**[0.23](https://github.com/Qiskit/qiskit-terra/milestone/28) (Jan 2023)**
+**[0.24](https://github.com/Qiskit/qiskit-terra/milestone/29) (Apr 2023)**
  * Important Dates:
-   - Feature, Deprecation, and Removal Proposal Deadline: January 5, 2023
-   - Target RC1 date: January 19, 2023
+   - Feature, Deprecation, and Removal Proposal Deadline: April 6, 2023
+   - Target RC1 date: April 20, 2023
+   - Target release date: April 27, 2023
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aer.svg)](https://github.com/Qiskit/qiskit-aer/releases)  
 
  * It is now recommended to import from the package `qiskit_aer` rather than `qiskit.providers.aer`, though those imports will continue to work for several more Terra versions, and will begin warning shortly.  This is one of the last pieces of work towards completely disentangling the old namespace packaging. https://github.com/Qiskit/qiskit-aer/pull/1526 See https://github.com/qiskit-community/feedback/wiki/Release-Planning#qiskit-metapackage for more information.
- * A new subclass of `qiskit.quantum_info.Statevector` that uses Aer’s simulators to evolve.
- * Aer's implementation of `Sampler` and `Estimator` (subject to any changes to the interface Terra 0.22 makes)
- * Support for running with Nvidia’s cuQuantum.
 
-**[0.12](https://github.com/Qiskit/qiskit-aer/milestone/21) (approx. date: ??)**
+**[0.12](https://github.com/Qiskit/qiskit-aer/milestone/21) (approx. date: Feb 2023?)**
  * ??
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-optimization.svg)](https://github.com/Qiskit/qiskit-optimization/releases)
 
-**0.5 (approx. date: first half of Dec)**
+**0.6 (approx. date: TBD)**
 
- * Support primitive based algorithms
+ * TBD
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@mrossinek](https://github.com/mrossinek)  
@@ -67,12 +59,6 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@adekusar-drl](https://github.com/adekusar-drl)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
 
- - Implement a new `QuantumKernel` based on the Fidelity primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/456
- - Implement a new `EstimatorQNN` based on the Estimator primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/401
- - Implement a new `SamplerQNN` based on the Sampler primitive: https://github.com/Qiskit/qiskit-machine-learning/issues/400
- - Add a new Quantum Convolutional Neural Network tutorial. Already available here: https://qiskit.org/documentation/machine-learning/tutorials/11_quantum_convolutional_neural_networks.html
- - Deprecate the runtime client: https://github.com/Qiskit/qiskit-machine-learning/issues/472
-
 **0.6 (approx. date: TBD)**
  * ??
 
@@ -86,7 +72,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
   * qiskit-ibm-experiment
   * qiskit-ibm-runtime 
 
-**0.20 (approx. date: TBD)**
+**0.20 (approx. date: early Feb 2023)**
  * deprecation warning and migration guide
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
