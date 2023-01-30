@@ -20,7 +20,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD
+ * [Isha](https://github.com/irajput): 
  * TBD
  * TBD
 
