@@ -20,7 +20,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 
+ * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
  * TBD
  * TBD
 
