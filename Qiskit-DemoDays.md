@@ -20,7 +20,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Isha](https://github.com/irajput): 
+ * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 
  * TBD
  * TBD
 
