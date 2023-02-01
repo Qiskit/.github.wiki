@@ -12,29 +12,27 @@ The link with the recording is usually posted in the next days after. The passwo
 If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (2pm UTC), including `.ics` file for adding to your calendar. You can use this very same access to connect to the room when the meeting is happening.
 
 <!---
-Dec 7, 2023
+Nov 30, 2023
 
-Nov 23, 2023
+Nov 16, 2023
 
-Nov 9, 2023
+Nov 2, 2023
 
-Oct 26, 2023
+Oct 19, 2023
 
-Oct 12, 2023
+Oct 5, 2023
 
-Sep 28, 2023
+Sep 21, 2023
 
-Sep 14, 2023
+Sep 7, 2023
 
-Aug 31, 2023
+Aug 24, 2023
 
-Aug 17, 2023
+Aug 10, 2023
 
-Aug 3, 2023
+Jul 27, 2023
 
-Jul 20, 2023
-
-Jul 6, 2023
+Jul 13, 2023
 
 Jun 29, 2023
 
