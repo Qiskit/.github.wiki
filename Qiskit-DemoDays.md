@@ -50,10 +50,25 @@ Apr 6, 2023
 
 Mar 23, 2023
 
-Mar 23, 2023
+### Mar 23, 2023
+Recording:  
+Password:  
+Demo notebooks:  
 
-Mar 9, 2023 
+ * TBD
+ * TBD
+ * TBD
+
 ***
+
+### Mar 9, 2023 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD
+ * TBD
+ * TBD
 
  ---> 
 ***
