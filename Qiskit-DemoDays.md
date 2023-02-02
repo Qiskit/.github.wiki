@@ -95,7 +95,7 @@ Demo notebooks:
 
  * [Dhruv](https://github.com/dhruvbhq) and [Ruihao](https://github.com/ruihao-li): Building out Qiskit Quantum Error Correcting https://github.com/qiskit-advocate/qamp-fall-22/issues/15
  * [Diego](https://github.com/diemilio): Open-source FEM solver for Qiskit Metal https://github.com/qiskit-advocate/qamp-fall-22/issues/12
- * To be announced
+ * TBD
 
 ***
 
