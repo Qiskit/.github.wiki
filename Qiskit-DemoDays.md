@@ -80,7 +80,7 @@ Password:
 Demo notebooks:  
 
  * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
- * TBD
+ * [Max](https://github.com/mrossinek): `QubitConverter` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
  * TBD
 
 ***
