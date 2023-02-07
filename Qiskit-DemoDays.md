@@ -95,9 +95,11 @@ Demo notebooks:
 
  * [Dhruv](https://github.com/dhruvbhq) and [Ruihao](https://github.com/ruihao-li): Building out Qiskit Quantum Error Correcting https://github.com/qiskit-advocate/qamp-fall-22/issues/15
  * [Diego](https://github.com/diemilio): Open-source FEM solver for Qiskit Metal https://github.com/qiskit-advocate/qamp-fall-22/issues/12
- * To be announced
  * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
-
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `qiskit-terra 0.23` (`qiskit 0.40`) released Jan
+    * `qiskit-ibmq-provider 0.20` (`qiskit 0.41`) released Jan 31st. Last `qiskit-ibmq-provider` feature release, [migrate](https://ibm.biz/provider_migration_guide). 
+    * ...
 ***
 
 Until Feb, 2023 - **Break**  
