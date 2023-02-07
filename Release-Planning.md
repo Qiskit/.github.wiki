@@ -62,19 +62,6 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 **0.6 (approx. date: TBD)**
  * ??
 
-## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
-Key contact: [@rathishcholarajan](https://github.com/rathishcholarajan)  
-
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
-
-0.19 is the last release of qiskit-ibmq-provider with new features. It will be split into 3 separate providers:
-  * qiskit-ibm-provider
-  * qiskit-ibm-experiment
-  * qiskit-ibm-runtime 
-
-**0.20 (approx. date: early Feb 2023)**
- * deprecation warning and migration guide
-
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
 Key contact(s): [@kt474](https://github.com/kt474)
 
@@ -130,7 +117,15 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 # Deprecated packages
 
-These repositories are archived and no longer maintained.
+These repositories are archived (or planned to) and no longer maintained.
+
+## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
+
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
+
+Repository will be archived on July 2023.  
+
+Replaced by `qiskit-ibm-provider`, `qiskit-ibm-experiment`, and `qiskit-ibm-runtime` . Checkout [the migration guides](https://ibm.biz/provider_migration_guide).
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ignis.svg)](https://github.com/Qiskit/qiskit-ignis/releases)
