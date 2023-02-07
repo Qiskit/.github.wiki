@@ -67,8 +67,11 @@ Key contact(s): [@kt474](https://github.com/kt474)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.2.0 (approx. date: before end of the year)**
- * Full feature parity with `qiskit-ibmq-provider`
+**0.3 (approx. date: Feb)**  
+ * Milestone: https://github.com/Qiskit/qiskit-ibm-provider/milestone/3
+
+**0.4 (approx. date: Mar)**  
+ * Milestone: https://github.com/Qiskit/qiskit-ibm-provider/milestone/4
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
 Key contact: [@gadial](https://github.com/gadial)  
@@ -83,14 +86,14 @@ Key contact(s): [@kt474](https://github.com/kt474)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
 
-**0.9 (approx. date: TBD)**
- * ??
+**0.9 (approx. date: Feb)**
+ * Milestone: https://github.com/Qiskit/qiskit-ibm-runtime/milestone/5
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
 
-**[0.5](https://github.com/Qiskit/qiskit-experiments/milestone/5) (approx. date: before end of 2023)**
+**[0.5](https://github.com/Qiskit/qiskit-experiments/milestone/5) (approx. date: ??)**
  * Improved RB performance
  * Improved backend V2 compatibility
  * Two qubit experiments
@@ -108,7 +111,6 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 ## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
 **Key contact:** [@zlatko-minev](https://github.com/zlatko-minev)  
 **Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit-metal.svg)](https://github.com/Qiskit/qiskit-metal/releases)
-
 
 **0.2.0 (approx. date: )**
  *  ??
