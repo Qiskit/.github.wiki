@@ -80,7 +80,7 @@ Password:
 Demo notebooks:  
 
  * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
- * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
+ * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
  * TBD
 
 ***
@@ -95,7 +95,7 @@ Demo notebooks:
 
  * [Dhruv](https://github.com/dhruvbhq) and [Ruihao](https://github.com/ruihao-li): Building out Qiskit Quantum Error Correcting https://github.com/qiskit-advocate/qamp-fall-22/issues/15
  * [Diego](https://github.com/diemilio): Open-source FEM solver for Qiskit Metal https://github.com/qiskit-advocate/qamp-fall-22/issues/12
- * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
+ * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-terra 0.23` (`qiskit 0.40`) released Jan 26th.
     * `qiskit-optimization 0.5` released Jan 27th
