@@ -48,7 +48,16 @@ Apr 20, 2023
 
 Apr 6, 2023
 
-Mar 23, 2023
+### Mar 23, 2023
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD
+ * TBD
+ * TBD
+
+***
 
 ### Mar 23, 2023
 Recording:  
@@ -58,6 +67,8 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
+
+---> 
 
 ***
 
@@ -70,7 +81,6 @@ Demo notebooks:
  * TBD
  * TBD
 
- ---> 
 ***
 
 ### Feb 23, 2023
@@ -81,7 +91,7 @@ Demo notebooks:
 
  * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
  * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
- * TBD
+ * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
 
 ***
 
@@ -95,13 +105,12 @@ Demo notebooks:
 
  * [Dhruv](https://github.com/dhruvbhq) and [Ruihao](https://github.com/ruihao-li): Building out Qiskit Quantum Error Correcting https://github.com/qiskit-advocate/qamp-fall-22/issues/15
  * [Diego](https://github.com/diemilio): Open-source FEM solver for Qiskit Metal https://github.com/qiskit-advocate/qamp-fall-22/issues/12
- * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-terra 0.23` (`qiskit 0.40`) released Jan 26th.
     * `qiskit-optimization 0.5` released Jan 27th
     * `qiskit-ibmq-provider 0.20` (`qiskit 0.41`) released Jan 31st. Last `qiskit-ibmq-provider` feature release, [migrate](https://ibm.biz/provider_migration_guide).
     * `qiskit-ibm-provider 0.2` released Jan 31st, replacing `qiskit-ibmq-provider`.
-    * `qiskit-aer` to release soon?
+    * `qiskit-aer` to release at the end of Feb.
 
 ***
 
