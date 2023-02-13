@@ -97,10 +97,10 @@ Demo notebooks:
 
 ### Feb 9, 2023
 
-[Qiskit Advocate Mentorship Program (QAMP) Fall 22](https://github.com/qiskit-advocate/qamp-fall-22) Special
+[Qiskit Advocate Mentorship Program (QAMP) Fall 22](https://github.com/qiskit-advocate/qamp-fall-22) special edition
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=922c4ee597dc3d95deee0c5a8a493a03  
+Password: `Demoday20230209`  
 Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-02-09  
 
  * [Dhruv](https://github.com/dhruvbhq) and [Ruihao](https://github.com/ruihao-li): Building out Qiskit Quantum Error Correcting https://github.com/qiskit-advocate/qamp-fall-22/issues/15
@@ -110,7 +110,7 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
     * `qiskit-optimization 0.5` released Jan 27th
     * `qiskit-ibmq-provider 0.20` (`qiskit 0.41`) released Jan 31st. Last `qiskit-ibmq-provider` feature release, [migrate](https://ibm.biz/provider_migration_guide).
     * `qiskit-ibm-provider 0.2` released Jan 31st, replacing `qiskit-ibmq-provider`.
-    * `qiskit-aer` to release at the end of Feb.
+    * `qiskit-aer 0.12` to release at the end of Feb.
 
 ***
 
