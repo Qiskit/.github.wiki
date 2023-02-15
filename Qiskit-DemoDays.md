@@ -44,11 +44,18 @@ May 18, 2023
 
 May 4, 2023
 
-Apr 20, 2023
+### Apr 20, 2023
+Recording:  
+Password:  
+Demo notebooks:  
 
-Apr 6, 2023
+ * TBD
+ * TBD
+ * TBD
 
-### Mar 23, 2023
+***
+
+### Apr 6, 2023
 Recording:  
 Password:  
 Demo notebooks:  
@@ -67,6 +74,7 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
+
 
 ---> 
 
@@ -79,7 +87,7 @@ Demo notebooks:
 
  * TBD
  * TBD
- * TBD
+ * Mitiq https://mitiq.readthedocs.io/
 
 ***
 
