@@ -100,6 +100,11 @@ Demo notebooks:
  * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
  * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
  * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `mitiq 0.23` released Feb 1st ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.23.0))
+    * `qiskit-ibm-provider 0.3` released Feb 16th ([what includes](https://github.com/Qiskit/qiskit-ibm-provider/milestone/3?closed=1))
+    * `qiskit-ibm-runtime 0.9` released Feb 16th ([what includes](https://github.com/Qiskit/qiskit-ibm-runtime/milestone/5?closed=1))
+    * `qiskit-aer 0.12` to release at the end of Feb?
 
 ***
 
