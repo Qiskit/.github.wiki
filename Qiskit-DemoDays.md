@@ -85,9 +85,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
+ * [John](https://github.com/jlapeyre): physical qubit support in `qiskit-qasm3-import` https://github.com/Qiskit/qiskit-qasm3-import/pull/2
  * TBD
- * TBD
- * Mitiq https://mitiq.readthedocs.io/
+ * [Nathan](https://github.com/nathanshammah): Mitiq https://mitiq.readthedocs.io/
 
 ***
 
