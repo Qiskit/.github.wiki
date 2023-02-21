@@ -102,9 +102,10 @@ Demo notebooks:
  * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `mitiq 0.23` released Feb 1st ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.23.0))
-    * `qiskit-ibm-provider 0.3` released Feb 16th ([what includes](https://github.com/Qiskit/qiskit-ibm-provider/milestone/3?closed=1))
-    * `qiskit-ibm-runtime 0.9` released Feb 16th ([what includes](https://github.com/Qiskit/qiskit-ibm-runtime/milestone/5?closed=1))
-    * `qiskit-aer 0.12` to release at the end of Feb?
+    * `qiskit-ibm-provider 0.3` released Feb 16th ([release notes](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-3-0))
+    * `qiskit-ibm-runtime 0.9` released Feb 16th ([release notes](https://qiskit.org/documentation/partners/qiskit_ibm_runtime/release_notes.html#release-notes-0-9-0)
+    * `qiskit-aer 0.12` to release at the end of Feb (?)
+    * `qiskit-machine-learing` [reached its release milestone](https://github.com/Qiskit/qiskit-machine-learning/milestone/2). releasing soon?
 
 ***
 
