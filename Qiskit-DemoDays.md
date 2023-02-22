@@ -52,17 +52,11 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
+---> 
 
 ***
 
-### Apr 6, 2023
-Recording:  
-Password:  
-Demo notebooks:  
-
- * TBD
- * TBD
- * TBD
+Aug 6, 2023 - **Break**  
 
 ***
 
@@ -74,9 +68,6 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
-
-
----> 
 
 ***
 
