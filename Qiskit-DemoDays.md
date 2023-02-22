@@ -86,7 +86,7 @@ Password:
 Demo notebooks:  
 
  * [John](https://github.com/jlapeyre): physical qubit support in `qiskit-qasm3-import` https://github.com/Qiskit/qiskit-qasm3-import/pull/2
- * TBD
+ * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
  * [Nathan](https://github.com/nathanshammah): Mitiq https://mitiq.readthedocs.io/
 
 ***
@@ -98,7 +98,7 @@ Password:
 Demo notebooks:  
 
  * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
- * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
+ * TBD
  * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `mitiq 0.23` released Feb 1st ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.23.0))
