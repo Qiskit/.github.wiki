@@ -88,7 +88,8 @@ Demo notebooks:
  * [John](https://github.com/jlapeyre): physical qubit support in `qiskit-qasm3-import` https://github.com/Qiskit/qiskit-qasm3-import/pull/2
  * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
  * [Nathan](https://github.com/nathanshammah): Mitiq https://mitiq.readthedocs.io/
-
+ *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `mitiq 0.23` released Feb 1st ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.23.0))
 ***
 
 ### Feb 23, 2023
@@ -101,7 +102,6 @@ Demo notebooks:
  * [Julien](https://github.com/Cryoris): Efficient classical calculation of expectation gradients https://github.com/Qiskit/qiskit-terra/pull/9287
  * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-    * `mitiq 0.23` released Feb 1st ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.23.0))
     * `qiskit-ibm-provider 0.3` released Feb 16th ([release notes](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-3-0))
     * `qiskit-ibm-runtime 0.9` released Feb 16th ([release notes](https://qiskit.org/documentation/partners/qiskit_ibm_runtime/release_notes.html#release-notes-0-9-0)
     * `qiskit-aer 0.12` to release at the end of Feb (?)
