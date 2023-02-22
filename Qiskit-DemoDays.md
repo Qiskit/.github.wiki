@@ -98,7 +98,7 @@ Password:
 Demo notebooks:  
 
  * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
- * TBD
+ * [Julien](https://github.com/Cryoris): Efficient classical calculation of expectation gradients https://github.com/Qiskit/qiskit-terra/pull/9287
  * [Max](https://github.com/mrossinek): `QubitMapper` refactoring in `qiskit-nature` https://github.com/Qiskit/qiskit-nature/issues/967
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `mitiq 0.23` released Feb 1st ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.23.0))
