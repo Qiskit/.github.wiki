@@ -95,9 +95,10 @@ Demo notebooks:
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-ibm-provider 0.3` released Feb 16th ([release notes](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-3-0))
     * `qiskit-ibm-runtime 0.9` released Feb 16th ([release notes](https://qiskit.org/documentation/partners/qiskit_ibm_runtime/release_notes.html#release-notes-0-9-0)
-    * `qiskit-aer 0.12` to release at the end of Feb (?)
-    * `qiskit-machine-learing` [reached its release milestone](https://github.com/Qiskit/qiskit-machine-learning/milestone/2). releasing soon?
-
+    * `qiskit-aer 0.12` to release at the end of Feb
+    * `qiskit-nature 0.6` to release mid Mar
+    * `qiskit-machine-learing 0.6` to release after `qiskit-aer 0.12`
+ 
 ***
 
 ### Feb 9, 2023
