@@ -85,9 +85,9 @@ Demo notebooks:
 
 ### Feb 23, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=39a67010b34f2102b76e2a620a28663a  
+Password: `Demoday20230223`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-02-23  
 
  * [Alexander](https://github.com/alexanderivrii): High level synthesis updates in Qiskit 0.40 https://github.com/Qiskit/qiskit-terra/pull/9157
  * [Julien](https://github.com/Cryoris): Efficient classical calculation of expectation gradients https://github.com/Qiskit/qiskit-terra/pull/9287
