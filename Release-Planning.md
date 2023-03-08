@@ -66,8 +66,8 @@ Key contact(s): [@kt474](https://github.com/kt474)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.4 (approx. date: Mar)**  
- * Milestone: https://github.com/Qiskit/qiskit-ibm-provider/milestone/4
+**0.5 (approx. date: Mar 16)**  
+ * Milestone: https://github.com/Qiskit/qiskit-ibm-provider/milestone/6
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
 Key contact: [@gadial](https://github.com/gadial)  
