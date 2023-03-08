@@ -65,7 +65,10 @@ You can check out our calendar of regular open-source events (such as Office Hou
 
 # Other Forums
 
-* [Quantum Computing Stack Exchange](https://quantumcomputing.stackexchange.com/) - for questions on specific Qiskit implementation or general quantum computing
+These forums are monitored by Qiskit developers and advocates, but they do not belong to Qiskit or IBM Quantum. As such, they have their own rules and code of conducts.
+
+* [Quantum Computing Stack Exchange](https://quantumcomputing.stackexchange.com/) - for questions on specific Qiskit implementation or general quantum computing. Read about what topics are suitable for this forum [here](https://quantumcomputing.stackexchange.com/help/on-topic) and use the corresponding [tag](https://quantumcomputing.stackexchange.com/tags).
+* [Stack Overflow](https://stackoverflow.com/) - for questions that are more related with programming issues (eg. qiskit module is not installable). Use [the tag `[qiskit]`](https://stackoverflow.com/questions/tagged/qiskit).
 
 # General Feedback
 Want to leave anonymous feedback about your experience using Qiskit and/or interacting with the community? 
