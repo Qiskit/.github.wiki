@@ -83,6 +83,9 @@ Demo notebooks:
     * `qiskit-terra 0.23.3` to be released on Mar 15th ([milestone](https://github.com/Qiskit/qiskit-terra/milestone/40))
     * `mitiq 0.23` released on Mar 2nd ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.24.0))
     * `qiskit-ibm-provider 0.4` released on Mar 2nd ([release note](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-4-0)). `qiskit-ibm-provider 0.5` coming soon ([milestone](https://github.com/Qiskit/qiskit-ibm-provider/milestone/6))
+    * `qiskit-aer 0.12` to be released soon ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/21))
+    * `qiskit-machine-learing 0.6` to release after `qiskit-aer 0.12` ([milestone](https://github.com/Qiskit/qiskit-machine-learning/milestone/2))
+    * `qiskit-nature 0.6` to released soon ([milestone](https://github.com/Qiskit/qiskit-nature/milestone/4))
 
 ***
 
