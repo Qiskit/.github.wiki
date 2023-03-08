@@ -80,7 +80,10 @@ Demo notebooks:
  * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
  * [Nathan](https://github.com/nathanshammah): Mitiq https://mitiq.readthedocs.io/
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-    * `mitiq 0.23` released Feb 1st ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.23.0))
+    * `qiskit-terra 0.23.3` to be released on Mar 15th ([milestone](https://github.com/Qiskit/qiskit-terra/milestone/40))
+    * `mitiq 0.23` released on Mar 2nd ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.24.0))
+    * `qiskit-ibm-provider 0.4` released on Mar 2nd ([release note](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-4-0))
+
 ***
 
 ### Feb 23, 2023
