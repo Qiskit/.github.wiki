@@ -12,6 +12,9 @@ The link with the recording is usually posted in the next days after. The passwo
 If you would like to participate, check out  https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) where you will be able see the exact date and time (3pm UTC), including `.ics` file for adding to your calendar. You can use this very same access to connect to the room when the meeting is happening.
 
 <!---
+
+ * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
+
 Nov 30, 2023
 
 Nov 16, 2023
@@ -76,9 +79,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [John](https://github.com/jlapeyre): physical qubit support in `qiskit-qasm3-import` https://github.com/Qiskit/qiskit-qasm3-import/pull/2
- * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
  * [Nathan](https://github.com/nathanshammah): Mitiq https://mitiq.readthedocs.io/
+ * [Luciano](https://github.com/1ucian0/): unroll-for loops transpilation pass https://github.com/Qiskit/qiskit-terra/pull/9670
+ * [John](https://github.com/jlapeyre): physical qubit support in `qiskit-qasm3-import` https://github.com/Qiskit/qiskit-qasm3-import/pull/2
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-terra 0.23.3` to be released on Mar 15th ([milestone](https://github.com/Qiskit/qiskit-terra/milestone/40))
     * `mitiq 0.23` released on Mar 2nd ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.24.0))
