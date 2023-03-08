@@ -45,7 +45,17 @@ Jun 1, 2023
 
 May 18, 2023
 
-May 4, 2023
+### May 4, 2023
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD
+ * TBD
+ * TBD
+
+---> 
 
 ### Apr 20, 2023
 Recording:  
@@ -55,7 +65,6 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
----> 
 
 ***
 
@@ -68,9 +77,11 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD
- * TBD
- * TBD
+Aer special edition
+
+ * [Ikko](https://github.com/ikkoham): Primitive Performance - https://github.com/Qiskit/qiskit-aer/pull/1562
+ * [Jun](https://github.com/doichanj): cuTensorNet support - https://github.com/Qiskit/qiskit-aer/pull/1637
+ * TBD: AerDensitymatrix and AerStatevector - https://github.com/Qiskit/qiskit-aer/pull/1732
 
 ***
 
