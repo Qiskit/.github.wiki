@@ -82,7 +82,7 @@ Demo notebooks:
  *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-terra 0.23.3` to be released on Mar 15th ([milestone](https://github.com/Qiskit/qiskit-terra/milestone/40))
     * `mitiq 0.23` released on Mar 2nd ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.24.0))
-    * `qiskit-ibm-provider 0.4` released on Mar 2nd ([release note](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-4-0))
+    * `qiskit-ibm-provider 0.4` released on Mar 2nd ([release note](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-4-0)). `qiskit-ibm-provider 0.5` coming soon ([milestone](https://github.com/Qiskit/qiskit-ibm-provider/milestone/6))
 
 ***
 
