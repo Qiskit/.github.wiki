@@ -86,18 +86,18 @@ Aer special edition
 ***
 
 ### Mar 9, 2023 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=1586d18b0fd4ad509a233ad4b0c0ec87  
+Password: `Demoday20230309`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-03-09    
 
  * [Nathan](https://github.com/nathanshammah): Mitiq https://mitiq.readthedocs.io/
- * [Luciano](https://github.com/1ucian0/): unroll-for loops transpilation pass https://github.com/Qiskit/qiskit-terra/pull/9670
  * [John](https://github.com/jlapeyre): physical qubit support in `qiskit-qasm3-import` https://github.com/Qiskit/qiskit-qasm3-import/pull/2
- *  [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-    * `qiskit-terra 0.23.3` to be released on Mar 15th ([milestone](https://github.com/Qiskit/qiskit-terra/milestone/40))
-    * `mitiq 0.23` released on Mar 2nd ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.24.0))
+ * [Luciano](https://github.com/1ucian0/): unroll-for loops transpilation pass https://github.com/Qiskit/qiskit-terra/pull/9670
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `qiskit-terra 0.23.3` to be released on mid-Mar ([milestone](https://github.com/Qiskit/qiskit-terra/milestone/40))
+    * `mitiq 0.24` released on Mar 2nd ([changelog](https://github.com/unitaryfund/mitiq/releases/tag/v0.24.0))
     * `qiskit-ibm-provider 0.4` released on Mar 2nd ([release note](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-4-0)). `qiskit-ibm-provider 0.5` coming soon ([milestone](https://github.com/Qiskit/qiskit-ibm-provider/milestone/6))
-    * `qiskit-aer 0.12` to be released soon ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/21))
+    * `qiskit-aer 0.12` to be released (very?) soon ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/21))
     * `qiskit-machine-learing 0.6` to release after `qiskit-aer 0.12` ([milestone](https://github.com/Qiskit/qiskit-machine-learning/milestone/2))
     * `qiskit-nature 0.6` to released soon ([milestone](https://github.com/Qiskit/qiskit-nature/milestone/4))
 
