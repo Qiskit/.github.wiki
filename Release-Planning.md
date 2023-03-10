@@ -43,7 +43,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@mrossinek](https://github.com/mrossinek)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-nature.svg)](https://github.com/Qiskit/qiskit-nature/releases)
 
-**[0.6](https://github.com/Qiskit/qiskit-nature/milestone/4) (approx. date: TBD)**
+**[0.6](https://github.com/Qiskit/qiskit-nature/milestone/4) (approx. date: mid April 2023)**
 
  * Milestone: https://github.com/Qiskit/qiskit-nature/milestone/4
  * [`QubitConverter` refactoring](https://github.com/Qiskit/qiskit-nature/issues/967)
