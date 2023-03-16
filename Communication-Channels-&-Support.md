@@ -11,7 +11,7 @@ If you have found a bug or would like to request a feature you can open an issue
 * [Research repositories](https://github.com/qiskit-research)
 
 # Qiskit Slack
-You can join the Qiskit Slack workspace [here](https://ibm.co/joinqiskitslack).  
+You can join the Qiskit Slack workspace [here](https://qisk.it/join-slack).  
 If you are not sure where to ask a specific question, use [#qiskit-101](https://qiskit.slack.com/archives/C02F4PAP0MD), which is also the good place for newcomers with introductory questions. You can also search in all the channels with the searching tool.
 
 Channels for general questions on implementation:
