@@ -82,7 +82,12 @@ Aer special edition
 
  * [Ikko](https://github.com/ikkoham): Primitive Performance - https://github.com/Qiskit/qiskit-aer/pull/1562
  * [Jun](https://github.com/doichanj): cuTensorNet support - https://github.com/Qiskit/qiskit-aer/pull/1637
- * TBD: AerDensitymatrix and AerStatevector - https://github.com/Qiskit/qiskit-aer/pull/1732
+ * [sotobayashi](https://github.com/derwind): AerDensitymatrix and AerStatevector - https://github.com/Qiskit/qiskit-aer/pull/1732
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `qiskit-aer 0.12` released Mar 9th
+    * `qiskit-terra 0.24` Feature, Deprecation, and Removal Proposal Deadline - Apr 6th
+    * `qiskit-nature 0.6` to be released mid-Apr
+    * `qiskit-ibm-provider 0.5` to be released late-Mar
 
 ***
 
@@ -100,7 +105,7 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
     * `qiskit-ibm-provider 0.4` released on Mar 2nd ([release note](https://qiskit.org/documentation/partners/qiskit_ibm_provider/release_notes.html#release-notes-0-4-0)). `qiskit-ibm-provider 0.5` coming soon ([milestone](https://github.com/Qiskit/qiskit-ibm-provider/milestone/6))
     * `qiskit-aer 0.12` to be released (very?) soon ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/21))
     * `qiskit-machine-learing 0.6` to release after `qiskit-aer 0.12` ([milestone](https://github.com/Qiskit/qiskit-machine-learning/milestone/2))
-    * `qiskit-nature 0.6` to released soon ([milestone](https://github.com/Qiskit/qiskit-nature/milestone/4))
+    * `qiskit-nature 0.6` to release soon ([milestone](https://github.com/Qiskit/qiskit-nature/milestone/4))
 
 ***
 
