@@ -84,10 +84,10 @@ Aer special edition
  * [Jun](https://github.com/doichanj): cuTensorNet support - https://github.com/Qiskit/qiskit-aer/pull/1637
  * [sotobayashi](https://github.com/derwind): AerDensitymatrix and AerStatevector - https://github.com/Qiskit/qiskit-aer/pull/1732
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-    * `qiskit-aer 0.12` released Mar 9th
+    * `qiskit-aer 0.12` released Mar 9th ([release notes](https://qiskit.org/documentation/aer/release_notes.html#release-notes-0-12-0))
     * `qiskit-terra 0.24` Feature, Deprecation, and Removal Proposal Deadline - Apr 6th
-    * `qiskit-nature 0.6` to be released mid-Apr
-    * `qiskit-ibm-provider 0.5` to be released late-Mar
+    * `qiskit-nature 0.6` to be released mid-Apr ([milestone](https://github.com/Qiskit/qiskit-nature/milestone/4))
+    * `qiskit-ibm-provider 0.5` to be released late-Mar ([milestone](https://github.com/Qiskit/qiskit-ibm-provider/milestone/6))
 
 ***
 
