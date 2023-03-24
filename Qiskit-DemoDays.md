@@ -461,8 +461,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Mar 17, 2022
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=aa7ba1ec1475314f482f3eb711b4ec30  
-Password: `Demoday20220317`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-03-17  
 
  * [Daniel](https://github.com/daka1510) and [Rathish](https://github.com/rathishcholarajan): Introducing qiskit-ibm-runtime https://github.com/Qiskit/qiskit-ibm-runtime
@@ -473,8 +472,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Mar 3, 2022
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=e385ea2ad363f59182e638d4816d9ef9  
-Password: `Demoday20220303`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-03-03  
 
  * [Pauline](https://github.com/paulineollitrault): vibrational structure modules in qiskit-nature
@@ -485,8 +483,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Feb 17, 2022
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=530410b4dd0cb532fd5eb36d6ce82b69  
-Password: `Demoday20220217`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-02-17  
 
  * [Max](https://github.com/mrossinek): HDF5-Property framework integration with qiskit-nature https://github.com/Qiskit/qiskit-nature/pull/461 .
@@ -497,8 +494,7 @@ Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-
 
 ### Feb 3, 2022
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=dbea1a27708d31ed2e07f235ce61163d  
-Password: `Demoday20220203`  
+Recording: [expired]  
 Demo notebooks: https://github.com/qiskit-community/feedback/tree/main/demo-day-notebooks/2022-02-03  
 
  * [dlasecki](https://github.com/dlasecki): Qiskit Application Benchmarks https://qiskit.github.io/qiskit-app-benchmarks/
