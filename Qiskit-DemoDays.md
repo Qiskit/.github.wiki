@@ -74,9 +74,9 @@ Apr 6, 2023 - **Break**
 ***
 
 ### Mar 23, 2023
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=624db832948f2d01f8191983ae7b5902  
+Password: `Demoday20230323`   
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-03-23   
 
 Aer special edition
 
