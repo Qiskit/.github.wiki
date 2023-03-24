@@ -15,36 +15,74 @@ If you would like to participate, check out  https://ibm.biz/qiskitdemoday (pass
 
  * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
 
-Nov 30, 2023
+### Nov 30, 2023
 
-Nov 16, 2023
+***
 
-Nov 2, 2023
+### Nov 16, 2023
 
-Oct 19, 2023
+***
 
-Oct 5, 2023
+### Nov 2, 2023
 
-Sep 21, 2023
+***
 
-Sep 7, 2023
+### Oct 19, 2023
 
-Aug 24, 2023
+***
 
-Aug 10, 2023
+### Oct 5, 2023
 
-Jul 27, 2023
+***
+
+### Sep 21, 2023
+
+***
+
+### Sep 7, 2023
+
+***
+
+### Aug 24, 2023
+
+***
+
+### Aug 10, 2023
+
+***
+
+### Jul 27, 2023
 QAMP special
 
-Jul 13, 2023
+***
 
-Jun 29, 2023
+### Jul 13, 2023
 
-Jun 15, 2023
+***
 
-Jun 1, 2023
+### Jun 29, 2023
 
-May 18, 2023
+***
+
+### Jun 15, 2023
+
+***
+
+### Jun 1, 2023
+
+***
+
+### May 18, 2023
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD
+ * TBD
+ * TBD
+--->
+***
 
 ### May 4, 2023
 
@@ -54,16 +92,16 @@ Demo notebooks:
 
  * TBD
  * TBD
- * TBD
+ * TBD 
 
----> 
+***
 
 ### Apr 20, 2023
 Recording:  
 Password:  
 Demo notebooks:  
 
- * TBD
+ * [Matthew](https://github.com/mtreinish): Coming Qiskit headline features! 
  * TBD
  * TBD
 
@@ -82,12 +120,12 @@ Aer special edition
 
  * [Ikko](https://github.com/ikkoham): Primitive Performance - https://github.com/Qiskit/qiskit-aer/pull/1562
  * [Jun](https://github.com/doichanj): cuTensorNet support - https://github.com/Qiskit/qiskit-aer/pull/1637
- * [sotobayashi](https://github.com/derwind): AerDensitymatrix and AerStatevector - https://github.com/Qiskit/qiskit-aer/pull/1732
+ * [Sotobayashi](https://github.com/derwind): AerDensitymatrix and AerStatevector - https://github.com/Qiskit/qiskit-aer/pull/1732
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-    * `qiskit-aer 0.12` released Mar 9th ([release notes](https://qiskit.org/documentation/aer/release_notes.html#release-notes-0-12-0))
+    * `qiskit-aer 0.12` released Mar 9th
     * `qiskit-terra 0.24` Feature, Deprecation, and Removal Proposal Deadline - Apr 6th
-    * `qiskit-nature 0.6` to be released mid-Apr ([milestone](https://github.com/Qiskit/qiskit-nature/milestone/4))
-    * `qiskit-ibm-provider 0.5` to be released late-Mar ([milestone](https://github.com/Qiskit/qiskit-ibm-provider/milestone/6))
+    * `qiskit-nature 0.6` to be released mid-Apr
+    * `qiskit-ibm-provider 0.5` to be released late-Mar
 
 ***
 
