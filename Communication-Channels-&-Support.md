@@ -5,8 +5,8 @@ If you need support on anything relating to using and developing Qiskit you can 
 # Qiskit Github
 If you have found a bug or would like to request a feature you can open an issue in the appropriate repository.
 
-* [Qiskit SDK repositories](https://github.com/qiskit-community)
-* [Qiskit Community repositories](https://github.com/Qiskit/)
+* [Qiskit SDK repositories](https://github.com/Qiskit/)
+* [Qiskit Community repositories](https://github.com/qiskit-community)
 * [Providers repositories](https://github.com/Qiskit-Partners)
 * [Research repositories](https://github.com/qiskit-research)
 
