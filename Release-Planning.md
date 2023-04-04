@@ -87,12 +87,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
 
-**[0.5](https://github.com/Qiskit/qiskit-experiments/milestone/5) (approx. date: ??)**
- * Improved RB performance
- * Improved backend V2 compatibility
- * Two qubit experiments
- * Tomography updates
- * Refactored documentation
+**[0.6](https://github.com/Qiskit/qiskit-experiments/milestone/6) (approx. date: TBD)**
+* First stage of analysis results refactoring
+* Refactoring experiment class to allow custom passes
 
 ## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
