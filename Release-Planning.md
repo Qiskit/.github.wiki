@@ -104,6 +104,12 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 **0.2.0 (approx. date: TBD)**
 
+## [qiskit_sphinx_theme](https://github.com/Qiskit/qiskit_sphinx_theme/)
+**Key contact:** [@Eric-Arellano](https://github.com/Eric-Arellano)  
+**Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit_sphinx_theme.svg)](https://github.com/Qiskit/qiskit_sphinx_theme/releases)
+
+**1.11 (approx. date: April 17)**
+
 ***
 
 # Deprecated packages
