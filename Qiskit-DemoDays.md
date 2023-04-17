@@ -102,7 +102,7 @@ Password:
 Demo notebooks:  
 
  * [Matthew](https://github.com/mtreinish): Coming Qiskit headline features! 
- * TBD
+ * [Eric-Arellano](https://github.com/Eric-Arellano): A new Qiskit Sphinx theme is coming https://github.com/Eric-Arellano/qiskit_sphinx_theme
  * TBD
 
 ***
