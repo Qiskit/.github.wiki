@@ -70,7 +70,16 @@ QAMP special
 
 ### Jun 1, 2023
 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD
+ * TBD
+ * TBD
+
 ***
+--->
 
 ### May 18, 2023
 
@@ -81,7 +90,7 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD
---->
+
 ***
 
 ### May 4, 2023
