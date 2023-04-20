@@ -112,7 +112,13 @@ Demo notebooks:
 
  * [Matthew](https://github.com/mtreinish): Coming Qiskit headline features! 
  * [Eric-Arellano](https://github.com/Eric-Arellano): A new Qiskit Sphinx theme is coming https://github.com/Qiskit/qiskit_sphinx_theme
- * TBD
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `qiskit-terra 0.24.0rc1` to be released today! `qiskit-terra 0.24.0` targeted for Apr 27 
+    * `qiskit-aer 0.13` planned for end-May ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/24))
+    * `qiskit-nature 0.6` released on Apr 14 ([changelog](https://github.com/Qiskit/qiskit-nature/releases/tag/0.6.0))
+    * `qiskit-machine-learning 0.6` released on Mar 27 ([changelog](https://github.com/Qiskit/qiskit-machine-learning/releases/tag/0.6.0))
+    * `qiskit-dynamics 0.4` released on Mar 14
+    * `qiskit-sphinx-theme 1.11` released on Apr 17 ([changelog](https://github.com/Qiskit/qiskit_sphinx_theme/releases/tag/1.11.0))
 
 ***
 
