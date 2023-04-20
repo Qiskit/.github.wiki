@@ -28,8 +28,8 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 It is now recommended to import from the package `qiskit_aer` rather than `qiskit.providers.aer`, though those imports will continue to work for several more Terra versions, and will begin warning shortly.  This is one of the last pieces of work towards completely disentangling the old namespace packaging. https://github.com/Qiskit/qiskit-aer/pull/1526 See https://github.com/qiskit-community/feedback/wiki/Release-Planning#qiskit-metapackage for more information.
 
-**0.12 (approx. date: Feb 2023)**
- * Milestone: https://github.com/Qiskit/qiskit-aer/milestone/21
+**0.13 (approx. date: end-May 2023)**
+ * Milestone: https://github.com/Qiskit/qiskit-aer/milestone/24
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
@@ -43,10 +43,9 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@mrossinek](https://github.com/mrossinek)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-nature.svg)](https://github.com/Qiskit/qiskit-nature/releases)
 
-**[0.6](https://github.com/Qiskit/qiskit-nature/milestone/4) (approx. date: mid April 2023)**
+**0.7 (approx. date: mid April 2023)**
 
- * Milestone: https://github.com/Qiskit/qiskit-nature/milestone/4
- * [`QubitConverter` refactoring](https://github.com/Qiskit/qiskit-nature/issues/967)
+ * Milestone: https://github.com/Qiskit/qiskit-nature/milestone/5
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
@@ -58,16 +57,16 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@adekusar-drl](https://github.com/adekusar-drl)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-machine-learning.svg)](https://github.com/Qiskit/qiskit-machine-learning/releases)
 
-**0.6 (approx. date: TBD)**
- * Milestone: https://github.com/Qiskit/qiskit-machine-learning/milestone/2
+**0.7 (approx. date: TBD)**
+ * Milestone: https://github.com/Qiskit/qiskit-machine-learning/milestone/3
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
 Key contact(s): [@kt474](https://github.com/kt474)
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.5 (approx. date: Mar 16)**  
- * Milestone: https://github.com/Qiskit/qiskit-ibm-provider/milestone/6
+**0.6 (approx. date: TBD)**  
+ * Milestone: TBD
 
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
 Key contact: [@gadial](https://github.com/gadial)  
@@ -95,14 +94,14 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-dynamics.svg)](https://github.com/Qiskit/qiskit-dynamics/releases)  
 
-**0.4 (approx. date: TBD)**
+**0.5 (approx. date: TBD)**
 
 
 ## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
 **Key contact:** [@zlatko-minev](https://github.com/zlatko-minev)  
 **Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit-metal.svg)](https://github.com/Qiskit/qiskit-metal/releases)
 
-**0.2.0 (approx. date: TBD)**
+**0.2 (approx. date: TBD)**
 
 ## [qiskit_sphinx_theme](https://github.com/Qiskit/qiskit_sphinx_theme/)
 **Key contact:** [@Eric-Arellano](https://github.com/Eric-Arellano)  
