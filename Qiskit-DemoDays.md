@@ -102,19 +102,22 @@ Demo notebooks:
  * TBD
  * TBD
  * TBD 
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `qiskit-aer 0.13` planned for TBD ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/24))
+
 
 ***
 
 ### Apr 20, 2023
-Recording:  
-Password:  
-Demo notebooks:  
+
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=b454cdb3dc10449b846d02789acdbb3b  
+Password: `Demoday20230420`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-04-20  
 
  * [Matthew](https://github.com/mtreinish): Coming Qiskit headline features! 
  * [Eric-Arellano](https://github.com/Eric-Arellano): A new Qiskit Sphinx theme is coming https://github.com/Qiskit/qiskit_sphinx_theme
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
-    * `qiskit-terra 0.24.0rc1` to be released today! `qiskit-terra 0.24.0` targeted for Apr 27 
-    * `qiskit-aer 0.13` planned for end-May ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/24))
+    * `qiskit-terra 0.24.0rc1` to be released today! `qiskit-terra 0.24.0` targeted for May 4 
     * `qiskit-nature 0.6` released on Apr 14 ([changelog](https://github.com/Qiskit/qiskit-nature/releases/tag/0.6.0))
     * `qiskit-machine-learning 0.6` released on Mar 27 ([changelog](https://github.com/Qiskit/qiskit-machine-learning/releases/tag/0.6.0))
     * `qiskit-dynamics 0.4` released on Mar 14
