@@ -99,9 +99,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
+ * [Max](https://github.com/mrossinek): qiskit-nature 0.6 new features
  * TBD
  * TBD
- * TBD 
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-aer 0.13` planned for TBD ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/24))
 
