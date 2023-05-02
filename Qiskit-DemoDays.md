@@ -66,10 +66,6 @@ QAMP special
 
 ### Jun 15, 2023
 
-***
-
-### Jun 1, 2023
-
 Recording:  
 Password:  
 Demo notebooks:  
@@ -80,6 +76,18 @@ Demo notebooks:
 
 ***
 --->
+
+### Jun 1, 2023
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * [Ohab](https://github.com/ohadlev77): SAT Circuits Synthesis Engine https://github.com/ohadlev77/sat-circuits-engine
+ * TBD
+ * TBD
+
+***
 
 ### May 18, 2023
 
