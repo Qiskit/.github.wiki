@@ -107,9 +107,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
+ * [Alexander](https://github.com/Durd3nT): Support for time-dependent Hamiltonians and observable evaluation in `TrotterQRTE` https://github.com/Qiskit/qiskit-terra/pull/9565
  * [Max](https://github.com/mrossinek): qiskit-nature 0.6 new features
  * [ElePT](https://github.com/ElePT): Qiskit is migrating out of `QuantumInstance` https://github.com/Qiskit/qiskit-terra/pull/9554 and `Opflow` https://github.com/Qiskit/qiskit-terra/pull/9549
- * TBD
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit-aer 0.13` planned for TBD ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/24))
 
