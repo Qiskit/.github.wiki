@@ -20,7 +20,7 @@ Terra has a fixed 3-month Jan-April-July-Oct cycle.
  * Important Dates:
    - Feature, Deprecation, and Removal Proposal Deadline: April 6, 2023
    - Target RC1 date: April 20, 2023
-   - Target release date: April 27, 2023
+   - Target release date: May 4, 2023
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
@@ -107,7 +107,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 **Key contact:** [@Eric-Arellano](https://github.com/Eric-Arellano)  
 **Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit_sphinx_theme.svg)](https://github.com/Qiskit/qiskit_sphinx_theme/releases)
 
-**1.11 (approx. date: April 17)**
+**1.12 (approx. date: TBD)**
 
 ***
 
