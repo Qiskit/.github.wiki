@@ -70,7 +70,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD
+ * Imamichi-san: ScipyMilpOptimizer 
  * TBD
  * TBD
 
@@ -84,7 +84,7 @@ Password:
 Demo notebooks:  
 
  * [Ohab](https://github.com/ohadlev77): SAT Circuits Synthesis Engine https://github.com/ohadlev77/sat-circuits-engine
- * TBD
+ * TBD: QRAO
  * TBD
 
 ***
@@ -107,12 +107,12 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [ElePT](https://github.com/ElePT): Qiskit is migrating out of `QuantumInstance` https://github.com/Qiskit/qiskit-terra/pull/9554 and `Opflow` https://github.com/Qiskit/qiskit-terra/pull/9549
  * [Alexander](https://github.com/Durd3nT): Support for time-dependent Hamiltonians and observable evaluation in `TrotterQRTE` https://github.com/Qiskit/qiskit-terra/pull/9565
+ * [ElePT](https://github.com/ElePT): Qiskit is migrating out of `QuantumInstance` https://github.com/Qiskit/qiskit-terra/pull/9554 and `Opflow` https://github.com/Qiskit/qiskit-terra/pull/9549
  * [Max](https://github.com/mrossinek): qiskit-nature 0.6 new features
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `qiskit 0.43` (with `qiskit-terra 0.24`) to be released today!
     * `qiskit-aer 0.13` planned for TBD ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/24))
-
 
 ***
 
