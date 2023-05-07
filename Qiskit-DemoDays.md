@@ -83,7 +83,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Ohab](https://github.com/ohadlev77): SAT Circuits Synthesis Engine https://github.com/ohadlev77/sat-circuits-engine
+ * [Ohad](https://github.com/ohadlev77): SAT Circuits Synthesis Engine https://github.com/ohadlev77/sat-circuits-engine
  * TBD: QRAO
  * TBD
 
