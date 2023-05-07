@@ -93,7 +93,7 @@ Password:
 Demo notebooks:  
 
  * [Ohad](https://github.com/ohadlev77): SAT Circuits Synthesis Engine https://github.com/ohadlev77/sat-circuits-engine
- * TBD: QRAO
+ * [a-matsuo](https://github.com/a-matsuo): Integrate QRAO into Qiskit Optimization https://github.com/Qiskit/qiskit-optimization/pull/487
  * TBD
 
 ***
