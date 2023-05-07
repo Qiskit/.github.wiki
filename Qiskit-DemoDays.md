@@ -104,16 +104,17 @@ May 18, 2023 - **Break**  ([public holiday in several countries](https://www.off
 
 ### May 4, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+
+Webex meeting recording: Qiskit DemoDay-20230504
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=f45345635955ba97fe9a73bcba32ae5f
+Password: `Demoday202305041  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-05-04  
 
  * [Alexander](https://github.com/Durd3nT): Support for time-dependent Hamiltonians and observable evaluation in `TrotterQRTE` https://github.com/Qiskit/qiskit-terra/pull/9565
  * [ElePT](https://github.com/ElePT): Qiskit is migrating out of `QuantumInstance` https://github.com/Qiskit/qiskit-terra/pull/9554 and `Opflow` https://github.com/Qiskit/qiskit-terra/pull/9549
  * [Max](https://github.com/mrossinek): qiskit-nature 0.6 new features
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `qiskit 0.43` (with `qiskit-terra 0.24`) to be released today!
-    * `qiskit-aer 0.13` planned for TBD ([milestone](https://github.com/Qiskit/qiskit-aer/milestone/24))
 
 ***
 
