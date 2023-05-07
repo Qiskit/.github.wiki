@@ -62,6 +62,16 @@ QAMP special
 
 ### Jun 29, 2023
 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
+--->
+
 ***
 
 ### Jun 15, 2023
@@ -75,7 +85,6 @@ Demo notebooks:
  * TBD
 
 ***
---->
 
 ### Jun 1, 2023
 
@@ -89,15 +98,7 @@ Demo notebooks:
 
 ***
 
-### May 18, 2023
-
-Recording:  
-Password:  
-Demo notebooks:  
-
- * TBD
- * TBD
- * TBD
+May 18, 2023 - **Break**  ([public holiday in several countries](https://www.officeholidays.com/byday/ascension-day/2023))
 
 ***
 
