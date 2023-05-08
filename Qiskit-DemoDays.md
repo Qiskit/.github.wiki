@@ -105,8 +105,7 @@ May 18, 2023 - **Break**  ([public holiday in several countries](https://www.off
 ### May 4, 2023
 
 
-Webex meeting recording: Qiskit DemoDay-20230504
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=f45345635955ba97fe9a73bcba32ae5f
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=f45345635955ba97fe9a73bcba32ae5f  
 Password: `Demoday20230504`  
 Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-05-04  
 
