@@ -107,7 +107,7 @@ May 18, 2023 - **Break**  ([public holiday in several countries](https://www.off
 
 Webex meeting recording: Qiskit DemoDay-20230504
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=f45345635955ba97fe9a73bcba32ae5f
-Password: `Demoday202305041  
+Password: `Demoday20230504`  
 Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-05-04  
 
  * [Alexander](https://github.com/Durd3nT): Support for time-dependent Hamiltonians and observable evaluation in `TrotterQRTE` https://github.com/Qiskit/qiskit-terra/pull/9565
