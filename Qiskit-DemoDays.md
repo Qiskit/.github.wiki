@@ -54,13 +54,17 @@ If you would like to participate, check out  https://ibm.biz/qiskitdemoday (pass
 ### Jul 27, 2023
 QAMP special
 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
 ***
 
 ### Jul 13, 2023
-
-***
-
-### Jun 29, 2023
 
 Recording:  
 Password:  
@@ -71,6 +75,18 @@ Demo notebooks:
  * TBD
 
 --->
+
+***
+
+### Jun 29, 2023
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * Jim: TBD 
+ * TBD
+ * TBD
 
 ***
 
