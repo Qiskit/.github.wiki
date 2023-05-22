@@ -11,7 +11,7 @@ The link with the recording is usually posted in the next days after. The passwo
 
 If you would like to participate, connect at the designated time to https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) at 3pm UTC. You can also [subscribe your calendar to this and all the Qiskit events](https://qiskit.org/events/#follow-our-event-calendar).
 
-Do you have something to demo or show? A Qiskit Ecosystem project? A PR with a nice fix, feature or performance improvement? An interesting use-case? Contact [Luciano](https://github.com/1ucian0/) [via slack](https://qiskit.slack.com/archives/D7TKZB9PZ) or [email](bel-at-zurich-dot-ibm-com) and get a slot in the agenda.
+**Do you have something to demo?** A Qiskit Ecosystem project? A PR with a nice fix, feature or performance improvement? An interesting use-case? Contact [Luciano](https://github.com/1ucian0/) [via slack](https://qiskit.slack.com/archives/D7TKZB9PZ) or [email](bel-at-zurich-dot-ibm-com) and get a slot in the agenda.
 
 <!---
 
