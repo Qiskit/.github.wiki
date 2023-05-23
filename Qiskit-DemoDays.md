@@ -98,7 +98,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD  
+ * [Simone](https://github.com/SimoneGasperini): qiskit-symb - Python package for symbolic quantum computation in Qiskit https://github.com/SimoneGasperini/qiskit-symb
  * TBD
  * TBD
 
