@@ -120,7 +120,7 @@ Demo notebooks:
     * `qiskit-sphinx-theme 1.12.0` released on May 22nd ([changelog](https://github.com/Qiskit/qiskit_sphinx_theme/releases/tag/1.12.0))
     * `circuit-knitting-toolbox 0.2` released on May 30th ([release notes](https://qiskit-extensions.github.io/circuit-knitting-toolbox/release-notes.html#release-notes-0-2-0))
     * `qiskit-nature 0.6.1` released on May 17th ([changelog](https://github.com/Qiskit/qiskit-nature/releases/tag/0.6.1))
-    * `qiskit-nature 0.6.2` to be released today
+    * `qiskit-nature 0.6.2` released on June 1st ([changelog](https://github.com/Qiskit/qiskit-nature/releases/tag/0.6.2))
 
 
 ***
