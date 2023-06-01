@@ -113,6 +113,13 @@ Demo notebooks:
  * [Ohad](https://github.com/ohadlev77): SAT Circuits Synthesis Engine https://github.com/ohadlev77/sat-circuits-engine
  * [a-matsuo](https://github.com/a-matsuo): Integrate QRAO into Qiskit Optimization https://github.com/Qiskit/qiskit-optimization/pull/487
  * [Imamichi](https://github.com/t-imamichi): ScipyMilpOptimizer in `qiskit-optimization` https://github.com/Qiskit/qiskit-optimization/pull/496
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `rustworkx 0.13` to be released today
+    * `qiskit-ibm-provider 0.6` released on May 18th ([changelog](https://github.com/Qiskit/qiskit-ibm-provider/releases/tag/0.6.0))
+    * `qiskit-ibm-runtime 0.10` released on May 18th ([changelog](https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.10.0))
+    * `qiskit-sphinx-theme 1.12.0` released on May 22nd ([changelog](https://github.com/Qiskit/qiskit_sphinx_theme/releases/tag/1.12.0))
+    * `circuit-knitting-toolbox 0.2` released on May 30th ([release notes](https://qiskit-extensions.github.io/circuit-knitting-toolbox/release-notes.html#release-notes-0-2-0))
+
 
 ***
 
