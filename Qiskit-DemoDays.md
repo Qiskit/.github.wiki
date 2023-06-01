@@ -99,7 +99,7 @@ Password:
 Demo notebooks:  
 
  * [Simone](https://github.com/SimoneGasperini): qiskit-symb - Python package for symbolic quantum computation in Qiskit https://github.com/SimoneGasperini/qiskit-symb
- * * [Edwin](https://github.com/enavarro51): mpl circuit drawer with nested operations https://github.com/Qiskit/qiskit-terra/pull/10096 https://github.com/Qiskit/qiskit-terra/pull/10170
+ * [Edwin](https://github.com/enavarro51): mpl circuit drawer with nested operations https://github.com/Qiskit/qiskit-terra/pull/10096 https://github.com/Qiskit/qiskit-terra/pull/10170
  * TBD
 
 ***
