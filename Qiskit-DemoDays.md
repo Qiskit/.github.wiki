@@ -107,7 +107,7 @@ Demo notebooks:
 ### Jun 1, 2023
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=604a6dfb6463db417789e73d018a4d1c  
-Password: `Demoday20230601` 
+Password: `Demoday20230601`  
 Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-06-01  
 
  * [Ohad](https://github.com/ohadlev77): SAT Circuits Synthesis Engine https://github.com/ohadlev77/sat-circuits-engine
