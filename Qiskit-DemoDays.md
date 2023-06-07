@@ -100,7 +100,9 @@ Demo notebooks:
 
  * [Simone](https://github.com/SimoneGasperini): qiskit-symb - Python package for symbolic quantum computation in Qiskit https://github.com/SimoneGasperini/qiskit-symb
  * [Edwin](https://github.com/enavarro51): mpl circuit drawer with nested operations https://github.com/Qiskit/qiskit-terra/pull/10096 https://github.com/Qiskit/qiskit-terra/pull/10170
- * TBD
+ * [Francesco](https://github.com/ftroisi): Bosonic operators in `qiskit-nature` https://github.com/qiskit-community/qiskit-nature/pull/1085
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+    * `rustworkx 0.13` released on Jun 7 ([Changelog](https://github.com/Qiskit/rustworkx/releases/tag/0.13.0) and [Release Notes](https://qiskit.org/ecosystem/rustworkx/release_notes.html#relnotes-0-13-0) )
 
 ***
 
