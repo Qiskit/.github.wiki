@@ -87,7 +87,7 @@ Password:
 Demo notebooks:  
 
  * Jim: TBD 
- * TBD
+ * [John](https://github.com/jlapeyre): Ruff https://github.com/Qiskit/qiskit-terra/pull/10116
  * TBD
 
 ***
