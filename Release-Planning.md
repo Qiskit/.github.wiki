@@ -1,4 +1,4 @@
-This is a living document detailing upcoming releases of Qiskit. Dates and content are subject to change.
+This is a living document detailing upcoming releases in the Qiskit ecosystem. Dates and content are subject to change.
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 Key contact: [@mtreinish](https://github.com/mtreinish)  
