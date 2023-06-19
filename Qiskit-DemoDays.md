@@ -66,6 +66,8 @@ Demo notebooks:
 
 ***
 
+--->
+
 ### Jul 13, 2023
 
 Recording:  
@@ -75,8 +77,6 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
-
---->
 
 ***
 
