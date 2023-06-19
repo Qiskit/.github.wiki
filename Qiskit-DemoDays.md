@@ -94,9 +94,9 @@ Demo notebooks:
 
 ### Jun 15, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=832e70f3b6e7af734bc27dca2b6dfe1b  
+Password: `Demoday20230615`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-06-15  
 
  * [Simone](https://github.com/SimoneGasperini): qiskit-symb - Python package for symbolic quantum computation in Qiskit https://github.com/SimoneGasperini/qiskit-symb
  * [Edwin](https://github.com/enavarro51): mpl circuit drawer with nested operations https://github.com/Qiskit/qiskit-terra/pull/10096 https://github.com/Qiskit/qiskit-terra/pull/10170
