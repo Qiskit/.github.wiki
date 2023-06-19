@@ -6,9 +6,22 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 Currently includes: 
  * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	 
- * In process to be removed mid-2023:
-   * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
-   * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
+ * [IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
+ * [Aer](#qiskit-aer) `qiskit-aer`
+
+**0.44 (Jul 2023)**
+   * Removing from the metapackage:
+     * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
+     * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
+   * Deprecation of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
+   * https://github.com/Qiskit/qiskit-metapackage/ merged into https://github.com/Qiskit/qiskit-terra/ (which is renamed as https://github.com/Qiskit/qiskit/) (see https://github.com/Qiskit/RFCs/issues/41)
+
+**0.45 (Jul 2023)**
+   * Removing of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
+   * The metapackage will be removed as a concept. `qiskit-terra` will be the only `qiskit` dependency. 
+   * metapackage released from https://github.com/Qiskit/qiskit-terra/
+
+
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
