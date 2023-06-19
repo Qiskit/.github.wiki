@@ -103,7 +103,8 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
  * [Francesco](https://github.com/ftroisi): Bosonic operators in `qiskit-nature` https://github.com/qiskit-community/qiskit-nature/pull/1085
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
     * `rustworkx 0.13` released on Jun 7 ([Changelog](https://github.com/Qiskit/rustworkx/releases/tag/0.13.0) and [Release Notes](https://qiskit.org/ecosystem/rustworkx/release_notes.html#relnotes-0-13-0) )
-    * `qiskit-terra 0.25` Feature, Deprecation, and Removal Proposal Deadline: July 5
+    * `qiskit-terra 0.25` Feature, Deprecation, and Removal Proposal Deadline: Jul 5
+    * `qiskit-ibm-runtime 0.11` released on Jun 12
     
 ***
 
