@@ -16,11 +16,11 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 Terra has a fixed 3-month Jan-April-July-Oct cycle.
 
-**[0.24](https://github.com/Qiskit/qiskit-terra/milestone/29) (Apr 2023)**
+**[0.25](https://github.com/Qiskit/qiskit-terra/milestone/30) (Jul 2023)**
  * Important Dates:
-   - Feature, Deprecation, and Removal Proposal Deadline: April 6, 2023
-   - Target RC1 date: April 20, 2023
-   - Target release date: May 4, 2023
+   - Feature, Deprecation, and Removal Proposal Deadline: July 5, 2023
+   - Target RC1 date: July 20, 2023
+   - Target release date: July 27, 2023
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
@@ -30,6 +30,52 @@ It is now recommended to import from the package `qiskit_aer` rather than `qiski
 
 **0.13 (approx. date: end-May 2023)**
  * Milestone: https://github.com/Qiskit/qiskit-aer/milestone/24
+
+## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
+Key contact(s): [@kt474](https://github.com/kt474)  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
+
+**0.7 (approx. date: TBD)**  
+ * Milestone: TBD
+
+## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
+Key contact: [@gadial](https://github.com/gadial)   
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-experiment.svg)](https://github.com/Qiskit/qiskit-ibm-experiment/releases)
+
+**0.2 (approx. date: TBD)**
+
+## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
+Key contact(s): [@kt474](https://github.com/kt474)  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
+
+**0.12 (approx. date: TBD)**
+
+## [qiskit_sphinx_theme](https://github.com/Qiskit/qiskit_sphinx_theme/)
+**Key contact:** [@Eric-Arellano](https://github.com/Eric-Arellano)  
+**Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit_sphinx_theme.svg)](https://github.com/Qiskit/qiskit_sphinx_theme/releases)
+
+**1.13 (approx. date: TBD)**
+
+***
+
+# Extensions
+
+## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
+Key contact: [@coruscating](https://github.com/coruscating)  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
+
+**[0.6](https://github.com/Qiskit/qiskit-experiments/milestone/6) (approx. date: TBD)**
+* First stage of analysis results refactoring
+* Refactoring experiment class to allow custom passes
+
+
+## [qiskit-dynamics](https://github.com/Qiskit-Extensions/qiskit-dynamics) 
+Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit-Extensions/qiskit-dynamics.svg)](https://github.com/Qiskit-Extensions/qiskit-dynamics/releases)  
+
+***
+
+# Community
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
@@ -60,58 +106,16 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 **0.7 (approx. date: TBD)**
  * Milestone: https://github.com/Qiskit/qiskit-machine-learning/milestone/3
 
-## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
-Key contact(s): [@kt474](https://github.com/kt474)
 
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
-
-**0.6 (approx. date: TBD)**  
- * Milestone: TBD
-
-## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
-Key contact: [@gadial](https://github.com/gadial)  
-
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-experiment.svg)](https://github.com/Qiskit/qiskit-ibm-experiment/releases)
-
-**0.2 (approx. date: TBD)**
-
-## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
-Key contact(s): [@kt474](https://github.com/kt474)
-
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
-
-**0.10 (approx. date: TBD)**
-
-## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
-Key contact: [@coruscating](https://github.com/coruscating)  
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-experiments.svg)](https://github.com/Qiskit/qiskit-experiments/releases)
-
-**[0.6](https://github.com/Qiskit/qiskit-experiments/milestone/6) (approx. date: TBD)**
-* First stage of analysis results refactoring
-* Refactoring experiment class to allow custom passes
-
-## [qiskit-dynamics](https://github.com/qiskit/qiskit-dynamics) 
-Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-dynamics.svg)](https://github.com/Qiskit/qiskit-dynamics/releases)  
-
-**0.5 (approx. date: TBD)**
-
-
-## [qiskit-metal](https://github.com/Qiskit/qiskit-metal)
+## [qiskit-metal](https://github.com/qiskit-community/qiskit-metal)
 **Key contact:** [@zlatko-minev](https://github.com/zlatko-minev)  
-**Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit-metal.svg)](https://github.com/Qiskit/qiskit-metal/releases)
+**Current release:** [![Release](https://img.shields.io/github/v/release/qiskit-community/qiskit-metal.svg)](https://github.com/qiskit-community/qiskit-metal/releases)
 
 **0.2 (approx. date: TBD)**
-
-## [qiskit_sphinx_theme](https://github.com/Qiskit/qiskit_sphinx_theme/)
-**Key contact:** [@Eric-Arellano](https://github.com/Eric-Arellano)  
-**Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit_sphinx_theme.svg)](https://github.com/Qiskit/qiskit_sphinx_theme/releases)
-
-**1.12 (approx. date: TBD)**
 
 ***
 
-# Deprecated packages
+# Deprecated
 
 These repositories are archived (or planned to) and no longer maintained.
 
@@ -129,7 +133,6 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 Repository was archived on July 2022.  
 
 Replaced by `qiskit-experiments`. Checkout [the migration guide](https://github.com/Qiskit/qiskit-ignis#migration-guide).
-
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Current release: never released.
