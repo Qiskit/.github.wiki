@@ -86,7 +86,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * Jim: TBD 
+ * [Caleb](https://github.com/caleb-johnson): Circuit Knitting Toolbox: https://qiskit-extensions.github.io/circuit-knitting-toolbox/  
  * [John](https://github.com/jlapeyre): Ruff https://github.com/Qiskit/qiskit-terra/pull/10116
  * TBD
 
