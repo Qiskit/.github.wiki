@@ -88,7 +88,12 @@ Demo notebooks:
 
  * [Caleb](https://github.com/caleb-johnson): Circuit Knitting Toolbox: https://qiskit-extensions.github.io/circuit-knitting-toolbox/  
  * [John](https://github.com/jlapeyre): Ruff https://github.com/Qiskit/qiskit-terra/pull/10116
- * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing 
+ * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning): 
+    * `qiskit-terra 0.25`:
+       * Feature, Deprecation, and Removal Proposal Deadline: Jul 5
+       * Removing from the metapackage: [`qiskit-ibmq-provider`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-ibmq-provider) and [`qiskit-aer`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-aer)
+       * Deprecation of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
 
 ***
 
