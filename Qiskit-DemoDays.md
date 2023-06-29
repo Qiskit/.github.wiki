@@ -47,9 +47,18 @@ If you would like to participate, connect at the designated time to https://ibm.
 
 ### Aug 24, 2023
 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
 ***
 
 ### Aug 10, 2023
+--->
 
 ***
 
@@ -66,15 +75,13 @@ Demo notebooks:
 
 ***
 
---->
-
 ### Jul 13, 2023
 
 Recording:  
 Password:  
 Demo notebooks:  
 
- * TBD 
+ * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing 
  * TBD
  * TBD
 
@@ -88,7 +95,6 @@ Demo notebooks:
 
  * [Caleb](https://github.com/caleb-johnson): Circuit Knitting Toolbox: https://qiskit-extensions.github.io/circuit-knitting-toolbox/  
  * [John](https://github.com/jlapeyre): Ruff https://github.com/Qiskit/qiskit-terra/pull/10116
- * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning): 
     * `qiskit-terra 0.25`:
        * Feature, Deprecation, and Removal Proposal Deadline: Jul 5
