@@ -88,7 +88,7 @@ Demo notebooks:
 
  * [Caleb](https://github.com/caleb-johnson): Circuit Knitting Toolbox: https://qiskit-extensions.github.io/circuit-knitting-toolbox/  
  * [John](https://github.com/jlapeyre): Ruff https://github.com/Qiskit/qiskit-terra/pull/10116
- * TBD
+ * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing 
 
 ***
 
