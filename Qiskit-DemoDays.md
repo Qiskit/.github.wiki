@@ -92,6 +92,7 @@ Demo notebooks:
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning): 
     * `qiskit-terra 0.25`:
        * Feature, Deprecation, and Removal Proposal Deadline: Jul 5
+       * Target release date: Jul 27
        * Removing from the metapackage: [`qiskit-ibmq-provider`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-ibmq-provider) and [`qiskit-aer`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-aer)
        * Deprecation of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
 
