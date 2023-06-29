@@ -9,7 +9,7 @@ Currently includes:
  * [IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
  * [Aer](#qiskit-aer) `qiskit-aer`
 
-**0.44 (Jul 2023)**
+**0.44 (Oct 2023)**
    * Removing from the metapackage:
      * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
      * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
