@@ -90,7 +90,7 @@ Demo notebooks:
 ### Jun 29, 2023
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=36078f2b6bd8677df9951d905fff710b  
-Password: `Demoday20230629` 
+Password: `Demoday20230629`  
 Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-06-29  
 
  * [Caleb](https://github.com/caleb-johnson): Circuit Knitting Toolbox: https://qiskit-extensions.github.io/circuit-knitting-toolbox/  
