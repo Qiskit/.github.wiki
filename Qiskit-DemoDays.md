@@ -81,10 +81,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing 
  * [Jake](https://github.com/jakelishman):Add `Expr` support https://github.com/Qiskit/qiskit-terra/pulls?q=is%3Apr+author%3Ajakelishman+%22Add+Expr+support%22
  * [Matthew](https://github.com/mtreinish): Singleton gates https://github.com/Qiskit/qiskit-terra/pull/10314
-
+ * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://unitary.fund/posts/2023-unitaryHACK-wrap.html https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing 
 
 ***
 
