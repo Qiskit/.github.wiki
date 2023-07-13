@@ -84,6 +84,12 @@ Demo notebooks:
  * [Jake](https://github.com/jakelishman):Add `Expr` support https://github.com/Qiskit/qiskit-terra/pulls?q=is%3Apr+author%3Ajakelishman+%22Add+Expr+support%22
  * [Matthew](https://github.com/mtreinish): Singleton gates https://github.com/Qiskit/qiskit-terra/pull/10314
  * [Luciano](https://github.com/1ucian0): Quick overview of UnitaryHack https://unitary.fund/posts/2023-unitaryHACK-wrap.html https://docs.google.com/spreadsheets/d/1AEMr3hdF0ix-m9YpnssR6V93MxO9C6N-aOp7RiPOgoU/edit?usp=sharing 
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning): 
+    * `qiskit-terra 0.25`:
+       * Target release date: Jul 27
+       * Removing from the metapackage: [`qiskit-ibmq-provider`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-ibmq-provider) and [`qiskit-aer`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-aer)
+       * Deprecation of the following extras (including from `all`): `experiments`, `nature`, `machine-learning`, `finance`, and `optimization`.
+    * `qiskit_sphinx_theme 0.13` New theme! Check out how to migrate [here](https://github.com/Qiskit/qiskit_sphinx_theme#migrate-from-old-pytorch-theme-to-new-theme) 
 
 ***
 
