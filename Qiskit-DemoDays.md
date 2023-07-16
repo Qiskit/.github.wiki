@@ -77,9 +77,9 @@ Demo notebooks:
 
 ### Jul 13, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=9918448690cf332db47f494433738686    
+Password: `Demoday20230713`    
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-07-13   
 
  * [Jake](https://github.com/jakelishman):Add `Expr` support https://github.com/Qiskit/qiskit-terra/pulls?q=is%3Apr+author%3Ajakelishman+%22Add+Expr+support%22
  * [Matthew](https://github.com/mtreinish): Singleton gates https://github.com/Qiskit/qiskit-terra/pull/10314
