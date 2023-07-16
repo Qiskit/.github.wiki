@@ -87,6 +87,7 @@ Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning): 
     * `qiskit-terra 0.25`:
        * Target release date: Jul 27
+       * Target RC1 date: July 20
        * Removing from the metapackage: [`qiskit-ibmq-provider`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-ibmq-provider) and [`qiskit-aer`](https://github.com/Qiskit/feedback/wiki/Release-Planning#qiskit-aer)
        * Deprecation of the following extras (including from `all`): `experiments`, `nature`, `machine-learning`, `finance`, and `optimization`.
     * `qiskit_sphinx_theme 0.13` New theme! Check out how to migrate [here](https://github.com/Qiskit/qiskit_sphinx_theme#migrate-from-old-pytorch-theme-to-new-theme) 
