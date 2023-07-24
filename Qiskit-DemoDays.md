@@ -69,8 +69,8 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
- * TBD
+ * [Harshit](https://github.com/TheGupta2012): Timeline Debugger for the Qiskit Transpiler  
+ * [Luis](https://github.com/mentesniker), [Michael](https://github.com/mickahell) and [Mohammad](https://github.com/AnsahMohammad): PurpleCaffeine: tracking of quantum programs and experiments  
  * TBD
 
 ***
