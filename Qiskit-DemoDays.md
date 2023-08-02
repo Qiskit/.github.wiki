@@ -19,29 +19,86 @@ If you would like to participate, connect at the designated time to https://ibm.
 
 ### Nov 30, 2023
 
-***
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
 
 ### Nov 16, 2023
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
 
 ***
 
 ### Nov 2, 2023
 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
 ***
 
 ### Oct 19, 2023
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
 
 ***
 
 ### Oct 5, 2023
 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
 ***
 
 ### Sep 21, 2023
 
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
 ***
 
 ### Sep 7, 2023
+
+Recording:  
+Password:  
+Demo notebooks:  
+
+ * TBD 
+ * TBD
+ * TBD
+
+--->
 
 ***
 
@@ -58,7 +115,6 @@ Demo notebooks:
 ***
 
 ### Aug 10, 2023
---->
 
 ***
 
@@ -71,7 +127,6 @@ Demo notebooks:
 
  * [Harshit](https://github.com/TheGupta2012): Timeline Debugger for the Qiskit Transpiler  
  * [Luis](https://github.com/mentesniker), [Michael](https://github.com/mickahell) and [Mohammad](https://github.com/AnsahMohammad): PurpleCaffeine: tracking of quantum programs and experiments  
- * TBD
 
 ***
 
