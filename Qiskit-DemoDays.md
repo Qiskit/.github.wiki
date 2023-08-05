@@ -128,8 +128,8 @@ Demo notebooks:
 ### Jul 27, 2023
 QAMP special
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=6e77a1ca00c0706740558dfe31e80739  
+Password: `Demoday20230727`  
 Demo notebooks:  
 
  * [Harshit](https://github.com/TheGupta2012): Timeline Debugger for the Qiskit Transpiler  
