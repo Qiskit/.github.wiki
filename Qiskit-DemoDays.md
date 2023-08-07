@@ -119,7 +119,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
+ * [Ryan](https://github.com/ryanhill1): qBraid SDK https://github.com/qBraid/qBraid 
  * TBD
  * TBD
 
