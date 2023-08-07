@@ -120,7 +120,7 @@ Password:
 Demo notebooks:  
 
  * [Ryan](https://github.com/ryanhill1): qBraid SDK https://github.com/qBraid/qBraid 
- * TBD
+ * [Raynel](https://github.com/raynelfss): Qubit Reuse By Reset Plugin https://github.com/qiskit-community/qiskit-qubit-reuse
  * TBD
 
 ***
