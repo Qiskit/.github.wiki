@@ -6,17 +6,16 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 Currently includes: 
  * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	 
- * [IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
- * [Aer](#qiskit-aer) `qiskit-aer`
 
-**0.44 (Oct 2023)**
+
+**~0.44 (Jul 2023)~**
    * Removing from the metapackage:
      * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
      * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
    * Deprecation of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
    * https://github.com/Qiskit/qiskit-metapackage/ merged into https://github.com/Qiskit/qiskit-terra/ (which is renamed as https://github.com/Qiskit/qiskit/) (see https://github.com/Qiskit/RFCs/issues/41)
 
-**0.45 (Jul 2023)**
+**0.45 (Oct 2023)**
    * Removing of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
    * The metapackage will be removed as a concept. `qiskit-terra` will be the only `qiskit` dependency. 
    * metapackage released from https://github.com/Qiskit/qiskit-terra/
@@ -29,11 +28,12 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 Terra has a fixed 3-month Jan-April-July-Oct cycle.
 
-**[0.25](https://github.com/Qiskit/qiskit-terra/milestone/30) (Jul 2023)**
+**[0.45](https://github.com/Qiskit/qiskit-terra/milestone/31) (Oct 2023)**
+ * The previous version was 0.25. The jump is because it needs to be in sync with the metapackage.
  * Important Dates:
-   - Feature, Deprecation, and Removal Proposal Deadline: July 5, 2023
-   - Target RC1 date: July 20, 2023
-   - Target release date: July 27, 2023
+   - Feature, Deprecation, and Removal Proposal Deadline: October 5, 2023
+   - Target RC1 date: October 19, 2023
+   - Target release date: October 26, 2023
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
@@ -89,6 +89,10 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit-Extens
 ***
 
 # Community
+
+## [qiskit-algorithms](https://github.com/Qiskit-community/qiskit-algorithms)
+Key contact: [@ElePT](https://github.com/ElePT)  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit-community/qiskit-algorithms.svg)](https://github.com/Qiskit-community/qiskit-algorithms/releases)
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@t-imamichi](https://github.com/t-imamichi)  
