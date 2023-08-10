@@ -85,6 +85,7 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
+--->
 
 ***
 
@@ -98,19 +99,10 @@ Demo notebooks:
  * TBD
  * TBD
 
---->
 
 ***
 
-### Aug 24, 2023
-
-Recording:  
-Password:  
-Demo notebooks:  
-
- * TBD 
- * TBD
- * TBD
+Aug 24, 2023 - **Break**
 
 ***
 
@@ -120,7 +112,7 @@ Password:
 Demo notebooks:  
 
  * [Ryan](https://github.com/ryanhill1): qBraid SDK https://github.com/qBraid/qBraid 
- * [Raynel](https://github.com/raynelfss): Qubit Reuse By Reset Plugin https://github.com/qiskit-community/qiskit-qubit-reuse
+ * [Raynel](https://github.com/raynelfss) and [danielleodigie](https://github.com/danielleodigie): Qubit Reuse By Reset Plugin https://github.com/qiskit-community/qiskit-qubit-reuse
  * [Matthew](https://github.com/mtreinish): What's new in 0.44 https://qisk.it/3rKFb23
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
    * `qiskit 0.44` (with `qiskit-terra 0.25`) released on Jul 28
