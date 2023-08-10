@@ -124,8 +124,9 @@ Demo notebooks:
  * [Matthew](https://github.com/mtreinish): What's new in 0.44 https://qisk.it/3rKFb23
  * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
    * `qiskit 0.44` (with `qiskit-terra 0.25`) released on Jul 28
-   * Next `qiskit-terra` version will be `qiskit-terra 0.45` to sync with metapackage
-   * `qiskit 0.44.1` (with `qiskit-terra 0.25.1`) to be release next week
+      * Next `qiskit-terra` version will be `qiskit-terra 0.45` to sync with metapackage
+      * `qiskit 0.44.1` (with `qiskit-terra 0.25.1`) to be release next week
+   * `qiskit-algorithms 0.1` released on Jul 28
 
 ***
 
