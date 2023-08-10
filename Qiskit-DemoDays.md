@@ -121,7 +121,11 @@ Demo notebooks:
 
  * [Ryan](https://github.com/ryanhill1): qBraid SDK https://github.com/qBraid/qBraid 
  * [Raynel](https://github.com/raynelfss): Qubit Reuse By Reset Plugin https://github.com/qiskit-community/qiskit-qubit-reuse
- * TBD
+ * [Matthew](https://github.com/mtreinish): What's new in 0.44 https://qisk.it/3rKFb23
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * `qiskit 0.44` (with `qiskit-terra 0.25`) released on Jul 28
+   * Next `qiskit-terra` version will be `qiskit-terra 0.45` to sync with metapackage
+   * `qiskit 0.44.1` (with `qiskit-terra 0.25.1`) to be release next week
 
 ***
 
