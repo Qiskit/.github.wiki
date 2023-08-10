@@ -41,7 +41,7 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 It is now recommended to import from the package `qiskit_aer` rather than `qiskit.providers.aer`, though those imports will continue to work for several more Terra versions, and will begin warning shortly.  This is one of the last pieces of work towards completely disentangling the old namespace packaging. https://github.com/Qiskit/qiskit-aer/pull/1526 See https://github.com/qiskit-community/feedback/wiki/Release-Planning#qiskit-metapackage for more information.
 
-**0.13 (approx. date: end-May 2023)**
+**0.13 (approx. date: end-Aug 2023)**
  * Milestone: https://github.com/Qiskit/qiskit-aer/milestone/24
 
 ## [qiskit-ibm-provider](https://github.com/Qiskit/qiskit-ibm-provider) 
