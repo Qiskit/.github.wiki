@@ -107,9 +107,10 @@ Aug 24, 2023 - **Break**
 ***
 
 ### Aug 10, 2023
-Recording:  
-Password:  
-Demo notebooks:  
+
+Recording link: https://ibm.webex.com/ibm/ldr.php?RCID=0e4b758a60a70c886bc20a71f5088ad4  
+Password: `Demoday20230810`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-08-10  
 
  * [Ryan](https://github.com/ryanhill1): qBraid SDK https://github.com/qBraid/qBraid 
  * [Raynel](https://github.com/raynelfss) and [danielleodigie](https://github.com/danielleodigie): Qubit Reuse By Reset Plugin https://github.com/qiskit-community/qiskit-qubit-reuse
