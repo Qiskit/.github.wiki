@@ -73,6 +73,7 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
+--->
 
 ***
 
@@ -85,7 +86,6 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
---->
 
 ***
 
@@ -96,7 +96,7 @@ Password:
 Demo notebooks:  
 
  * [Elena](https://github.com/ElePT): Introducing `qiskit-algorithms` https://github.com/Qiskit-community/qiskit-algorithms
- * TBD
+ * [Jay](https://github.com/Jayshah25): Quantum Glasses https://github.com/Jayshah25/Quantum-Glasses
  * TBD
 
 
