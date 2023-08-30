@@ -95,7 +95,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
+ * [Elena](https://github.com/ElePT): Introducing `qiskit-algorithms` https://github.com/Qiskit-community/qiskit-algorithms
  * TBD
  * TBD
 
