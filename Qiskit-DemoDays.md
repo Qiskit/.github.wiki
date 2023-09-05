@@ -15,8 +15,6 @@ If you would like to participate, connect at the designated time to https://ibm.
 
 <!---
 
- * [Ali](https://github.com/ajavadia): SU2 and SU4 synthesis
-
 ### Nov 30, 2023
 
 Recording:  
@@ -102,6 +100,11 @@ Demo notebooks:
    * `qiskit 0.45`
       * Will only include `qiskit-terra 0.45` (notice the jump in the version number to equialize them)
       * From now on (to revisit at the end of 2024) qiskit have a release candidate two week before the stable release
+      * New release day for 0.45: Nov 2
+   * `qiskit-sphinx-theme `1.16` was released Sep 1 https://github.com/Qiskit/qiskit_sphinx_theme/releases/tag/1.16.0
+   * `qiskit-ibm-runtime 0.12` was released Aug 30 https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.12.0
+   * `qiskit-ibm-provider 0.7` was released Aug 29 https://github.com/Qiskit/qiskit-ibm-provider/releases/tag/0.7.0
+   * `qiskit-algorithms 0.2` was released Aug 24 https://github.com/qiskit-community/qiskit-algorithms/releases/tag/0.2.0
 
 ***
 
