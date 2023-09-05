@@ -27,26 +27,17 @@ It is now recommended to import from the package `qiskit_aer` rather than `qiski
 Key contact(s): [@kt474](https://github.com/kt474)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-provider.svg)](https://github.com/Qiskit/qiskit-ibm-provider/releases)
 
-**0.7 (approx. date: TBD)**  
- * Milestone: TBD
-
 ## [qiskit-ibm-experiment](https://github.com/Qiskit/qiskit-ibm-experiment) 
 Key contact: [@gadial](https://github.com/gadial)   
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-experiment.svg)](https://github.com/Qiskit/qiskit-ibm-experiment/releases)
-
-**0.2 (approx. date: TBD)**
 
 ## [qiskit-ibm-runtime](https://github.com/Qiskit/qiskit-ibm-runtime) 
 Key contact(s): [@kt474](https://github.com/kt474)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibm-runtime.svg)](https://github.com/Qiskit/qiskit-ibm-runtime/releases)
 
-**0.12 (approx. date: TBD)**
-
 ## [qiskit_sphinx_theme](https://github.com/Qiskit/qiskit_sphinx_theme/)
 **Key contact:** [@Eric-Arellano](https://github.com/Eric-Arellano)  
 **Current release:** [![Release](https://img.shields.io/github/release/Qiskit/qiskit_sphinx_theme.svg)](https://github.com/Qiskit/qiskit_sphinx_theme/releases)
-
-**1.13 (approx. date: TBD)**
 
 ***
 
