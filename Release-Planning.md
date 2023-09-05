@@ -1,40 +1,21 @@
 This is a living document detailing upcoming releases in the Qiskit ecosystem. Dates and content are subject to change.
 
-## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
+## [qiskit](https://github.com/Qiskit/qiskit)
 Key contact: [@mtreinish](https://github.com/mtreinish)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html) 
-
-Currently includes: 
- * [Qiskit Terra](#qiskit-terra) `qiskit-terra`	 
-
-
-**~0.44 (Jul 2023)~**
-   * Removing from the metapackage:
-     * [Qiskit IBM Quantum Provider](#qiskit-ibmq-provider) `qiskit-ibmq-provider`
-     * [Qiskit Aer](#qiskit-aer) `qiskit-aer`
-   * Deprecation of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
-   * https://github.com/Qiskit/qiskit-metapackage/ merged into https://github.com/Qiskit/qiskit-terra/ (which is renamed as https://github.com/Qiskit/qiskit/) (see https://github.com/Qiskit/RFCs/issues/41)
+Legacy name: `qiskit-terra` (still releases the package `qiskit-terra`
 
 **0.45 (Oct 2023)**
-   * Removing of the following extras (including from `all`): `nature`, `machine-learning`, `finance`, and `optimization`.
-   * The metapackage will be removed as a concept. `qiskit-terra` will be the only `qiskit` dependency. 
-   * metapackage released from https://github.com/Qiskit/qiskit-terra/
 
+Qiskit has a fixed 3-month Jan-April-July-Oct cycle.
 
-
-## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
-Key contact: [@1ucian0](https://github.com/1ucian0)  
-Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-terra.svg)](https://github.com/Qiskit/qiskit-terra/releases)
-
-Terra has a fixed 3-month Jan-April-July-Oct cycle.
-
-**[0.45](https://github.com/Qiskit/qiskit-terra/milestone/31) (Oct 2023)**
+**[0.45](https://github.com/Qiskit/qiskit/milestone/31) (Oct 2023)**
  * The previous version was 0.25. The jump is because it needs to be in sync with the metapackage.
  * Important Dates:
    - Feature, Deprecation, and Removal Proposal Deadline: October 5, 2023
    - Target RC1 date: October 19, 2023
-   - Target release date: October 26, 2023
-
+   - Target release date: November 2, 2023
+ 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-aer.svg)](https://github.com/Qiskit/qiskit-aer/releases)  
@@ -134,13 +115,13 @@ Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit
 
 # Deprecated
 
-These repositories are archived (or planned to) and no longer maintained.
+These repositories are archived and no longer maintained.
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit-ibmq-provider.svg)](https://github.com/Qiskit/qiskit-ibmq-provider/releases)
 
-Repository will be archived on July 2023.  
+Repository was archived on July 2023.  
 
 Replaced by `qiskit-ibm-provider`, `qiskit-ibm-experiment`, and `qiskit-ibm-runtime` . Checkout [the migration guides](https://ibm.biz/provider_migration_guide).
 
