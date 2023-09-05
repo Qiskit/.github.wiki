@@ -95,10 +95,13 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Elena](https://github.com/ElePT): Introducing `qiskit-algorithms` https://github.com/Qiskit-community/qiskit-algorithms
  * [Jay](https://github.com/Jayshah25): Quantum Glasses https://github.com/Jayshah25/Quantum-Glasses
- * TBD
-
+ * [Luciano](https://github.com/1ucian0): What's going on with `qiskit.__version__`, `qiskit.__version__`, and `%qiskit_version_table` 
+ * [Elena](https://github.com/ElePT): Introducing `qiskit-algorithms` https://github.com/Qiskit-community/qiskit-algorithms
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * `qiskit 0.45`
+      * Will only include `qiskit-terra 0.45` (notice the jump in the version number to equialize them)
+      * From now on (to revisit at the end of 2024) qiskit have a release candidate two week before the stable release
 
 ***
 
