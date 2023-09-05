@@ -5,8 +5,6 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 Current release: [![Release](https://img.shields.io/github/release/Qiskit/qiskit.svg)](https://qiskit.org/documentation/release_notes.html) 
 Legacy name: `qiskit-terra` (still releases the package `qiskit-terra`
 
-**0.45 (Oct 2023)**
-
 Qiskit has a fixed 3-month Jan-April-July-Oct cycle.
 
 **[0.45](https://github.com/Qiskit/qiskit/milestone/31) (Oct 2023)**
