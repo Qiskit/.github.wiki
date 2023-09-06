@@ -82,7 +82,7 @@ Password:
 Demo notebooks:  
 
  * [Diego](https://github.com/diemilio): Schmidt Decomposition https://github.com/Qiskit/qiskit/pull/10104 
- * [Michaël](https://github.com/mickahell), [AnsahMohammad](https://github.com/AnsahMohammad), [Luis](https://github.com/mentesniker), and [Iskandar](https://github.com/icekhan13): PurpleCaffeine https://icekhan13.github.io/purplecaffeine/
+ * TBD
  * TBD
 
 ***
