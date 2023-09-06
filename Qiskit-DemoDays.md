@@ -59,6 +59,7 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
+--->
 
 ***
 
@@ -71,7 +72,6 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
---->
 
 ***
 
@@ -81,7 +81,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
+ * [Diego](https://github.com/diemilio): Schmidt Decomposition https://github.com/Qiskit/qiskit/pull/10104 
  * TBD
  * TBD
 
