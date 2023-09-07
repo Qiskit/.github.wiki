@@ -105,6 +105,7 @@ Demo notebooks:
    * `qiskit-ibm-runtime 0.12` was released Aug 30 https://github.com/Qiskit/qiskit-ibm-runtime/releases/tag/0.12.0
    * `qiskit-ibm-provider 0.7` was released Aug 29 https://github.com/Qiskit/qiskit-ibm-provider/releases/tag/0.7.0
    * `qiskit-algorithms 0.2` was released Aug 24 https://github.com/qiskit-community/qiskit-algorithms/releases/tag/0.2.0
+   * `circuit-knitting-toolbox 0.3` was released Aug 19 https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.3.0
 
 ***
 
