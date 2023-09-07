@@ -69,7 +69,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
+ * [Jim](https://github.com/garrison): Circuit Knitting Toolbox 0.3 new features https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.3.0
  * TBD
  * TBD
 
