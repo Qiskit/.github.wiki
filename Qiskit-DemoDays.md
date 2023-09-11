@@ -89,9 +89,9 @@ Demo notebooks:
 
 ### Sep 7, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=225408417960ee46602c2b444fdcbd10  
+Password: `Demoday20230907`   
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-09-07  
 
  * [Jay](https://github.com/Jayshah25): Quantum Glasses https://github.com/Jayshah25/Quantum-Glasses
  * [Luciano](https://github.com/1ucian0): What's going on with `qiskit.__version__`, `qiskit.__version__`, and `%qiskit_version_table` 
