@@ -47,6 +47,7 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
+--->
 
 ***
 
@@ -56,10 +57,9 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
+ * [Shelly](https://github.com/ShellyGarion)
  * TBD
  * TBD
---->
 
 ***
 
@@ -82,7 +82,7 @@ Password:
 Demo notebooks:  
 
  * [Diego](https://github.com/diemilio): Schmidt Decomposition https://github.com/Qiskit/qiskit/pull/10104 
- * TBD
+ * [Edwin](https://github.com/enavarro51): ControlFlowOps to circuit text drawer https://github.com/Qiskit/qiskit/pull/10414
  * TBD
 
 ***
