@@ -44,7 +44,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * TBD 
+ * [Shelly](https://github.com/ShellyGarion) 
  * TBD
  * TBD
 --->
@@ -57,7 +57,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Shelly](https://github.com/ShellyGarion)
+ * TBD
  * TBD
  * TBD
 
