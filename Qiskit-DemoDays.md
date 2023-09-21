@@ -88,6 +88,9 @@ Demo notebooks:
       * Will only include `qiskit-terra 0.45` (notice the jump in the version number to equialize them)
       * Qiskit will have a release candidate two week before the stable release (next one `qiskit 0.45rc1`: Oct 19)
       * New release day for stable `qiskit 0.45`: Nov 2
+      * Feature, Deprecation, and Removal Proposal Deadline: Oct 5
+   * `circuit-knitting-toolbox 0.4` was released Sep 13 ([changelog](https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.4.0))
+
 ***
 
 ### Sep 7, 2023
