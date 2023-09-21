@@ -50,6 +50,9 @@ Coming milestone: https://github.com/Qiskit/qiskit-experiments/milestone/6
 Key contact: [@DanPuzzuoli](https://github.com/DanPuzzuoli)  
 Current release: [![Release](https://img.shields.io/github/release/Qiskit-Extensions/qiskit-dynamics.svg)](https://github.com/Qiskit-Extensions/qiskit-dynamics/releases)  
 
+## [circuit-knitting-toolbox](https://github.com/Qiskit-Extensions/circuit-knitting-toolbox) 
+Key contact: [@garrison](https://github.com/garrison)  
+Current release: [![Release](https://img.shields.io/github/release/Qiskit-Extensions/circuit-knitting-toolbox.svg?include_prereleases)](https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases)  
 ***
 
 # Community
