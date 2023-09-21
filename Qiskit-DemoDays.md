@@ -83,8 +83,11 @@ Demo notebooks:
 
  * [Diego](https://github.com/diemilio): Schmidt Decomposition https://github.com/Qiskit/qiskit/pull/10104 
  * [Edwin](https://github.com/enavarro51): ControlFlowOps to circuit text drawer https://github.com/Qiskit/qiskit/pull/10414
- * TBD
-
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * `qiskit 0.45`
+      * Will only include `qiskit-terra 0.45` (notice the jump in the version number to equialize them)
+      * Qiskit will have a release candidate two week before the stable release (next one `qiskit 0.45rc1`: Oct 19)
+      * New release day for stable `qiskit 0.45`: Nov 2
 ***
 
 ### Sep 7, 2023
