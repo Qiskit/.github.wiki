@@ -35,6 +35,7 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
+--->
 
 ***
 
@@ -47,19 +48,10 @@ Demo notebooks:
  * [Shelly](https://github.com/ShellyGarion) 
  * TBD
  * TBD
---->
 
 ***
 
-### Oct 19, 2023
-
-Recording:  
-Password:  
-Demo notebooks:  
-
- * TBD
- * TBD
- * TBD
+Oct 19, 2023 - **Break**  
 
 ***
 
@@ -77,8 +69,8 @@ Demo notebooks:
 
 ### Sep 21, 2023
 
-Recording:  
-Password:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=f0ed885e1f76cdaa7377e522c3167457  
+Password: `Demoday20230921`  
 Demo notebooks:  
 
  * [Diego](https://github.com/diemilio): Schmidt Decomposition https://github.com/Qiskit/qiskit/pull/10104 
