@@ -46,7 +46,7 @@ Password:
 Demo notebooks:  
 
  * [Shelly](https://github.com/ShellyGarion) 
- * TBD
+ * [Zhaoyilunnn](https://github.com/Zhaoyilunnn): qdao - full state quantum circuit simulation beyond memory limit https://github.com/Zhaoyilunnn/qdao
  * TBD
 
 ***
