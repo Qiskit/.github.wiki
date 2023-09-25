@@ -63,7 +63,7 @@ Demo notebooks:
 
  * [Jim](https://github.com/garrison): Circuit Knitting Toolbox 0.3 new features https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.3.0
  * [Kevin](https://github.com/kevinhartman): Memory improvement stuff
- * TBD
+ * [Alexander](https://github.com/alexanderivrii): coupling-map aware high level synthesis https://github.com/Qiskit/qiskit/pull/10477 
 
 ***
 
@@ -71,7 +71,7 @@ Demo notebooks:
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=f0ed885e1f76cdaa7377e522c3167457  
 Password: `Demoday20230921`  
-Demo notebooks:  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-09-21    
 
  * [Diego](https://github.com/diemilio): Schmidt Decomposition https://github.com/Qiskit/qiskit/pull/10104 
  * [Edwin](https://github.com/enavarro51): ControlFlowOps to circuit text drawer https://github.com/Qiskit/qiskit/pull/10414
