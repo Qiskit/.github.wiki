@@ -24,6 +24,7 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
+--->
 
 
 ### Nov 16, 2023
@@ -35,7 +36,6 @@ Demo notebooks:
  * TBD 
  * TBD
  * TBD
---->
 
 ***
 
@@ -47,7 +47,7 @@ Demo notebooks:
 
  * [Shelly](https://github.com/ShellyGarion) 
  * [Zhaoyilunnn](https://github.com/Zhaoyilunnn): qdao - full state quantum circuit simulation beyond memory limit https://github.com/Zhaoyilunnn/qdao
- * TBD
+ * [Matthew](https://github.com/mtreinish): What's new in 0.45
 
 ***
 
