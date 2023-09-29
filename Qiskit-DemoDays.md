@@ -51,11 +51,7 @@ Demo notebooks:
 
 ***
 
-Oct 19, 2023 - **Break**  
-
-***
-
-### Oct 5, 2023
+### Oct 19, 2023
 
 Recording:  
 Password:  
@@ -64,6 +60,10 @@ Demo notebooks:
  * [Jim](https://github.com/garrison): Circuit Knitting Toolbox 0.3 new features https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.3.0
  * [Kevin](https://github.com/kevinhartman): Memory improvement stuff
  * [Alexander](https://github.com/alexanderivrii): coupling-map aware high level synthesis https://github.com/Qiskit/qiskit/pull/10477 
+
+***
+
+Oct 5, 2023 - **Break**  
 
 ***
 
