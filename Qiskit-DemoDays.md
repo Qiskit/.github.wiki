@@ -45,7 +45,7 @@ Recording:
 Password:  
 Demo notebooks:  
 
- * [Shelly](https://github.com/ShellyGarion) 
+ * [Shelly](https://github.com/ShellyGarion): Synthesis for linear connectivity https://github.com/Qiskit/qiskit/issues/9036
  * [Zhaoyilunnn](https://github.com/Zhaoyilunnn): qdao - full state quantum circuit simulation beyond memory limit https://github.com/Zhaoyilunnn/qdao
  * [Matthew](https://github.com/mtreinish): What's new in 0.45
 
