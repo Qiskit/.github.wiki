@@ -58,7 +58,7 @@ Password:
 Demo notebooks:  
 
  * [Jim](https://github.com/garrison): Circuit Knitting Toolbox 0.3 new features https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.3.0
- * [Kevin](https://github.com/kevinhartman): Memory improvements via singleton gates and argument interning
+ * [Kevin](https://github.com/kevinhartman): Memory improvements via instruction argument interning
  * [Alexander](https://github.com/alexanderivrii): coupling-map aware high level synthesis https://github.com/Qiskit/qiskit/pull/10477 
 
 ***
