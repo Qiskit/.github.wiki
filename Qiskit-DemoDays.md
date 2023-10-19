@@ -60,6 +60,9 @@ Demo notebooks:
  * [Jim](https://github.com/garrison): Circuit Knitting Toolbox 0.3 new features https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.3.0
  * [Kevin](https://github.com/kevinhartman): Memory improvements via instruction argument interning
  * [Alexander](https://github.com/alexanderivrii): coupling-map aware high level synthesis https://github.com/Qiskit/qiskit/pull/10477 
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * `qiskit 0.45.0rc1` to be released today.
+   * `qiskit-ibm-provider 0.8`, `qiskit-ibm-runtime 0.13`, and `qiskit-aer 0.13` to be release soon (maybe this week)
 
 ***
 
