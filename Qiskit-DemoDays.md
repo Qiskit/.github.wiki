@@ -49,9 +49,9 @@ Demo notebooks:
 
 ### Oct 19, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=2dbc52a6198465e3804e065552dde2df  
+Password: `Demoday20231019`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-10-19    
 
  * [Jim](https://github.com/garrison): Circuit Knitting Toolbox 0.3 new features https://github.com/Qiskit-Extensions/circuit-knitting-toolbox/releases/tag/0.3.0
  * [Kevin](https://github.com/kevinhartman): Memory improvements via instruction argument interning
