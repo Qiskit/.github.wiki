@@ -13,6 +13,8 @@ If you would like to participate, connect at the designated time to https://ibm.
 
 **Do you have something to demo?** A Qiskit Ecosystem project? A PR with a nice fix, feature or performance improvement? An interesting use-case? Contact [Luciano](https://github.com/1ucian0/) [via slack](https://qiskit.slack.com/archives/D7TKZB9PZ) or [email](bel-at-zurich-dot-ibm-com) and get a slot in the agenda.
 
+***
+
 ### Nov 30, 2023
 
 Recording:  
@@ -22,6 +24,8 @@ Demo notebooks:
  * Rowen Wu: Q-CTRL 
  * TBD
  * TBD
+
+***
 
 ### Nov 16, 2023
 
