@@ -48,6 +48,10 @@ Demo notebooks:
  * [Shelly](https://github.com/ShellyGarion): Synthesis for linear connectivity https://github.com/Qiskit/qiskit/issues/9036
  * [Zhaoyilunnn](https://github.com/Zhaoyilunnn): qdao - full state quantum circuit simulation beyond memory limit https://github.com/Zhaoyilunnn/qdao
  * [Matthew](https://github.com/mtreinish): What's new in 0.45
+ * [Release News](https://github.com/qiskit-community/feedback/wiki/Release-Planning):
+   * `qiskit 0.45.0` to be released today! (hopefully)
+   * `qiskit-aer 0.13` released on Oct 26th
+   * `qiskit-ibm-runtime 0.13`  released on Oct 18th
 
 ***
 
