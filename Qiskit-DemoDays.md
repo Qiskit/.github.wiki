@@ -27,15 +27,7 @@ Demo notebooks:
 
 ***
 
-### Nov 16, 2023
-
-Recording:  
-Password:  
-Demo notebooks:  
-
- * TBD
- * TBD
- * TBD
+Nov 16, 2023 - **Break**  
 
 ***
 
