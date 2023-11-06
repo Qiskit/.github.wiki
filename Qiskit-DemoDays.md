@@ -33,9 +33,9 @@ Nov 16, 2023 - **Break**
 
 ### Nov 2, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=eaa5732ee5ba5ecee47ba7702fe506c7  
+Password: `Demoday20231102`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-11-02  
 
  * [Shelly](https://github.com/ShellyGarion): Synthesis for linear connectivity https://github.com/Qiskit/qiskit/issues/9036
  * [Zhaoyilunnn](https://github.com/Zhaoyilunnn): qdao - full state quantum circuit simulation beyond memory limit https://github.com/Zhaoyilunnn/qdao
