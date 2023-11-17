@@ -22,7 +22,7 @@ Password:
 Demo notebooks:  
 
  * Rowen Wu: Q-CTRL 
- * TBD
+ * Gregoire and Anton: pyRiemannin-qiskit
  * TBD
 
 ***
