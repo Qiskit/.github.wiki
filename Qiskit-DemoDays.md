@@ -22,8 +22,8 @@ Password:
 Demo notebooks:  
 
  * Rowen Wu: Q-CTRL 
- * Gregoire and Anton: pyRiemannin-qiskit
- * TBD
+ * [Gregoire](https://github.com/gcattan) and Anton: pyRiemannin-qiskit https://github.com/pyRiemann/pyRiemann-qiskit/
+ * [Luciano](https://github.com/1ucian0): RFC Qiskit release cycle and versioning https://github.com/Qiskit/RFCs/pull/34
 
 ***
 
