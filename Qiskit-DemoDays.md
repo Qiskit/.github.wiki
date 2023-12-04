@@ -17,13 +17,12 @@ If you would like to participate, connect at the designated time to https://ibm.
 
 ### Nov 30, 2023
 
-Recording:  
-Password:  
-Demo notebooks:  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=435ec5a4f6e4f683d138f51446110e5e  
+Password: `Demoday20231130`  
+Demo notebooks: https://github.com/Qiskit/feedback/tree/main/demo-day-notebooks/2023-11-30    
 
- * Rowen Wu: Q-CTRL 
+ * [Rowen Wu](https://github.com/rowenwu): Q-CTRL 
  * [Gregoire](https://github.com/gcattan) and Anton: pyRiemannin-qiskit https://github.com/pyRiemann/pyRiemann-qiskit/
- * [Luciano](https://github.com/1ucian0): RFC Qiskit release cycle and versioning https://github.com/Qiskit/RFCs/pull/34
 
 ***
 
