@@ -21,6 +21,17 @@ If you would like to participate, connect at the designated date to https://ibm.
 
 ***
 
+### Feb 8, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * [Laurent](): Alice and Bob integration with Qiskit 
+ * [Elena](https://github.com/ElePT): BasicAer refactor
+
+***
+
 ### Nov 30, 2023
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=435ec5a4f6e4f683d138f51446110e5e  
