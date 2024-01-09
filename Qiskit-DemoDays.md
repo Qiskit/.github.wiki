@@ -32,6 +32,10 @@ Demo notebooks:
 
 ***
 
+Dec, 2023 to Jan 2024 - **Break**  
+
+***
+
 ### Nov 30, 2023
 
 Recording: https://ibm.webex.com/ibm/ldr.php?RCID=435ec5a4f6e4f683d138f51446110e5e  
