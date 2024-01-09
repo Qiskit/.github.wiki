@@ -1,15 +1,21 @@
-The **Qiskit DemoDay** is a recorded, biweekly, open, and public meeting with fellow Qiskit ecosystem developers.
+The **Qiskit DemoDay** is a recorded, monthly, open, and public meeting with fellow Qiskit developers.
 
-The goal is to be a meeting point for Qiskit developers, where we share coming features/bugfixes/improvements, get feedback about them, and sync about coming and past releases.
+The general agenda consist of ~3 demos. Each demo (including QA) should be around 15 mins and could be about:
 
-The general agenda consist of two parts:
+  - work-in-progress or recently-merged PRs wit features/bugfixes/improvements
+  - demos on Qiskit-related software, including general views or specific features/improvements.
+  - providers or services with some Qiskit integration.
+  - general discussion on specific topics or news that could affect the general Qiskit developer community.
 
- * ~3 Demos: Developers can demo their work-in-progress or recently-merged PRs. There is Q&A/feedback after each demo. Including Q&A the amount of time allocated for each demo is 15 mins.
- * Release news (15 mins or less): We share recent or coming releases. Bring your news!
+Consider these meetings are:
+ - **recorded**: the meeting will be recorded and published in here.
+ - **monthly**: the meeting happens every second Thursday of the month.
+ - **open**: all the developers in all the Qiskit ecosystem are invited to present, including non-IBMers.
+ - **public**: All the information presented and discussed should be publicly publishable.  
 
 The link with the recording is usually posted in the next days after. The password for each video is `DemodayYYYYMMDD`, where YYYY, MM, and DD is respectively the year, month, and day of the DemoDay. The links expire after a year.
 
-If you would like to participate, connect at the designated time to https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) at 3pm UTC. You can also [subscribe your calendar to this and all the Qiskit events](https://qiskit.org/events/#follow-our-event-calendar).
+If you would like to participate, connect at the designated date to https://ibm.biz/qiskitdemoday (password: `QiskitDemoDay!`) at 3pm UTC. You can also [subscribe your calendar to this and all the Qiskit events](https://qiskit.org/events/#follow-our-event-calendar).
 
 **Do you have something to demo?** A Qiskit Ecosystem project? A PR with a nice fix, feature or performance improvement? An interesting use-case? Contact [Luciano](https://github.com/1ucian0/) [via slack](https://qiskit.slack.com/archives/D7TKZB9PZ) or [email](bel-at-zurich-dot-ibm-com) and get a slot in the agenda.
 
