@@ -27,7 +27,7 @@ Recording:
 Password: ``  
 Demo notebooks:     
 
- * [Laurent](): Alice and Bob integration with Qiskit 
+ * [Laurent](https://github.com/lprost): Alice and Bob integration with Qiskit: https://github.com/Alice-Bob-SW/qiskit-alice-bob-provider
  * [Elena](https://github.com/ElePT): BasicAer refactor
 
 ***
