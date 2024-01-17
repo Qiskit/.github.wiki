@@ -19,6 +19,107 @@ If you would like to participate, connect at the designated date to https://ibm.
 
 **Do you have something to demo?** A Qiskit Ecosystem project? A PR with a nice fix, feature or performance improvement? An interesting use-case? Contact [Luciano](https://github.com/1ucian0/) [via slack](https://qiskit.slack.com/archives/D7TKZB9PZ) or [email](bel-at-zurich-dot-ibm-com) and get a slot in the agenda.
 
+<!--
+***
+
+### Dec 12, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Nov 14, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Oct 10, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Sep 12, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Aug 8, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Jul 11, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Jun 13, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### May 9, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Apr 11, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+
+***
+
+### Mar 14, 2024
+
+Recording:   
+Password: ``  
+Demo notebooks:     
+
+ * TBD
+-->
 ***
 
 ### Feb 8, 2024
