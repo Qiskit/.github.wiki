@@ -111,6 +111,7 @@ Demo notebooks:
  * TBD
 
 ***
+-->
 
 ### Mar 14, 2024
 
@@ -121,8 +122,6 @@ Demo notebooks:
  * [doichanj](https://github.com/doichanj): Aer updates - https://github.com/Qiskit/qiskit-aer/
  * TBD
 
--->
-
 ***
 
 ### Feb 8, 2024
@@ -132,7 +131,8 @@ Password: ``
 Demo notebooks:     
 
  * [Laurent](https://github.com/lprost): Alice and Bob integration with Qiskit - https://github.com/Alice-Bob-SW/qiskit-alice-bob-provider
- * [Elena](https://github.com/ElePT) - BasicAer refactor - https://github.com/Qiskit/qiskit/pull/11422/
+ * [Elena](https://github.com/ElePT): BasicAer refactor - https://github.com/Qiskit/qiskit/pull/11422/
+ * [Luciano](https://github.com/1ucian0): The Qiskit post-0 release cycle
 
 ***
 
