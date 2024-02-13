@@ -26,7 +26,6 @@ If you would like to participate, connect at the designated date to https://ibm.
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -36,7 +35,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -46,7 +44,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -56,7 +53,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -66,7 +62,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -76,7 +71,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -86,7 +80,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -96,7 +89,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -106,7 +98,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * TBD
 
@@ -117,7 +108,6 @@ Demo notebooks:
 
 Recording:   
 Password: ``  
-Demo notebooks:     
 
  * [doichanj](https://github.com/doichanj): Aer updates - https://github.com/Qiskit/qiskit-aer/
  * TBD
@@ -126,13 +116,12 @@ Demo notebooks:
 
 ### Feb 8, 2024
 
-Recording:   
-Password: ``  
-Demo notebooks:     
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=039d6ec3eae951894476922448f31b4d
+Password: `Demoday20240208`  
 
  * [Laurent](https://github.com/lprost): Alice and Bob integration with Qiskit - https://github.com/Alice-Bob-SW/qiskit-alice-bob-provider
  * [Elena](https://github.com/ElePT): BasicAer refactor - https://github.com/Qiskit/qiskit/pull/11422/
- * [Luciano](https://github.com/1ucian0): The Qiskit post-0 release cycle
+ * [Luciano](https://github.com/1ucian0): The Qiskit post-0 release cycle https://github.com/Qiskit/RFCs/pull/34
 
 ***
 
