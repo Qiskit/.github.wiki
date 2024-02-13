@@ -116,7 +116,7 @@ Password: ``
 
 ### Feb 8, 2024
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=039d6ec3eae951894476922448f31b4d
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=039d6ec3eae951894476922448f31b4d  
 Password: `Demoday20240208`  
 
  * [Laurent](https://github.com/lprost): Alice and Bob integration with Qiskit - https://github.com/Alice-Bob-SW/qiskit-alice-bob-provider
