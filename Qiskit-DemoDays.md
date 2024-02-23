@@ -91,6 +91,7 @@ Recording:
 Password: ``  
 
  * TBD
+-->
 
 ***
 
@@ -102,7 +103,6 @@ Password: ``
  * TBD
 
 ***
--->
 
 ### Mar 14, 2024
 
@@ -110,7 +110,8 @@ Recording:
 Password: ``  
 
  * [doichanj](https://github.com/doichanj): Aer updates - https://github.com/Qiskit/qiskit-aer/
- * TBD
+ * [Andrew](https://github.com/atlytle): Expectation value measurements in Qiskit using optimal dense grouping - https://github.com/atlytle/dense-ev
+ * TBD 
 
 ***
 
