@@ -111,7 +111,7 @@ Password: ``
 
  * [doichanj](https://github.com/doichanj): Aer updates - https://github.com/Qiskit/qiskit-aer/
  * [Andrew](https://github.com/atlytle): Expectation value measurements in Qiskit using optimal dense grouping - https://github.com/atlytle/dense-ev
- * [Kevin Sung](https://github.com/kevinsung): Writing a custom transpiler plugin
+ * [Kevin](https://github.com/kevinsung): Writing a custom transpiler plugin
 
 ***
 
