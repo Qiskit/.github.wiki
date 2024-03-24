@@ -106,8 +106,8 @@ Password: ``
 
 ### Mar 14, 2024
 
-Recording:   
-Password: ``  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=5df38c32b386b82aef02aa169aa14901  
+Password: `Demoday20240314`  
 
  * [doichanj](https://github.com/doichanj): Aer updates - https://github.com/Qiskit/qiskit-aer/
  * [Andrew](https://github.com/atlytle): Expectation value measurements in Qiskit using optimal dense grouping - https://github.com/atlytle/dense-ev
