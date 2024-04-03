@@ -100,7 +100,8 @@ Password: ``
 Recording:   
 Password: ``  
 
- * TBD
+ * Callum Macpherson: [pytket-qiskit](https://tket.quantinuum.com/extensions/pytket-qiskit/index.html)
+ * Frank Harkins: [quPython](https://github.com/frankharkins/qupython)
 
 ***
 
