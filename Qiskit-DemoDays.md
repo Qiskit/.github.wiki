@@ -81,7 +81,7 @@ Password: ``
 Recording:   
 Password: ``  
 
- * TBD
+ * (Presenter TBD): qiskit-superstaq (https://github.com/Infleqtion/client-superstaq/tree/main/qiskit-superstaq)
 
 ***
 
@@ -90,7 +90,7 @@ Password: ``
 Recording:   
 Password: ``  
 
- * TBD
+ * Sebastian Brandhofer: Topic TBD
 -->
 
 ***
