@@ -100,6 +100,7 @@ Recording:
 Password: ``  
 
  * [Callum Macpherson](https://github.com/CalMacCQ): pytket-qiskit – https://tket.quantinuum.com/extensions/pytket-qiskit/index.html
+ * [Javier Osca](https://github.com/SOQCSAdmin): QoptKIT - https://github.com/SOQCSAdmin/QoptKIT
  * [Frank Harkins](https://github.com/frankharkins): quPython – https://github.com/frankharkins/qupython
 
 ***
