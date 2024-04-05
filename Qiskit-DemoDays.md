@@ -91,6 +91,7 @@ Password: ``
 Recording:   
 Password: ``
 
+ * [Arnau Casau Playa](https://github.com/arnaucasau): Documentation updates - https://docs.quantum.ibm.com
  * [Frank Harkins](https://github.com/frankharkins): quPython – https://github.com/frankharkins/qupython
 
 -->
