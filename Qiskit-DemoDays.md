@@ -89,7 +89,10 @@ Password: ``
 ### May 9, 2024
 
 Recording:   
-Password: ``  
+Password: ``
+
+ * [Frank Harkins](https://github.com/frankharkins): quPython – https://github.com/frankharkins/qupython
+
 -->
 
 ***
@@ -101,7 +104,7 @@ Password: ``
 
  * [Callum Macpherson](https://github.com/CalMacCQ): pytket-qiskit – https://tket.quantinuum.com/extensions/pytket-qiskit/index.html
  * [Javier Osca](https://github.com/SOQCSAdmin): QoptKIT - https://github.com/SOQCSAdmin/QoptKIT
- * [Frank Harkins](https://github.com/frankharkins): quPython – https://github.com/frankharkins/qupython
+ * [Gopal Ramesh Dahale](https://github.com/Gopal-Dahale): Qiskit Qulacs - https://github.com/Gopal-Dahale/qiskit-qulacs
 
 ***
 
