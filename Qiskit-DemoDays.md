@@ -86,6 +86,8 @@ Password: ``
 
 ***
 
+-->
+
 ### May 9, 2024
 
 Recording:   
@@ -94,8 +96,6 @@ Password: ``
  * [Arnau Casau Playa](https://github.com/arnaucasau): Documentation updates - https://docs.quantum.ibm.com
  * [Frank Harkins](https://github.com/frankharkins): quPython – https://github.com/frankharkins/qupython
 
--->
-
 ***
 
 ### Apr 11, 2024
@@ -103,7 +103,7 @@ Password: ``
 Recording:   
 Password: ``  
 
- * [Callum Macpherson](https://github.com/CalMacCQ): pytket-qiskit – https://tket.quantinuum.com/extensions/pytket-qiskit/index.html
+ * [Callum Macpherson](https://github.com/CalMacCQ): pytket-qiskit – https://tket.quantinuum.com/extensions/pytket-qiskit/
  * [Javier Osca](https://github.com/SOQCSAdmin): QoptKIT - https://github.com/SOQCSAdmin/QoptKIT
  * [Gopal Ramesh Dahale](https://github.com/Gopal-Dahale): Qiskit Qulacs - https://github.com/Gopal-Dahale/qiskit-qulacs
 
