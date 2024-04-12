@@ -100,8 +100,8 @@ Password: ``
 
 ### Apr 11, 2024
 
-Recording:   
-Password: ``  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=0f3acb0824cba9f5a09a600805a2ea60   
+Password: `Demoday20240411`  
 
  * [Callum Macpherson](https://github.com/CalMacCQ): pytket-qiskit – https://tket.quantinuum.com/extensions/pytket-qiskit/
  * [Javier Osca](https://github.com/SOQCSAdmin): QoptKIT - https://github.com/SOQCSAdmin/QoptKIT
