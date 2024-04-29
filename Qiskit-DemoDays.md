@@ -94,6 +94,7 @@ Password: ``
 Recording:   
 Password: ``
 
+ * [Kevin Sung](https://github.com/kevinsung): ffsim backend for Qiskit cold atom - https://github.com/qiskit-community/qiskit-cold-atom/pull/90
  * [Arnau Casau Playa](https://github.com/arnaucasau): Documentation updates - https://docs.quantum.ibm.com
  * [Frank Harkins](https://github.com/frankharkins): quPython – https://github.com/frankharkins/qupython
 
