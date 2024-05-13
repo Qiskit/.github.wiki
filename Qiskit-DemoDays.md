@@ -92,7 +92,7 @@ Password: ``
 
 ### May 9, 2024
 
-Recording: https://ibm.webex.com/ibm/ldr.php?RCID=ccdfcf4d5676f8a44cf96e3f11281b57
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=ccdfcf4d5676f8a44cf96e3f11281b57  
 Password: `Demoday20240509`
 
  * [Kevin Sung](https://github.com/kevinsung): ffsim backend for Qiskit cold atom - https://github.com/qiskit-community/qiskit-cold-atom/pull/90
