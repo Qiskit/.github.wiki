@@ -74,6 +74,8 @@ Password: ``
 
  * TBD
 
+-->
+
 ***
 
 ### Jun 13, 2024
@@ -87,8 +89,6 @@ Password: ``
  * [Alexander Ivrii](https://github.com/alexanderivrii): Qiskit SAT synthesis – https://github.com/qiskit-community/qiskit-sat-synthesis
 
 ***
-
--->
 
 ### May 9, 2024
 
