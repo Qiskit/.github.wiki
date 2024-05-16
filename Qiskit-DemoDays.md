@@ -72,7 +72,7 @@ Password: ``
 Recording:   
 Password: ``  
 
- * TBD
+ * [TBD](https://github.com/owaisishtiaqsiddiqui/QRISE)
 
 -->
 
