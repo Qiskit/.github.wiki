@@ -72,7 +72,7 @@ Password: ``
 Recording:   
 Password: ``  
 
- * [TBD](https://github.com/owaisishtiaqsiddiqui/QRISE)
+ * [Abdullah Kazi](https://github.com/AbdullahKazi500) and [Jacob Park](https://github.com/jacobpark1080) - https://github.com/owaisishtiaqsiddiqui/QRISE
 
 -->
 
