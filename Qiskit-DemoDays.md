@@ -86,7 +86,6 @@ Password: ``
 
  * (Presenter TBD): qiskit-superstaq – https://github.com/Infleqtion/client-superstaq/tree/main/qiskit-superstaq
  * [David García Valiñas](https://github.com/Tansito): Quantum serverless – https://github.com/Qiskit-Extensions/quantum-serverless
- * Sebastian Brandhofer: Topic TBD
  * [Alexander Ivrii](https://github.com/alexanderivrii): Qiskit SAT synthesis – https://github.com/qiskit-community/qiskit-sat-synthesis
 
 ***
