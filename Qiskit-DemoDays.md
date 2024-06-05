@@ -84,7 +84,7 @@ Password: ``
 
 Recording:   
 Password: ``  
-
+ * [Matthew Treinish](https://github.com/mtreinish) – Qiskit 1.1 update
  * [David García Valiñas](https://github.com/Tansito): Quantum serverless – https://github.com/Qiskit-Extensions/quantum-serverless
  * [Alexander Ivrii](https://github.com/alexanderivrii): Qiskit SAT synthesis – https://github.com/qiskit-community/qiskit-sat-synthesis
 
