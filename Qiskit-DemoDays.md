@@ -74,7 +74,7 @@ Password: ``
 
  * [Abdullah Kazi](https://github.com/AbdullahKazi500) and [Jacob Park](https://github.com/jacobpark1080) - https://github.com/owaisishtiaqsiddiqui/QRISE
  * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
- * [Matthew Treinish](https://github.com/mtreinish) – Qiskit 1.1 update
+ * TBD
 
 -->
 
@@ -84,7 +84,7 @@ Password: ``
 
 Recording:   
 Password: ``  
- * [Matthew Treinish](https://github.com/mtreinish) – Qiskit 1.1 update
+ * [Matthew Treinish](https://github.com/mtreinish): Qiskit 1.1 update - https://www.ibm.com/quantum/blog/qiskit-1-1-release-summary
  * [David García Valiñas](https://github.com/Tansito): Qiskit serverless – https://github.com/Qiskit/qiskit-serverless
  * [Alexander Ivrii](https://github.com/alexanderivrii): Qiskit SAT synthesis – https://github.com/qiskit-community/qiskit-sat-synthesis
 
