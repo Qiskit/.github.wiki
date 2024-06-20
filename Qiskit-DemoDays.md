@@ -84,7 +84,7 @@ Password: ``
 
 Recording:   
 Password: ``  
- * [Matthew Treinish](https://github.com/mtreinish): Qiskit 1.1 update - https://www.ibm.com/quantum/blog/qiskit-1-1-release-summary
+ * [Luciano Bello](https://github.com/1ucian0): Qiskit in Unitary Hack summary
  * [David García Valiñas](https://github.com/Tansito): Qiskit serverless – https://github.com/Qiskit/qiskit-serverless
  * [Alexander Ivrii](https://github.com/alexanderivrii): Qiskit SAT synthesis – https://github.com/qiskit-community/qiskit-sat-synthesis
 
