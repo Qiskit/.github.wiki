@@ -82,11 +82,11 @@ Password: ``
 
 ### Jun 20, 2024
 
-Recording:   
-Password: ``  
- * [Luciano Bello](https://github.com/1ucian0): Qiskit in Unitary Hack summary - https://airtable.com/appXMBvikP3crmROq/shrNpEV4YwjC3bKUT
- * [David García Valiñas](https://github.com/Tansito): Qiskit serverless – https://github.com/Qiskit/qiskit-serverless
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=f1127cc977ae6fe95f29acb8ff87d9f7   
+Password: `Demoday20240620`  
  * [Alexander Ivrii](https://github.com/alexanderivrii): Qiskit SAT synthesis – https://github.com/qiskit-community/qiskit-sat-synthesis
+ * [David García Valiñas](https://github.com/Tansito): Qiskit serverless – https://github.com/Qiskit/qiskit-serverless
+ * [Luciano Bello](https://github.com/1ucian0): Qiskit in Unitary Hack summary - https://airtable.com/appXMBvikP3crmROq/shrNpEV4YwjC3bKUT
 
 ***
 
