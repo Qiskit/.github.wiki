@@ -64,6 +64,7 @@ Recording:
 Password: ``  
 
  * TBD
+ * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
 
 -->
 
@@ -75,7 +76,6 @@ Recording:
 Password: ``  
 
  * [Abdullah Kazi](https://github.com/AbdullahKazi500) and [Jacob Park](https://github.com/jacobpark1080) - https://github.com/owaisishtiaqsiddiqui/QRISE
- * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
  * TBD
 
 ***
