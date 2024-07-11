@@ -76,8 +76,7 @@ Recording:
 Password: ``  
 
  * [Abdullah Kazi](https://github.com/AbdullahKazi500) and [Jacob Park](https://github.com/jacobpark1080) - https://github.com/owaisishtiaqsiddiqui/QRISE
- * [Matthew](https://github.com/mtreinish): What's new in 1.1
- * TBD
+ * [Matthew](https://github.com/mtreinish): Update on the oxidation effort in Qiskit SDK
 
 ***
 
