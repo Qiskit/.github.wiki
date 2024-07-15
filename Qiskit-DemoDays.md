@@ -72,11 +72,13 @@ Password: ``
 
 ### Jul 11, 2024
 
-Recording:   
-Password: ``  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=92dd810a63a6eb8572c9d763db5bb2d2   
+Password: `Demoday20240711`  
 
  * [Abdullah Kazi](https://github.com/AbdullahKazi500) and [Jacob Park](https://github.com/jacobpark1080) - https://github.com/owaisishtiaqsiddiqui/QRISE
- * [Matthew](https://github.com/mtreinish): Update on the oxidation effort in Qiskit SDK. [Slides](./20240711_qiskit_rust.pdf).
+ * [Matthew](https://github.com/mtreinish): Update on the oxidation effort in Qiskit SDK.
+[Slides](https://github.com/user-attachments/files/16236235/20240711_qiskit_rust.pdf)
+
 
 ***
 
