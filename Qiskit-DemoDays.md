@@ -28,6 +28,8 @@ Recording:
 Password: ``  
 
  * TBD
+ * TBD
+ * TBD
 
 ***
 
@@ -36,6 +38,8 @@ Password: ``
 Recording:   
 Password: ``  
 
+ * TBD
+ * TBD
  * TBD
 
 ***
@@ -46,6 +50,8 @@ Recording:
 Password: ``  
 
  * TBD
+ * TBD
+ * TBD
 
 ***
 
@@ -55,18 +61,21 @@ Recording:
 Password: ``  
 
  * TBD
+ * TBD
+ * TBD
 
 ***
+-->
 
 ### Aug 8, 2024
 
 Recording:   
 Password: ``  
 
- * TBD
  * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
+ * TBD
+ * TBD
 
--->
 
 ***
 
