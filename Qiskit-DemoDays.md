@@ -73,7 +73,7 @@ Recording:
 Password: ``  
 
  * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
- * TBD
+ * [Max](https://github.com/mrossinek): POVM toolbox - https://qiskit-community.github.io/povm-toolbox/
  * TBD
 
 
