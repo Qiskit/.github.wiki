@@ -65,6 +65,8 @@ Password: ``
  * TBD
 
 ***
+
+ * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
 -->
 
 ### Aug 8, 2024
@@ -72,10 +74,9 @@ Password: ``
 Recording:   
 Password: ``  
 
- * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
  * [Max](https://github.com/mrossinek): POVM toolbox - https://qiskit-community.github.io/povm-toolbox/
  * TBD
-
+ * TBD
 
 ***
 
