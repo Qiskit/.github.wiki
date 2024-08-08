@@ -55,19 +55,20 @@ Password: ``
 
 ***
 
+ * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
+-->
+
+
 ### Sep 12, 2024
 
 Recording:   
 Password: ``  
 
- * TBD
+ * [Matthew](https://github.com/mtreinish): Performance improvements in the last Qiskit SDK releases
  * TBD
  * TBD
 
 ***
-
- * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
--->
 
 ### Aug 8, 2024
 
@@ -75,8 +76,6 @@ Recording:
 Password: ``  
 
  * [Max](https://github.com/mrossinek): POVM toolbox - https://qiskit-community.github.io/povm-toolbox/
- * TBD
- * TBD
 
 ***
 
