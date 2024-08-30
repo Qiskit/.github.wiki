@@ -72,8 +72,8 @@ Password: ``
 
 ### Aug 8, 2024
 
-Recording:   
-Password: ``  
+Recording: https://ibm.webex.com/ibm/ldr.php?RCID=b0f8fcb36fa40cd9eb4e5f7fcb845bc3   
+Password: `Demoday20240808`  
 
  * [Max](https://github.com/mrossinek): POVM toolbox - https://qiskit-community.github.io/povm-toolbox/
 
