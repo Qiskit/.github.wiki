@@ -65,7 +65,7 @@ Recording:
 Password: ``  
 
  * [Matthew](https://github.com/mtreinish): Performance improvements in the last Qiskit SDK releases
- * TBD
+ * [Ali](https://github.com/albayaty): Grover controlled-diffuser (CUs) for Boolean-based problems of Grover's algorithm. https://github.com/albayaty/grover_controlled_diffuser
  * TBD
 
 ***
