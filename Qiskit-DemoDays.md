@@ -42,20 +42,14 @@ Password: ``
  * TBD
  * TBD
 
+-->
+
 ***
 
 ### Oct 10, 2024
 
 Recording:   
 Password: ``  
-
- * TBD
- * TBD
- * TBD
-
--->
-
-***
 
  * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
  * [Matthew](https://github.com/mtreinish): Performance improvements in the last Qiskit SDK releases
