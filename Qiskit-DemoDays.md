@@ -56,17 +56,17 @@ Password: ``
 ***
 
  * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
+ * [Matthew](https://github.com/mtreinish): Performance improvements in the last Qiskit SDK releases
+
 -->
 
 
 ### Sep 12, 2024
 
-Recording:   
-Password: ``  
+Recording: https://1drv.ms/v/s!AvqXvek_kFNGg06ANkCpYewJViGL?e=4SapJJ  
+Resources: https://1drv.ms/f/s!AvqXvek_kFNGg1HT0jCnvgCoWqDp?e=JbEUsO  
 
- * [Matthew](https://github.com/mtreinish): Performance improvements in the last Qiskit SDK releases
  * [Ali](https://github.com/albayaty): Grover controlled-diffuser (CUs) for Boolean-based problems of Grover's algorithm. https://github.com/albayaty/grover_controlled_diffuser
- * TBD
 
 ***
 
