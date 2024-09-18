@@ -53,13 +53,15 @@ Password: ``
  * TBD
  * TBD
 
+-->
+
 ***
 
  * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
  * [Matthew](https://github.com/mtreinish): Performance improvements in the last Qiskit SDK releases
+ * TBD
 
--->
-
+***
 
 ### Sep 12, 2024
 
