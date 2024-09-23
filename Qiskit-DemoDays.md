@@ -53,7 +53,7 @@ Password: ``
 
  * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
  * [Matthew](https://github.com/mtreinish): Performance improvements in the last Qiskit SDK releases
- * TBD
+ * [Ali](https://github.com/albayaty): GALA-n quantum library of cost-effective gates for IBM quantum computers - https://github.com/albayaty/gala_quantum_library
 
 ***
 
