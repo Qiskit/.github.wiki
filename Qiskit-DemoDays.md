@@ -30,6 +30,7 @@ Password: ``
  * TBD
  * TBD
  * TBD
+-->
 
 ***
 
@@ -38,11 +39,9 @@ Password: ``
 Recording:   
 Password: ``  
 
- * TBD
- * TBD
+ * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
  * TBD
 
--->
 
 ***
 
@@ -51,9 +50,8 @@ Password: ``
 Recording:   
 Password: ``  
 
- * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
  * [Ali](https://github.com/albayaty): GALA-n quantum library of cost-effective gates for IBM quantum computers - https://github.com/albayaty/gala_quantum_library
- * [Jeff](https://github.com/JeffBerger): Fast Pauli Multiplication - https://github.com/qognitive/fast-pauli
+ * [James](https://github.com/jamesETsmith): Fast Pauli Multiplication - https://github.com/qognitive/fast-pauli
 
 ***
 
