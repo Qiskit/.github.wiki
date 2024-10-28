@@ -47,11 +47,10 @@ Password: ``
 
 ### Oct 10, 2024
 
-Recording:   
-Password: ``  
-
- * [Ali](https://github.com/albayaty): GALA-n quantum library of cost-effective gates for IBM quantum computers - https://github.com/albayaty/gala_quantum_library
- * [James](https://github.com/jamesETsmith): Fast Pauli Multiplication - https://github.com/qognitive/fast-pauli
+Recording: https://1drv.ms/f/c/4653903fe9bd97fa/EiI7CLDBHY9MiWQDQOsZL4oBno7gkWjUVsG44UldycJ2YQ?e=znYtaY   
+ 
+ * [Ali](https://github.com/albayaty): GALA-n quantum library of cost-effective gates for IBM quantum computers - https://github.com/albayaty/gala_quantum_library ([slides](https://1drv.ms/b/c/4653903fe9bd97fa/EXBpgcGul29AvwJ0ht6v0p0BIJU04S1va-BsO-d8dBdnmw?e=t7j6rP))
+ * [James](https://github.com/jamesETsmith): Fast Pauli Multiplication - https://github.com/qognitive/fast-pauli ([slides](https://qognitive.github.io/2024_10_10_qiskit_fast_pauli_demo/))
 
 ***
 
