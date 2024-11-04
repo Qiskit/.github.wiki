@@ -19,28 +19,17 @@ If you would like to participate, connect at the designated date to https://ibm.
 
 **Do you have something to demo?** A Qiskit Ecosystem project? A PR with a nice fix, feature or performance improvement? An interesting use-case? Contact [Luciano](https://github.com/1ucian0/) [via slack](https://qiskit.slack.com/archives/D7TKZB9PZ) or [email](bel-at-zurich-dot-ibm-com) and get a slot in the agenda.
 
-<!--
 ***
 
-### Dec 12, 2024
+### Nov 21, 2024
 
 Recording:   
 Password: ``  
 
- * TBD
- * TBD
- * TBD
--->
+ * [Michaël Rollin](https://github.com/mickahell) - [QatComputer: Qiskit docker image](https://github.com/mickahell/qat-computer)
+ * [Ali](https://github.com/albayaty): [CALA-n quantum library of cost-effective n-bit gates for IBM quantum computers](https://github.com/albayaty/cala_quantum_library)
 
-***
-
-### Nov 14, 2024
-
-Recording:   
-Password: ``  
-
- * [Michaël Rollin](https://github.com/mickahell) - https://github.com/mickahell/qat-computer
- * TBD
+GALA-n quantum library of cost-effective gates for IBM quantum computers - https://github.com/albayaty/gala_quantum_library ([slides](https://1drv.ms/b/c/4653903fe9bd97fa/EXBpgcGul29AvwJ0ht6v0p0BIJU04S1va-BsO-d8dBdnmw?e=t7j6rP))
 
 
 ***
