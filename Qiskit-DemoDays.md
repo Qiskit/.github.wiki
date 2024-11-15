@@ -28,9 +28,8 @@ Password: ``
 
  * [Michaël Rollin](https://github.com/mickahell) - [QatComputer: Qiskit docker image](https://github.com/mickahell/qat-computer)
  * [Ali](https://github.com/albayaty): [CALA-n quantum library of cost-effective n-bit gates for IBM quantum computers](https://github.com/albayaty/cala_quantum_library)
-
-GALA-n quantum library of cost-effective gates for IBM quantum computers - https://github.com/albayaty/gala_quantum_library ([slides](https://1drv.ms/b/c/4653903fe9bd97fa/EXBpgcGul29AvwJ0ht6v0p0BIJU04S1va-BsO-d8dBdnmw?e=t7j6rP))
-
+ * [Kevin Sung](https://github.com/kevinsung): [Faster simulations of fermionic quantum circuits](https://github.com/qiskit-community/ffsim
+)
 
 ***
 
