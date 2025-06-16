@@ -1,4 +1,4 @@
-The **Qiskit DemoDay** is a recorded, monthly, open, and public meeting with fellow Qiskit developers.
+The **Qiskit DemoDay** is a recorded, ad-hoc, open, and public meeting with fellow Qiskit developers.
 
 The general agenda consist of ~3 demos. Each demo (including QA) should be around 15 mins and could be about:
 
